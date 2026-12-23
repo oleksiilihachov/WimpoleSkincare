@@ -15,7 +15,12 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // black: "#212121",
+        ink: "var(--ink)",
+        "ink-2": "var(--ink-2)",
+        sand: "var(--sand)",
+        "line": "var(--line)",
+        "line-2": "var(--line-2)",
+        blush: "var(--blush)",
         // blue: "#496AE5",
         // brand: "#620f62",
       },
@@ -23,7 +28,8 @@ module.exports = {
       },
     },
     fontFamily: {
-      raleway: ["Raleway", "sans-serif"],
+      body: "var(--f-body)",
+      display: "var(--f-display)",
       bebas: ["Bebas", "Impact", "sans-serif"],
     },
   },

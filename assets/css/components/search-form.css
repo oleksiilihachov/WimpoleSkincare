@@ -1,0 +1,42 @@
+.search-pill {
+    width: 340px;
+    height: 44px;
+    border-radius: 999px;
+    background: var(--sand);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 18px;
+}
+
+.search-pill input {
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font-size: 13px;
+    outline: none;
+    color: inherit;
+    box-shadow: none;
+}
+
+.search-pill__clear,
+.search-pill__cancel {
+    display: none;
+}
+
+.search-pill:focus-within {
+    box-shadow: 0 0 0 1.5px var(--ink);
+}
+
+@media screen and (max-width: 1023px) {
+    .search-pill {
+        position: absolute;
+        left: 16px;
+        right: 16px;
+        top: 84px;
+        width: auto;
+        padding: 0 16px;
+    }
+}

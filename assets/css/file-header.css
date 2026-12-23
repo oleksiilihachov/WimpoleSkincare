@@ -35,12 +35,32 @@ Tags: flexible-header, custom-colors, custom-menu, custom-logo, editor-style, fe
     --tw-backdrop-saturate: ;
     --tw-backdrop-sepia: ;
 
+
+    --ink: #373a36;
+    --ink-deep: #232523;
+    --ink-2: #5f605c;
+    --muted: #b3b3b1;
+    --bg: #f9f8f6;
+    --sand: #f2eeeb;
+    --stone: #c9bdb1;
+    --blush: #e8c4b8;
+    --line: #e9e4e0;
+    --line-2: #d6cec6;
+    --numeral: #dcd4cc;
+    --footer-line: #4b4e4a;
+    --trustpilot: #00b67a;
+    --f-display: "AlverataInformal", "Marcellus", Georgia, serif;
+    --f-body: "Montserrat", system-ui, sans-serif;
+    --f-numeral: "Josefin Sans", "Montserrat", sans-serif;
+    --f-script: "Pinyon Script", cursive;
 }
 
 body {
-    font-family: "Montserrat", system-ui, -apple-system, sans-serif;
-    -webkit-font-smoothing: auto;
-    -moz-osx-font-smoothing: auto;
-    /* Included for Firefox on Mac */
-    line-height: 1.6
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--f-body);
+    font-size: 15px;
+    line-height: 1.4;
+    -webkit-font-smoothing: antialiased;
 }

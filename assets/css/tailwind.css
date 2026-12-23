@@ -28,7 +28,9 @@
  */
 @import "tailwindcss/components";
 
-/* @import "./components/components.css"; */
+@import "./components/anonce.css";
+@import "./components/search-form.css";
+@import "./components/mega-menu.css";
 
 
 /**

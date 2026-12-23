@@ -80,89 +80,42 @@
 
 
 @font-face {
-    font-family: 'Raleway';
-    font-style: normal;
-    font-weight: 300;
     font-display: swap;
-    src: url('assets/fonts/Raleway/Raleway-Light.ttf');
-}
-
-@font-face {
-    font-family: 'Raleway';
-    font-style: italic;
-    font-weight: 300;
-    font-display: swap;
-    src: url('assets/fonts/Raleway/Raleway-LightItalic.ttf');
-}
-
-@font-face {
-    font-family: 'Raleway';
+    font-family: 'Josefin Sans';
     font-style: normal;
     font-weight: 400;
-    font-display: swap;
-    src: url('assets/fonts/Raleway/Raleway-Regular.ttf');
+    src: url('assets/fonts/josefin-sans-v34-latin-regular.woff2') format('woff2');
 }
 
 @font-face {
-    font-family: 'Raleway';
-    font-style: italic;
-    font-weight: 400;
     font-display: swap;
-    src: url('assets/fonts/Raleway/Raleway-Italic.ttf');
-}
-
-@font-face {
-    font-family: 'Raleway';
-    font-style: normal;
-    font-weight: 500;
-    font-display: swap;
-    src: url('assets/fonts/Raleway/Raleway-Medium.ttf');
-}
-
-@font-face {
-    font-family: 'Raleway';
-    font-style: italic;
-    font-weight: 500;
-    font-display: swap;
-    src: url('assets/fonts/Raleway/Raleway-MediumItalic.ttf');
-}
-
-@font-face {
-    font-family: 'Raleway';
+    font-family: 'Josefin Sans';
     font-style: normal;
     font-weight: 600;
-    font-display: swap;
-    src: url('assets/fonts/Raleway/Raleway-SemiBold.ttf');
+    src: url('assets/fonts/josefin-sans-v34-latin-600.woff2') format('woff2');
 }
 
 @font-face {
-    font-family: 'Raleway';
-    font-style: italic;
-    font-weight: 600;
     font-display: swap;
-    src: url('assets/fonts/Raleway/Raleway-SemiBoldItalic.ttf');
-}
-
-@font-face {
-    font-family: 'Raleway';
+    font-family: 'Marcellus';
     font-style: normal;
-    font-weight: 700;
-    font-display: swap;
-    src: url('assets/fonts/Raleway/Raleway-Bold.ttf');
+    font-weight: 400;
+    src: url('assets/fonts/marcellus-v14-latin-regular.woff2') format('woff2');
 }
 
 @font-face {
-    font-family: 'Raleway';
-    font-style: italic;
-    font-weight: 700;
+    font-family: "AlverataInformal";
+    src: url("assets/fonts/AlverataInformal.ttf") format("truetype");
+    font-weight: 400;
     font-display: swap;
-    src: url('assets/fonts/Raleway/Raleway-BoldItalic.ttf');
 }
 
+
 @font-face {
-    font-family: 'Bebas';
+    font-display: swap;
+    font-family: 'Pinyon Script';
     font-style: normal;
     font-weight: 400;
     font-display: swap;
-    src: url('assets/fonts/Bebas/BebasNeue-Regular.ttf');
+    src: url('assets/fonts/pinyon-script-v24-latin-regular.woff2') format('woff2');
 }

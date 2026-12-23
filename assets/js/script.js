@@ -3,6 +3,7 @@
  *
  */
 
+import './header';
 
 jQuery(document).ready(() => {
 

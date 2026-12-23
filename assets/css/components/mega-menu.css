@@ -1,0 +1,76 @@
+.nav__trigger::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 10px;
+    height: 2px;
+    background: var(--ink);
+    transform: scaleX(0);
+    transition: transform .2s;
+}
+
+.nav__trigger:hover::after,
+.nav__trigger[aria-expanded="true"]::after {
+    transform: scaleX(1);
+}
+
+
+.mega {
+    position: absolute;
+    left: 24px;
+    right: 24px;
+    top: calc(100% + 8px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    gap: 40px;
+    padding: 23px 23px 23px 27px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    box-shadow: 0 24px 60px rgba(35, 37, 35, .10);
+    text-align: left;
+    animation: mega-in .18s ease-out;
+}
+
+@media (max-width: 1360px) {
+    .mega {
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 24px;
+    }
+}
+
+.mega[hidden] {
+    display: none;
+}
+
+@keyframes mega-in {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+.drawer__panel {
+    animation: drawer-in .25s ease-out;
+}
+
+@keyframes drawer-in {
+    from {
+        transform: translateX(-24px);
+        opacity: 0;
+    }
+}
+
+@keyframes drawer-sub {
+    from {
+        transform: translateX(24px);
+        opacity: 0;
+    }
+}
