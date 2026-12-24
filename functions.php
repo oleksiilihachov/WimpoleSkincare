@@ -64,27 +64,6 @@ if (function_exists('acf_add_options_page')) {
 	]);
 }
 
-add_action('acf/init', function () {
-	acf_add_local_field_group([
-		'key' => 'group_wimpole_footer',
-		'title' => __('Footer', 'hello-elementor-child'),
-		'fields' => [
-			[
-				'key' => 'field_wimpole_footer_newsletter',
-				'name' => 'wimpole_footer_newsletter',
-				'label' => __('Newsletter form shortcode', 'hello-elementor-child'),
-				'type' => 'text',
-				'instructions' => __('Paste the Gravity Forms or Elementor template shortcode for a newsletter form with one email field, an Email address placeholder and a Subscribe button.', 'hello-elementor-child'),
-			],
-		],
-		'location' => [[[
-			'param' => 'options_page',
-			'operator' => '==',
-			'value' => 'theme-general-settings',
-		]]],
-	]);
-});
-
 function wimpole_footer_newsletter_shortcode()
 {
 	if (!function_exists('get_field')) {
