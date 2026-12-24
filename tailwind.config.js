@@ -8,6 +8,7 @@ module.exports = {
     "./woocommerce/**/*.php",
     "./builder/**/*.php",
     "./inc/view/**/*.php",
+    "./inc/elementor/**/*.php",
     "./single.php",
     "./home.php",
     "./assets/js/*.js",

@@ -18,6 +18,7 @@ if (! defined('ABSPATH')) {
 define('HELLO_ELEMENTOR_CHILD_VERSION', '2.0.1');
 
 require_once 'inc/search.php';
+require_once 'inc/elementor/init.php';
 
 /**
  * Load child theme scripts & styles.
