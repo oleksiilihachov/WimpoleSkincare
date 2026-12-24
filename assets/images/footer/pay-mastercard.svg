@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="52" height="34" viewBox="0 0 52 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Pay Logo/Mastercard">
+<rect x="0.5" y="0.5" width="51" height="33" rx="5.5" fill="white"/>
+<rect x="0.5" y="0.5" width="51" height="33" rx="5.5" stroke="#E6E2DC"/>
+<circle id="Red" cx="20" cy="17" r="10" fill="#EB001B"/>
+<circle id="Yellow" cx="32" cy="17" r="10" fill="#F79E1B"/>
+<path id="Overlap" d="M26 8.99902C28.429 10.8234 30 13.7283 30 17C30 20.2715 28.4287 23.1756 26 25C23.5713 23.1756 22 20.2715 22 17C22 13.7283 23.571 10.8234 26 8.99902Z" fill="#FF5F00"/>
+</g>
+</svg>
