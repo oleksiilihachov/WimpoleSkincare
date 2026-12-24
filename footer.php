@@ -16,22 +16,29 @@ $footer_menus = [
 	'footer-skin-tools' => __('Skin tools', 'hello-elementor-child'),
 ];
 $footer_menus = array_filter($footer_menus, 'has_nav_menu', ARRAY_FILTER_USE_KEY);
-$footer_social_labels = ['facebook' => 'Facebook', 'instagram' => 'Instagram', 'tiktok' => 'TikTok'];
-$footer_social_urls = [];
-$announcement = function_exists('get_field') ? get_field('anonce', 'option') : [];
-$social_links = $announcement['socials'] ?? [];
-foreach ((is_array($social_links) ? $social_links : []) as $social) {
-	$url = esc_url_raw($social['url'] ?? '', ['http', 'https']);
-	$host = (string) wp_parse_url($url, PHP_URL_HOST);
-	if (!preg_match('/(?:^|\.)(facebook|fb|instagram|tiktok)\.com$/i', $host, $matches)) {
+$anonce = function_exists('get_field') ? get_field('anonce', 'option') : [];
+$socials = $anonce['socials'] ?? [];
+$footer_socials = [];
+$svg_paint_attributes = array_fill_keys(['fill', 'fill-rule', 'clip-rule', 'stroke', 'stroke-width', 'stroke-linecap', 'stroke-linejoin', 'transform'], true);
+$svg_tags = [
+	'svg' => array_fill_keys(['xmlns', 'width', 'height', 'viewbox', 'preserveaspectratio', 'overflow'], true) + $svg_paint_attributes,
+	'g' => $svg_paint_attributes,
+	'path' => ['d' => true] + $svg_paint_attributes,
+];
+foreach ((is_array($socials) ? $socials : []) as $social) {
+	$icon = wp_kses((string) ($social['svg_icon'] ?? ''), $svg_tags);
+	if (strpos($icon, '<svg') === false) {
 		continue;
 	}
 
-	$network = strtolower($matches[1]);
-	$network = $network === 'fb' ? 'facebook' : $network;
-	$footer_social_urls[$network] = $footer_social_urls[$network] ?? $url;
+	$url = esc_url_raw($social['url'] ?? '', ['http', 'https']);
+	$host = (string) wp_parse_url($url, PHP_URL_HOST);
+	$footer_socials[] = [
+		'url' => $host ? $url : '',
+		'label' => preg_replace('/^www\./i', '', $host),
+		'icon' => $icon,
+	];
 }
-$footer_socials = array_intersect_key($footer_social_labels, $footer_social_urls);
 
 $footer_assets = get_stylesheet_directory_uri() . '/assets/images/footer/';
 $newsletter_shortcode = function_exists('get_field') ? trim((string) get_field('wimpole_footer_newsletter', 'option')) : '';
@@ -93,10 +100,14 @@ $footer_menu_link_classes = '[&_a]:font-body [&_a]:font-normal [&_a]:text-inheri
 			<?php if ($footer_socials) : ?>
 				<div class="mt-[31px] flex items-center gap-2.5 max-[1180px]:m-0 max-[760px]:gap-2">
 					<p class="w-[94px] whitespace-nowrap max-[1360px]:w-[84px] max-[760px]:hidden <?php echo esc_attr($footer_eyebrow_classes); ?>"><?php esc_html_e('Follow us', 'hello-elementor-child'); ?></p>
-					<?php foreach ($footer_socials as $network => $label) : ?>
-						<a class="grid h-11 w-11 place-items-center rounded-full border border-solid border-ink-2" href="<?php echo esc_url($footer_social_urls[$network]); ?>" aria-label="<?php echo esc_attr($label); ?>">
-							<img src="<?php echo esc_url($footer_assets . 'social-' . $network . '.svg'); ?>" alt="" width="18" height="18">
-						</a>
+					<?php foreach ($footer_socials as $social) : ?>
+						<?php $tag = $social['url'] ? 'a' : 'span'; ?>
+						<<?php echo $tag; ?> class="grid h-11 w-11 place-items-center rounded-full border border-solid border-ink-2 [&_svg]:block [&_svg]:h-[18px] [&_svg]:w-[18px]"
+							<?php if ($social['url']) : ?>
+								href="<?php echo esc_url($social['url']); ?>" aria-label="<?php echo esc_attr(sprintf(__('Follow us on %s', 'hello-elementor-child'), $social['label'])); ?>"
+							<?php endif; ?>>
+							<span aria-hidden="true"><?php echo $social['icon']; // Sanitized SVG from the announcement settings. ?></span>
+						</<?php echo $tag; ?>>
 					<?php endforeach; ?>
 				</div>
 			<?php endif; ?>
