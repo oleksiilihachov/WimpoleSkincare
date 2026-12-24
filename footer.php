@@ -48,7 +48,7 @@ if ($newsletter_form === $newsletter_shortcode) {
 }
 $footer_eyebrow_classes = 'm-0 text-[11px] font-semibold uppercase leading-[13px] tracking-[.16em] text-blush max-[760px]:text-[10px] max-[760px]:leading-3';
 $footer_menu_link_classes = '[&_a]:font-body [&_a]:font-normal [&_a]:text-inherit [&_a]:[font-size:inherit] [&_a]:leading-[inherit] '
-	. '[&_a]:no-underline [&_a]:[overflow-wrap:anywhere] [&_a]:hover:underline [&_a]:underline-offset-[3px]';
+	. '[&_a]:no-underline [&_a]:[overflow-wrap:anywhere] [&_a:hover]:underline [&_a]:underline-offset-[3px]';
 ?>
 
 <div class="mx-auto max-w-[1440px]">

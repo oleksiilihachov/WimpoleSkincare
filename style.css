@@ -2114,6 +2114,10 @@ body {
   outline-color: var(--blush);
 }
 
+.tw :is(.\[\&_a\:hover\]\:underline a:hover) {
+  text-decoration-line: underline;
+}
+
 .tw :is(.\[\&_a\]\:font-body a) {
   font-family: var(--f-body);
 }
@@ -2144,10 +2148,6 @@ body {
 
 .tw :is(.\[\&_a\]\:\[overflow-wrap\:anywhere\] a) {
   overflow-wrap: anywhere;
-}
-
-.tw :is(.\[\&_a\]\:hover\:underline:hover a) {
-  text-decoration-line: underline;
 }
 
 .tw :is(.\[\&_svg\]\:block svg) {
