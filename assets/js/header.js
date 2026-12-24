@@ -115,3 +115,102 @@
     if (m.matches && !drawer.hidden) toggle(false);
   });
 })();
+
+
+(() => {
+  const form = document.querySelector(".search-pill");
+  const panel = document.getElementById("suggestions");
+  if (!form || !panel) return;
+
+  const input = form.querySelector('input[type="search"]');
+  const clear = form.querySelector(".search-pill__clear");
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  let timer, controller;
+
+  const show = (html) => {
+    panel.innerHTML = html;
+    panel.hidden = false;
+    input.setAttribute("aria-expanded", "true");
+  };
+  const shut = () => {
+    clearTimeout(timer);
+    controller?.abort();
+    panel.hidden = true;
+    input.setAttribute("aria-expanded", "false");
+  };
+  const note = (text) => show(`<p class="m-0 text-[14px]">${esc(text)}</p>`);
+
+  const render = (q, { products }) => {
+    if (!products.length) return note(`Nothing matches “${q}” yet.`);
+
+    const all = new URL(form.action);
+    all.searchParams.set("s", q);
+    all.searchParams.set("post_type", "product");
+
+    const list = products.map((p) => `
+      <li>
+        <a class="flex items-center gap-[12px] p-[8px] rounded-[14px] text-ink hover:bg-sand" href="${esc(p.url)}">
+          <img class="flex-none w-[48px] h-[56px] object-contain" src="${esc(p.image)}" alt="">
+          <span class="flex-1 min-w-0 text-[14px] leading-[1.3]">${esc(p.name)}</span>
+          <span class="text-[13px] whitespace-nowrap">${p.price}</span>
+        </a>
+      </li>`).join("");
+
+    show(`
+      <ul class="m-0 p-0 list-none">${list}</ul>
+      <a class="block mt-[12px] text-[12px] font-semibold uppercase underline text-ink"
+        href="${esc(all.href)}">See all results →</a>`);
+  };
+
+  const search = async () => {
+    const q = input.value.trim();
+    controller?.abort();
+    if (q.length < 2) return shut();
+
+    controller = new AbortController();
+    const url = new URL(form.dataset.endpoint);
+    url.searchParams.set("q", q);
+
+    try {
+      const res = await fetch(url, { signal: controller.signal });
+      if (!res.ok) throw new Error(res.status);
+      render(q, await res.json());
+    } catch (err) {
+      if (err.name !== "AbortError") note("Search is unavailable. Press Enter to see results.");
+    }
+  };
+
+  input.addEventListener("input", () => {
+    clear.hidden = !input.value;
+    clearTimeout(timer);
+    controller?.abort();
+    timer = setTimeout(search, 250);
+  });
+  input.addEventListener("focus", () => { if (panel.hidden) search(); });
+  clear.addEventListener("click", () => {
+    input.value = "";
+    clear.hidden = true;
+    shut();
+    input.focus();
+  });
+  form.addEventListener("submit", (e) => {
+    if (!input.value.trim()) { e.preventDefault(); input.focus(); }
+  });
+
+  const inside = (node) => form.contains(node) || panel.contains(node);
+  document.addEventListener("click", (e) => { if (!inside(e.target)) shut(); });
+
+  [form, panel].forEach((el) => {
+    el.addEventListener("focusout", (e) => { if (e.relatedTarget && !inside(e.relatedTarget)) shut(); });
+    el.addEventListener("keydown", (e) => {
+      if (panel.hidden) return;
+      if (e.key === "Escape") { e.preventDefault(); input.focus(); shut(); return; }
+      if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+      const list = [input, ...panel.querySelectorAll("a")];
+      const i = list.indexOf(document.activeElement);
+      if (i < 0) return;
+      e.preventDefault();
+      list[(i + (e.key === "ArrowDown" ? 1 : -1) + list.length) % list.length].focus();
+    });
+  });
+})();
