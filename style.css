@@ -588,8 +588,16 @@ body {
   left: 50%;
 }
 
+.tw .left-\[-13px\] {
+  left: -13px;
+}
+
 .tw .left-\[3px\] {
   left: 3px;
+}
+
+.tw .right-0 {
+  right: 0px;
 }
 
 .tw .right-\[-6px\] {
@@ -653,6 +661,10 @@ body {
 
 .tw .mb-6 {
   margin-bottom: 1.5rem;
+}
+
+.tw .mb-\[12px\] {
+  margin-bottom: 12px;
 }
 
 .tw .mb-\[18px\] {
@@ -729,6 +741,10 @@ body {
 
 .tw .mt-\[28px\] {
   margin-top: 28px;
+}
+
+.tw .mt-\[2px\] {
+  margin-top: 2px;
 }
 
 .tw .mt-\[31px\] {
@@ -869,6 +885,10 @@ body {
 
 .tw .w-\[22px\] {
   width: 22px;
+}
+
+.tw .w-\[28px\] {
+  width: 28px;
 }
 
 .tw .w-\[320px\] {
@@ -1028,6 +1048,10 @@ body {
 
 .tw .gap-\[10px\] {
   gap: 10px;
+}
+
+.tw .gap-\[14px\] {
+  gap: 14px;
 }
 
 .tw .gap-\[15px\] {
@@ -1275,6 +1299,11 @@ body {
 .tw .py-\[10px\] {
   padding-top: 10px;
   padding-bottom: 10px;
+}
+
+.tw .py-\[11px\] {
+  padding-top: 11px;
+  padding-bottom: 11px;
 }
 
 .tw .py-\[8px\] {
@@ -1557,6 +1586,10 @@ body {
   opacity: 0.95;
 }
 
+.tw .filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
 .tw .transition-all {
   transition-property: all;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
@@ -1607,6 +1640,10 @@ body {
   background-color: var(--sand);
 }
 
+.tw .hover\:\!text-ink:hover {
+  color: var(--ink) !important;
+}
+
 .tw .hover\:underline:hover {
   text-decoration-line: underline;
 }
@@ -1617,6 +1654,10 @@ body {
 
 .tw .hover\:opacity-\[0\.88\]:hover {
   opacity: 0.88;
+}
+
+.tw .focus\:\!text-ink:focus {
+  color: var(--ink) !important;
 }
 
 @media (max-width: 1360px) {

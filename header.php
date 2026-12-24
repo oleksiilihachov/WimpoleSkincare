@@ -30,12 +30,6 @@ $drawer_promo = get_field('drawer_promo', 'option');
 	<?php wp_head(); ?>
 </head>
 
-<style>
-	#wpadminbar {
-		display: none;
-	}
-</style>
-
 <body <?php body_class('tw'); ?>>
 
 	<?php if ($anonce['items']): ?>
@@ -365,7 +359,44 @@ $drawer_promo = get_field('drawer_promo', 'option');
 					</li>
 				</ul>
 			</div>
-			<div class="drawer__view drawer__view--sub" data-view="sub" hidden=""></div>
+			<?php foreach ($mega_menu['menus'] as $m_menu): ?>
+				<?php if (!$m_menu['enable_dropdown']) continue; ?>
+				<?php $dropdown = $m_menu['dropdown']; ?>
+				<div class="drawer__view px-[16px] pb-[24px]" data-view="mm-<?php echo sanitize_title($dropdown['label']); ?>" hidden>
+					<div class="drawer__top relative h-[92px]">
+						<button class="drawer__close p-0 border-none !bg-transparent absolute left-[-13px] top-[13px] w-[44px] h-[44px] grid place-items-center text-[20px] text-ink hover:!text-ink focus:!text-ink"
+							type="button" data-menu-close aria-label="Close menu">✕</button>
+						<button class="absolute right-0 top-[13px] h-[44px] p-0 border-none !bg-transparent text-[14px] underline text-ink hover:!text-ink focus:!text-ink"
+							type="button" data-menu-back>Back to menu</button>
+					</div>
+
+					<h2 class="m-0 mb-[12px] font-display text-[28px] leading-[1.2] text-ink"><?php echo $dropdown['label']; ?></h2>
+
+					<ul class="p-0 list-none">
+						<?php foreach ($dropdown['menu_items'] as $item): ?>
+							<?php if (!isset($item['link']['url'])) continue; ?>
+							<li class="border-0 border-b border-solid border-line">
+								<a class="flex gap-[14px] items-center py-[11px] text-ink-2" href="<?php echo esc_url($item['link']['url']); ?>">
+									<?php if ($item['color_badge']): ?>
+										<span class="flex-none w-[28px] h-[28px] rounded-full [background:var(--sw)]" style="--sw:<?php echo esc_attr($item['color_badge']); ?>"></span>
+									<?php endif; ?>
+									<span>
+										<span class="block mb-[3px] text-[14px] font-semibold leading-[17px] text-ink"><?php echo $item['link']['title']; ?></span>
+										<?php if ($item['desc']): ?>
+											<span class="block mt-[2px] text-[12px] leading-[1.25] text-ink-2"><?php echo $item['desc']; ?></span>
+										<?php endif; ?>
+									</span>
+								</a>
+							</li>
+						<?php endforeach; ?>
+					</ul>
+
+					<?php if (isset($dropdown['all_link']['url'])): ?>
+						<a class="flex items-center justify-center h-[44px] mt-[24px] rounded-full bg-ink text-white text-[11px] font-semibold tracking-[0.12em] uppercase"
+							href="<?php echo esc_url($dropdown['all_link']['url']); ?>"><?php echo $dropdown['all_link']['title']; ?></a>
+					<?php endif; ?>
+				</div>
+			<?php endforeach; ?>
 		</div>
 	</div>
 
