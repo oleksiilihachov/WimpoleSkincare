@@ -787,7 +787,7 @@ form.search-pill.is-loading::before {
   color: var(--muted);
 }
 
-.tw .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]) {
+.tw .wimpole-footer__form .gform_wrapper .gform_footer .gform_button[type="submit"] {
   margin: 0px;
   min-height: 2.75rem;
   min-width: 110px;
@@ -809,13 +809,14 @@ form.search-pill.is-loading::before {
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
-.tw .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]):hover {
+.tw .wimpole-footer__form .gform_wrapper .gform_footer .gform_button[type="submit"]:hover {
   --tw-bg-opacity: 1;
   background-color: rgb(242 212 202 / var(--tw-bg-opacity, 1));
   color: var(--ink);
 }
 
-.tw .wimpole-footer__form form :is(input[type="email"], button[type="submit"], input[type="submit"]):focus-visible {
+.tw .wimpole-footer__form form input[type="email"]:focus-visible,
+.tw .wimpole-footer__form .gform_wrapper .gform_footer .gform_button[type="submit"]:focus-visible {
   outline-style: solid;
   outline-width: 2px;
   outline-color: var(--blush);
@@ -831,7 +832,7 @@ form.search-pill.is-loading::before {
     font-size: 13px;
   }
 
-  .tw .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]) {
+  .tw .wimpole-footer__form .gform_wrapper .gform_footer .gform_button[type="submit"] {
     min-height: 2.5rem;
     min-width: 100px;
     font-size: 10px;

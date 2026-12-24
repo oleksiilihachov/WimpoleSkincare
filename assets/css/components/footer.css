@@ -19,15 +19,16 @@
   @apply m-0 min-h-11 w-full min-w-0 rounded-none border-0 bg-transparent p-0 font-body text-sm text-white shadow-none placeholder:text-[var(--muted)];
 }
 
-.tw .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]) {
+.tw .wimpole-footer__form .gform_wrapper .gform_footer .gform_button[type="submit"] {
   @apply m-0 min-h-11 min-w-[110px] rounded-full border-0 bg-blush px-3 py-0 font-body text-[11px] font-semibold uppercase tracking-[.1em] text-ink shadow-none;
 }
 
-.tw .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]):hover {
+.tw .wimpole-footer__form .gform_wrapper .gform_footer .gform_button[type="submit"]:hover {
   @apply bg-[#f2d4ca] text-ink;
 }
 
-.tw .wimpole-footer__form form :is(input[type="email"], button[type="submit"], input[type="submit"]):focus-visible {
+.tw .wimpole-footer__form form input[type="email"]:focus-visible,
+.tw .wimpole-footer__form .gform_wrapper .gform_footer .gform_button[type="submit"]:focus-visible {
   @apply outline outline-2 outline-blush;
 }
 
@@ -40,7 +41,7 @@
     @apply min-h-10 text-[13px];
   }
 
-  .tw .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]) {
+  .tw .wimpole-footer__form .gform_wrapper .gform_footer .gform_button[type="submit"] {
     @apply min-h-10 min-w-[100px] text-[10px];
   }
 }
