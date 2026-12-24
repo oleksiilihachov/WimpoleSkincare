@@ -34,8 +34,11 @@ foreach ((is_array($social_links) ? $social_links : []) as $social) {
 $footer_socials = array_intersect_key($footer_social_labels, $footer_social_urls);
 
 $footer_assets = get_stylesheet_directory_uri() . '/assets/images/footer/';
-$newsletter_shortcode = wimpole_footer_newsletter_shortcode();
-$newsletter_form = $newsletter_shortcode ? trim(do_shortcode($newsletter_shortcode)) : '';
+$newsletter_shortcode = function_exists('get_field') ? trim((string) get_field('wimpole_footer_newsletter', 'option')) : '';
+$newsletter_form = $newsletter_shortcode && shortcode_exists('gravityform') ? trim(do_shortcode($newsletter_shortcode)) : '';
+if ($newsletter_form === $newsletter_shortcode) {
+	$newsletter_form = '';
+}
 ?>
 
 <div class="wimpole-footer-wrap">

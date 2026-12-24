@@ -64,26 +64,12 @@ if (function_exists('acf_add_options_page')) {
 	]);
 }
 
-function wimpole_footer_newsletter_shortcode()
-{
-	if (!function_exists('get_field')) {
-		return '';
-	}
-
-	$shortcode = trim((string) get_field('wimpole_footer_newsletter', 'option'));
-	if (!preg_match('/^\[(gravityform|elementor-template)(?:\s[^\[\]]*)?\]$/', $shortcode, $matches)) {
-		return '';
-	}
-
-	return shortcode_exists($matches[1]) ? $shortcode : '';
-}
-
-add_action('wp_enqueue_scripts', function () {
-	if (!function_exists('gravity_form_enqueue_scripts')) {
+add_action('get_header', function () {
+	if (!function_exists('gravity_form_enqueue_scripts') || !function_exists('get_field')) {
 		return;
 	}
 
-	$shortcode = wimpole_footer_newsletter_shortcode();
+	$shortcode = trim((string) get_field('wimpole_footer_newsletter', 'option'));
 	if (preg_match('/^\[gravityform\s+(.+)\]$/', $shortcode, $matches)) {
 		$attributes = shortcode_parse_atts($matches[1]);
 		$form_id = absint($attributes['id'] ?? 0);
@@ -92,7 +78,6 @@ add_action('wp_enqueue_scripts', function () {
 		}
 	}
 });
-
 
 add_filter('elementor/frontend/print_google_fonts', '__return_false');
 
