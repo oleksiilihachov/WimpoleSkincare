@@ -29,7 +29,7 @@ $focus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-of
 						<li class="min-w-0">
 							<a class="flex h-full flex-col items-start gap-3.5 rounded-3xl px-6 pb-6 pt-7 text-ink no-underline transition duration-200 hover:text-ink hover:shadow-[0_10px_24px_rgba(55,58,54,.08)] motion-safe:hover:-translate-y-0.5 motion-reduce:transition-none max-[760px]:gap-3 max-[760px]:px-4 max-[760px]:py-5 <?php echo esc_attr($surface . ' ' . $focus); ?>"
 								href="<?php echo esc_url($brand['url']); ?>">
-								<span class="flex h-14 w-full min-w-0 items-center max-[760px]:h-11"><?php echo $this->brand_logo($brand['term'], $assets, true); ?></span>
+								<span class="flex h-14 w-full min-w-0 items-center max-[760px]:h-11"><?php echo $this->brand_logo($brand['term'], true); ?></span>
 								<?php if (!empty($row['description'])) : ?>
 									<p class="m-0 text-sm leading-normal text-ink-2"><?php echo esc_html($row['description']); ?></p>
 								<?php endif; ?>
@@ -66,7 +66,7 @@ $focus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-of
 					<li class="min-w-0">
 						<a class="group flex h-full flex-col gap-3 rounded-[20px] border border-solid border-line bg-white px-5 pb-[18px] pt-5 text-ink no-underline transition duration-200 hover:border-line-2 hover:text-ink hover:shadow-[0_8px_20px_rgba(55,58,54,.06)] motion-reduce:transition-none max-[760px]:px-3 max-[760px]:py-3.5 <?php echo esc_attr($focus); ?>"
 							href="<?php echo esc_url($brand['url']); ?>">
-							<span class="flex h-[72px] min-w-0 items-center justify-center text-center max-[760px]:h-14"><?php echo $this->brand_logo($brand['term'], $assets); ?></span>
+							<span class="flex h-[72px] min-w-0 items-center justify-center text-center max-[760px]:h-14"><?php echo $this->brand_logo($brand['term']); ?></span>
 							<span class="mt-auto flex flex-wrap items-center justify-between gap-2 border-0 border-t border-solid border-line pt-3 text-xs leading-[1.45] text-ink-2">
 								<span>
 									<?php
@@ -79,7 +79,7 @@ $focus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-of
 								<?php elseif (in_array($id, $professional_ids, true)) : ?>
 									<span class="rounded-full bg-[#b8b5a1] px-2 py-0.5 text-ink"><?php esc_html_e('Professional', 'hello-elementor-child'); ?></span>
 								<?php else : ?>
-									<img class="ml-auto h-3.5 w-3.5 shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-x-[3px]" src="<?php echo esc_url($assets . 'arrow.svg'); ?>" alt="" width="14" height="14">
+									<img class="ml-auto h-3.5 w-3.5 shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-x-[3px]" src="<?php echo esc_url(get_stylesheet_directory_uri() . '/assets/images/icons/arrow-right.svg'); ?>" alt="" width="14" height="14">
 								<?php endif; ?>
 							</span>
 						</a>

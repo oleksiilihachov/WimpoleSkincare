@@ -1167,12 +1167,12 @@ form.search-pill.is-loading::before {
   height: 100%;
 }
 
-.tw .max-h-10 {
-  max-height: 2.5rem;
-}
-
 .tw .max-h-14 {
   max-height: 3.5rem;
+}
+
+.tw .max-h-16 {
+  max-height: 4rem;
 }
 
 .tw .min-h-\[116px\] {
@@ -1641,16 +1641,6 @@ form.search-pill.is-loading::before {
 .tw .object-cover {
   -o-object-fit: cover;
      object-fit: cover;
-}
-
-.tw .object-center {
-  -o-object-position: center;
-     object-position: center;
-}
-
-.tw .object-left {
-  -o-object-position: left;
-     object-position: left;
 }
 
 .tw .p-0 {

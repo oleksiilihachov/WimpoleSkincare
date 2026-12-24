@@ -106,7 +106,6 @@ final class Wimpole_Our_Brands_Widget extends Widget_Base
 	protected function render(): void
 	{
 		$settings = $this->get_settings_for_display();
-		$assets = get_stylesheet_directory_uri() . '/assets/images/brands/';
 		$widget_id = wp_unique_id('ws-brands-');
 		$brands = [];
 		foreach ($this->brand_categories() as $term) {
@@ -179,53 +178,13 @@ final class Wimpole_Our_Brands_Widget extends Widget_Base
 		return is_wp_error($terms) ? [] : $terms;
 	}
 
-	private function brand_logo(WP_Term $term, string $assets, bool $featured = false): string
+	private function brand_logo(WP_Term $term, bool $featured = false): string
 	{
-		// ACF image field on the product category; the raw meta value is the attachment ID.
-		$logo_id = (int) get_term_meta($term->term_id, 'brand_logo', true);
-		$image = $logo_id ? wp_get_attachment_image($logo_id, 'medium', false, [
-			'class' => 'block h-auto w-auto max-w-[min(170px,100%)] object-contain ' . ($featured ? 'max-h-14 max-[760px]:max-h-11' : 'max-h-10'),
+		$image = wp_get_attachment_image((int) get_term_meta($term->term_id, 'thumbnail_id', true), 'medium', false, [
+			'class' => 'block h-auto w-auto max-w-[min(170px,100%)] object-contain ' . ($featured ? 'max-h-14 max-[760px]:max-h-11' : 'max-h-16 max-[760px]:max-h-10'),
 			'alt' => $term->name,
-		]) : '';
-		if ($image) {
-			return $image;
-		}
+		]);
 
-		$logos = [
-			'alastin' => ['alastin', 110, 40],
-			'avene' => ['avene', 110, 40],
-			'dermaceutic' => ['dermaceutic', 170, 17],
-			'dermalogica' => ['dermalogica', 170, 21],
-			'dermatix' => ['dermatix', 170, 39],
-			'heliocare' => ['heliocare', 168, 41],
-			'hydropeptide' => ['hydropeptide', 156, 40],
-			'image-skincare' => ['image-skincare', $featured ? 180 : 170, $featured ? 41 : 39],
-			'institut-esthederm' => ['esthederm', 111, 40],
-			'la-roche-posay' => ['laroche-posay', 156, 40],
-			'medik8' => ['medik8', $featured ? 180 : 170, $featured ? 41 : 38],
-			'neostrata' => ['neostrata', 170, 37],
-			'obagi' => ['obagi', 94, 40],
-			'pharmaceris' => ['pharmaceris', 135, 40],
-			'revision-skincare' => ['revision', 165, 40],
-			'skinbetter-science' => ['skinbetter', 166, 40],
-			'skinceuticals' => ['skinceuticals', $featured ? 165 : 150, $featured ? 44 : 40],
-			'uriage' => ['uriage', 129, 40],
-			'vichy' => ['vichy', 137, 40],
-			'zo-skin-health' => ['zo', $featured ? 102 : 117, $featured ? 56 : 64],
-		];
-		$logo = $logos[$term->slug] ?? $logos[sanitize_title($term->name)] ?? null;
-		if (!$logo) {
-			return '<span class="break-words font-display text-[22px] leading-tight max-[760px]:text-lg">' . esc_html($term->name) . '</span>';
-		}
-
-		[$file, $width, $height] = $logo;
-		return sprintf(
-			'<img class="block h-auto max-w-full object-contain %s max-[760px]:max-h-10" src="%s" alt="%s" width="%d" height="%d" loading="lazy">',
-			$featured ? 'object-left' : 'object-center',
-			esc_url($assets . $file . '.svg'),
-			esc_attr($term->name),
-			$width,
-			$height
-		);
+		return $image ?: '<span class="break-words font-display text-[22px] leading-tight max-[760px]:text-lg">' . esc_html($term->name) . '</span>';
 	}
 }
