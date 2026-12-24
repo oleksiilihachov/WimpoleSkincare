@@ -82,21 +82,22 @@ $drawer_promo = get_field('drawer_promo', 'option');
 				</svg>
 			</button>
 
-			<form class="search-pill flex items-center gap-[8px] m-0 w-[300px] h-[44px] px-[16px] rounded-full border border-solid border-line-2 focus-within:border-ink max-lg:absolute max-lg:inset-x-[16px] max-lg:top-[88px] max-lg:w-auto max-lg:h-[40px]"
-				role="search" method="get" action="<?php echo esc_url(home_url('/')); ?>"
+			<form class="search-pill" role="search" method="get"
+				action="<?php echo esc_url(home_url('/')); ?>"
 				data-endpoint="<?php echo esc_url(rest_url('wimpole/v1/search')); ?>">
-				<svg class="flex-none" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#232523" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+				<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#232523" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
 					<circle cx="8.25" cy="8.25" r="4.875" />
-					<path d="M12 12L15.375 15.375" />
+					<path d="M12 12l3.375 3.375" />
 				</svg>
 				<label class="sr-only" for="site-search">Search</label>
-				<input id="site-search" type="search" name="s" placeholder="Search products, brands or concerns"
-					class="flex-1 min-w-0 h-full !p-0 !border-none bg-transparent outline-none text-[13px] max-lg:text-[16px] [&::-webkit-search-cancel-button]:appearance-none"
-					autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="suggestions" aria-expanded="false">
+				<input id="site-search" type="search" name="s" placeholder="Search products" autocomplete="off"
+					role="combobox" aria-autocomplete="list" aria-controls="suggestions" aria-expanded="false">
 				<input type="hidden" name="post_type" value="product">
-				<button type="button" class="search-pill__clear p-0 border-none !bg-transparent text-ink hover:!text-ink focus:!text-ink" aria-label="Clear search" hidden>✕</button>
+				<button type="button" class="search-pill__clear" aria-label="Clear search" hidden>✕</button>
+				<button type="button" class="search-pill__cancel">Cancel</button>
 			</form>
-			<div class="suggest absolute z-50 left-[64px] top-[86px] w-[420px] max-h-[70vh] overflow-y-auto overscroll-contain p-[16px] rounded-[18px] bg-white border border-solid border-line shadow-[0_24px_40px_rgba(35,37,35,0.12)] max-lg:left-[16px] max-lg:right-[16px] max-lg:top-[134px] max-lg:w-auto"
+			<div class="suggest" id="suggestions" role="region" aria-label="Search suggestions" hidden></div>
+			<div class="suggest"
 				id="suggestions" role="region" aria-label="Search suggestions" hidden></div>
 
 			<a class="header__logo absolute left-2/4 top-2/4 -translate-x-2/4 -translate-y-2/4"

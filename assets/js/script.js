@@ -4,6 +4,7 @@
  */
 
 import './header';
+import './search';
 
 jQuery(document).ready(() => {
 
