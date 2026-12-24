@@ -1,0 +1,46 @@
+/* Gravity Forms owns the markup inside the newsletter shortcode. */
+.tw .wimpole-footer__form form:has(> .gform_body):has(> .gform_footer) {
+  @apply m-0 grid grid-cols-[minmax(0,1fr)_auto] items-start gap-2 rounded-[28px] border border-solid border-ink-2 py-[5px] pl-[23px] pr-[5px];
+}
+
+.tw .wimpole-footer__form .gform_body {
+  @apply m-0 w-full min-w-0 p-0;
+}
+
+.tw .wimpole-footer__form .gform_footer {
+  @apply m-0 w-auto p-0;
+}
+
+.tw .wimpole-footer__form .gfield--type-email .gfield_label {
+  @apply sr-only;
+}
+
+.tw .wimpole-footer__form form input[type="email"] {
+  @apply m-0 min-h-11 w-full min-w-0 rounded-none border-0 bg-transparent p-0 font-body text-sm text-white shadow-none placeholder:text-[var(--muted)];
+}
+
+.tw .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]) {
+  @apply m-0 min-h-11 min-w-[110px] rounded-full border-0 bg-blush px-3 py-0 font-body text-[11px] font-semibold uppercase tracking-[.1em] text-ink shadow-none;
+}
+
+.tw .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]):hover {
+  @apply bg-[#f2d4ca] text-ink;
+}
+
+.tw .wimpole-footer__form form :is(input[type="email"], button[type="submit"], input[type="submit"]):focus-visible {
+  @apply outline outline-2 outline-blush;
+}
+
+@media (max-width: 760px) {
+  .tw .wimpole-footer__form form:has(> .gform_body):has(> .gform_footer) {
+    @apply pl-[17px];
+  }
+
+  .tw .wimpole-footer__form form input[type="email"] {
+    @apply min-h-10 text-[13px];
+  }
+
+  .tw .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]) {
+    @apply min-h-10 min-w-[100px] text-[10px];
+  }
+}

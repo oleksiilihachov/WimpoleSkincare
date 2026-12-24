@@ -15,7 +15,7 @@ if (! defined('ABSPATH')) {
 	exit; // Exit if accessed directly.
 }
 
-define('HELLO_ELEMENTOR_CHILD_VERSION', '2.0.0');
+define('HELLO_ELEMENTOR_CHILD_VERSION', '2.0.1');
 
 require_once 'inc/search.php';
 
@@ -46,6 +46,16 @@ function hello_elementor_child_scripts_styles()
 }
 add_action('wp_enqueue_scripts', 'hello_elementor_child_scripts_styles', 20);
 
+add_action('after_setup_theme', function () {
+	register_nav_menus([
+		'footer-shop' => __('Footer: Shop', 'hello-elementor-child'),
+		'footer-help' => __('Footer: Help', 'hello-elementor-child'),
+		'footer-wimpole' => __('Footer: Wimpole', 'hello-elementor-child'),
+		'footer-skin-tools' => __('Footer: Skin tools', 'hello-elementor-child'),
+		'footer-legal' => __('Footer: Legal', 'hello-elementor-child'),
+	]);
+});
+
 if (function_exists('acf_add_options_page')) {
 	acf_add_options_page([
 		'page_title' => 'Theme General Settings',
@@ -55,7 +65,6 @@ if (function_exists('acf_add_options_page')) {
 		'redirect'   => false
 	]);
 }
-
 
 add_filter('elementor/frontend/print_google_fonts', '__return_false');
 
