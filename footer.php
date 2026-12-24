@@ -16,15 +16,22 @@ $footer_menus = [
 	'footer-skin-tools' => __('Skin tools', 'hello-elementor-child'),
 ];
 $footer_menus = array_filter($footer_menus, 'has_nav_menu', ARRAY_FILTER_USE_KEY);
-$footer_socials = [];
-if (function_exists('get_field')) {
-	foreach (['facebook' => 'Facebook', 'instagram' => 'Instagram', 'tiktok' => 'TikTok'] as $network => $label) {
-		$url = esc_url((string) get_field('wimpole_footer_' . $network, 'option'), ['http', 'https']);
-		if ($url) {
-			$footer_socials[$network] = ['url' => $url, 'label' => $label];
-		}
+$footer_social_labels = ['facebook' => 'Facebook', 'instagram' => 'Instagram', 'tiktok' => 'TikTok'];
+$footer_social_urls = [];
+$announcement = function_exists('get_field') ? get_field('anonce', 'option') : [];
+$social_links = $announcement['socials'] ?? [];
+foreach ((is_array($social_links) ? $social_links : []) as $social) {
+	$url = esc_url_raw($social['url'] ?? '', ['http', 'https']);
+	$host = (string) wp_parse_url($url, PHP_URL_HOST);
+	if (!preg_match('/(?:^|\.)(facebook|fb|instagram|tiktok)\.com$/i', $host, $matches)) {
+		continue;
 	}
+
+	$network = strtolower($matches[1]);
+	$network = $network === 'fb' ? 'facebook' : $network;
+	$footer_social_urls[$network] = $footer_social_urls[$network] ?? $url;
 }
+$footer_socials = array_intersect_key($footer_social_labels, $footer_social_urls);
 
 $footer_assets = get_stylesheet_directory_uri() . '/assets/images/footer/';
 $newsletter_shortcode = wimpole_footer_newsletter_shortcode();
@@ -71,8 +78,8 @@ $newsletter_form = $newsletter_shortcode ? trim(do_shortcode($newsletter_shortco
 			<?php if ($footer_socials) : ?>
 				<div class="wimpole-footer__social">
 					<p class="wimpole-footer__eyebrow"><?php esc_html_e('Follow us', 'hello-elementor-child'); ?></p>
-					<?php foreach ($footer_socials as $network => $social) : ?>
-						<a href="<?php echo esc_url($social['url']); ?>" aria-label="<?php echo esc_attr($social['label']); ?>">
+					<?php foreach ($footer_socials as $network => $label) : ?>
+						<a href="<?php echo esc_url($footer_social_urls[$network]); ?>" aria-label="<?php echo esc_attr($label); ?>">
 							<img src="<?php echo esc_url($footer_assets . 'social-' . $network . '.svg'); ?>" alt="" width="18" height="18">
 						</a>
 					<?php endforeach; ?>
@@ -108,6 +115,7 @@ $newsletter_form = $newsletter_shortcode ? trim(do_shortcode($newsletter_shortco
 						'menu_class' => 'wimpole-footer__legal-links',
 						'depth' => 1,
 						'fallback_cb' => false,
+						'item_spacing' => 'discard',
 					]); ?>
 				</nav>
 			<?php endif; ?>

@@ -1,51 +1,51 @@
-.wimpole-footer-wrap {
+.tw .wimpole-footer-wrap {
   @apply mx-auto max-w-[1440px];
 }
 
-.wimpole-footer {
+.tw .wimpole-footer {
   @apply mx-6 mb-6 mt-[120px] rounded-[32px] bg-ink px-8 pb-[33px] pt-8 font-body text-white;
 }
 
-.wimpole-footer :where(p, ul) {
+.tw .wimpole-footer :where(p, ul) {
   @apply m-0;
 }
 
-.wimpole-footer :where(ul) {
+.tw .wimpole-footer :where(ul) {
   @apply list-none p-0;
 }
 
-.wimpole-footer__top {
+.tw .wimpole-footer__top {
   @apply grid gap-8 border-0 border-b border-solid border-ink-2 pb-10;
 }
 
-.wimpole-footer__top--split {
+.tw .wimpole-footer__top--split {
   grid-template-columns: 500px minmax(0, 1fr);
   gap: 68px;
 }
 
-.wimpole-footer__eyebrow {
+.tw .wimpole-footer__eyebrow {
   @apply m-0 text-[11px] font-semibold uppercase leading-[13px] tracking-[.16em] text-blush;
 }
 
-.wimpole-footer__newsletter {
+.tw .wimpole-footer__newsletter {
   @apply min-h-[300px] px-8 py-8;
 }
 
-.wimpole-footer__newsletter h2 {
+.tw .wimpole-footer__newsletter h2 {
   @apply mb-0 mt-2 font-display text-[28px] font-normal leading-[36px] text-white;
 }
 
-.wimpole-footer__newsletter-copy {
+.tw .wimpole-footer__newsletter-copy {
   @apply mt-[45px] text-sm leading-[17px] text-[var(--muted)];
 }
 
-.wimpole-footer__form {
+.tw .wimpole-footer__form {
   --newsletter-button-height: 44px;
   --newsletter-button-width: 110px;
   @apply mt-[53px];
 }
 
-.wimpole-footer__form :is(
+.tw .wimpole-footer__form :is(
   form:has(> .gform_body):has(> .gform_footer),
   .elementor-form-fields-wrapper:has(> .elementor-field-type-email):has(> .elementor-field-type-submit)
 ) {
@@ -53,276 +53,288 @@
   @apply relative m-0 grid items-start gap-2 rounded-[28px] border border-solid border-ink-2 py-[5px] pl-[23px] pr-[5px];
 }
 
-.wimpole-footer__form :is(.gform_body, .elementor-field-type-email, .elementor-field-type-submit) {
+.tw .wimpole-footer__form :is(.gform_body, .elementor-field-type-email, .elementor-field-type-submit) {
   @apply m-0 w-full min-w-0 p-0;
 }
 
-.wimpole-footer__form :is(.gform_footer, .elementor-field-type-submit) {
+.tw .wimpole-footer__form :is(.gform_footer, .elementor-field-type-submit) {
   @apply m-0 w-auto p-0;
 }
 
-.wimpole-footer__form :is(.gfield--type-email .gfield_label, .elementor-field-type-email label) {
+.tw .wimpole-footer__form :is(.gfield--type-email .gfield_label, .elementor-field-type-email label) {
   @apply sr-only;
 }
 
-.wimpole-footer__form form input[type="email"] {
+.tw .wimpole-footer__form form input[type="email"] {
   min-height: var(--newsletter-button-height);
   @apply m-0 w-full min-w-0 rounded-none border-0 bg-transparent p-0 font-body text-sm text-white shadow-none placeholder:text-[var(--muted)];
 }
 
-.wimpole-footer__form form :is(button[type="submit"], input[type="submit"]) {
+.tw .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]) {
   min-height: var(--newsletter-button-height);
   min-width: var(--newsletter-button-width);
   @apply m-0 rounded-full border-0 bg-blush px-3 py-0 font-body text-[11px] font-semibold uppercase tracking-[.1em] text-ink shadow-none;
 }
 
-.wimpole-footer__form form :is(button[type="submit"], input[type="submit"]):hover {
+.tw .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]):hover {
   @apply bg-[#f2d4ca] text-ink;
 }
 
-.wimpole-footer__form form :is(input[type="email"], button[type="submit"], input[type="submit"]):focus-visible {
+.tw .wimpole-footer__form form :is(input[type="email"], button[type="submit"], input[type="submit"]):focus-visible {
   @apply outline outline-2 outline-blush;
 }
 
-.wimpole-footer__form .elementor-form-fields-wrapper > :not(.elementor-field-type-email, .elementor-field-type-submit) {
+.tw .wimpole-footer__form .elementor-form-fields-wrapper > :not(.elementor-field-type-email, .elementor-field-type-submit) {
   grid-column: 1 / -1;
 }
 
-.wimpole-footer__menus {
+.tw .wimpole-footer__menus {
   @apply grid grid-cols-4 pt-2;
 }
 
-.wimpole-footer__links {
+.tw .wimpole-footer__links {
   @apply mt-[23px] grid list-none gap-[15px] p-0 text-sm leading-[17px];
 }
 
-.wimpole-footer__links a,
-.wimpole-footer__legal-links a {
+.tw .wimpole-footer__links a,
+.tw .wimpole-footer__legal-links a {
+  @apply font-body font-normal;
   color: inherit;
+  font-size: inherit;
+  line-height: inherit;
   text-decoration: none;
   overflow-wrap: anywhere;
 }
 
-.wimpole-footer__links a:hover,
-.wimpole-footer__legal-links a:hover {
+.tw .wimpole-footer__links a:hover,
+.tw .wimpole-footer__legal-links a:hover {
   @apply underline underline-offset-[3px];
 }
 
-.wimpole-footer :where(a, button, input):focus-visible {
+.tw .wimpole-footer :where(a, button, input):focus-visible {
   @apply outline outline-2 outline-offset-2 outline-blush;
 }
 
-.wimpole-footer__brand {
+.tw .wimpole-footer__brand {
   @apply flex min-h-[116px] items-start border-0 border-b border-solid border-ink-2;
 }
 
-.wimpole-footer__logo {
+.tw .wimpole-footer__logo {
   @apply mr-[43px] mt-[25px] block w-[84px] shrink-0;
 }
 
-.wimpole-footer__logo img {
+.tw .wimpole-footer__logo img {
   @apply block h-auto w-full;
 }
 
-.wimpole-footer__tagline {
+.tw .wimpole-footer__tagline {
   @apply mr-[17px] mt-[47px] w-[320px] text-[13px] leading-4 text-[var(--muted)];
 }
 
-.wimpole-footer__social {
+.tw .wimpole-footer__social {
   @apply mt-[31px] flex items-center gap-2.5;
 }
 
-.wimpole-footer__social .wimpole-footer__eyebrow {
+.tw .wimpole-footer__social .wimpole-footer__eyebrow {
   @apply w-[94px] whitespace-nowrap;
 }
 
-.wimpole-footer__social a {
+.tw .wimpole-footer__social a {
   @apply grid h-11 w-11 place-items-center rounded-full border border-solid border-ink-2;
 }
 
-.wimpole-footer__payments {
+.tw .wimpole-footer__payments {
   @apply ml-auto mt-[35px] flex list-none gap-2 p-0;
 }
 
-.wimpole-footer__payments li {
+.tw .wimpole-footer__payments li {
   @apply h-[34px] w-[52px] shrink-0;
 }
 
-.wimpole-footer__payments img {
+.tw .wimpole-footer__payments img {
   @apply block h-full w-full;
 }
 
-.wimpole-footer__amex {
+.tw .wimpole-footer__amex {
   @apply grid place-items-center rounded-md bg-[#2e77bc] text-[13px] font-bold tracking-[.04em];
 }
 
-.wimpole-footer__amex abbr {
+.tw .wimpole-footer__amex abbr {
   @apply no-underline;
 }
 
-.wimpole-footer__super {
+.tw .wimpole-footer__super {
   @apply grid place-items-center rounded-md border border-solid border-[#e6e2dc] bg-white;
 }
 
-.wimpole-footer__super img {
+.tw .wimpole-footer__super img {
   @apply h-auto w-[77%];
 }
 
-.wimpole-footer__legal {
+.tw .wimpole-footer__legal {
   @apply flex justify-between gap-6 pt-[23px] text-xs leading-[15px] text-[var(--muted)];
 }
 
-.wimpole-footer__legal-links {
+.tw .wimpole-footer__legal-links {
   @apply flex list-none flex-wrap gap-y-1 p-0;
 }
 
-.wimpole-footer__legal-links li + li::before {
+.tw .wimpole-footer__legal-links li:not(:last-child)::after {
   content: "·";
   @apply mx-[9.5px];
 }
 
-.wimpole-footer__registration-short {
+.tw .wimpole-footer__registration-short {
   @apply hidden;
 }
 
 @media (max-width: 1360px) {
-  .wimpole-footer__top--split {
+  .tw .wimpole-footer__top--split {
     grid-template-columns: 420px minmax(0, 1fr);
     @apply gap-8;
   }
 
-  .wimpole-footer__newsletter {
+  .tw .wimpole-footer__newsletter {
     @apply pl-0 pr-4;
   }
 
-  .wimpole-footer__social .wimpole-footer__eyebrow {
+  .tw .wimpole-footer__social .wimpole-footer__eyebrow {
     @apply w-[84px];
   }
 
-  .wimpole-footer__tagline {
+  .tw .wimpole-footer__tagline {
     @apply w-[240px];
   }
 
-  .wimpole-footer__logo {
+  .tw .wimpole-footer__logo {
     @apply mr-7;
   }
 }
 
 @media (max-width: 1180px) {
-  .wimpole-footer__top--split {
+  .tw .wimpole-footer__top--split {
     @apply grid-cols-1;
   }
 
-  .wimpole-footer__newsletter {
+  .tw .wimpole-footer__newsletter {
     @apply min-h-0 px-0 pb-2 pt-4;
   }
 
-  .wimpole-footer__brand {
+  .tw .wimpole-footer__brand {
     @apply min-h-0 flex-wrap items-center gap-x-7 gap-y-5 py-[25px];
   }
 
-  .wimpole-footer__logo,
-  .wimpole-footer__tagline,
-  .wimpole-footer__social,
-  .wimpole-footer__payments {
+  .tw .wimpole-footer__logo,
+  .tw .wimpole-footer__tagline,
+  .tw .wimpole-footer__social,
+  .tw .wimpole-footer__payments {
     @apply m-0;
   }
 
-  .wimpole-footer__legal {
+  .tw .wimpole-footer__legal {
     @apply flex-col;
   }
 }
 
 @media (max-width: 760px) {
-  .wimpole-footer {
+  .tw .wimpole-footer {
     @apply mx-2 mb-2 mt-14 rounded-3xl px-6 pb-[31px] pt-0;
   }
 
-  .wimpole-footer__eyebrow {
+  .tw .wimpole-footer__eyebrow {
     @apply text-[10px] leading-3;
   }
 
-  .wimpole-footer__top {
+  .tw .wimpole-footer__top {
     @apply gap-[60px] pb-12 pt-8;
   }
 
-  .wimpole-footer__newsletter {
+  .tw .wimpole-footer__newsletter {
     @apply px-2 py-0;
   }
 
-  .wimpole-footer__newsletter h2 {
+  .tw .wimpole-footer__newsletter h2 {
     @apply mt-[5px] text-[min(22px,5.65vw)] leading-7;
   }
 
-  .wimpole-footer__newsletter-copy {
+  .tw .wimpole-footer__newsletter-copy {
     @apply mt-[35px] max-w-[300px] text-[13px] leading-4;
   }
 
-  .wimpole-footer__form {
+  .tw .wimpole-footer__form {
     --newsletter-button-height: 40px;
     --newsletter-button-width: 100px;
     @apply mt-[38px];
   }
 
-  .wimpole-footer__form :is(
+  .tw .wimpole-footer__form :is(
     form:has(> .gform_body):has(> .gform_footer),
     .elementor-form-fields-wrapper:has(> .elementor-field-type-email):has(> .elementor-field-type-submit)
   ) {
     @apply pl-[17px];
   }
 
-  .wimpole-footer__form form input[type="email"] {
+  .tw .wimpole-footer__form form input[type="email"] {
     @apply text-[13px];
   }
 
-  .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]) {
+  .tw .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]) {
     @apply text-[10px];
   }
 
-  .wimpole-footer__menus {
+  .tw .wimpole-footer__menus {
     @apply grid-cols-2 gap-x-6 gap-y-[46px] pt-0;
   }
 
-  .wimpole-footer__links {
+  .tw .wimpole-footer__links {
     @apply mt-3.5 gap-3 text-[13px] leading-4;
   }
 
-  .wimpole-footer__brand {
+  .tw .wimpole-footer__brand {
     @apply justify-between gap-x-0 gap-y-[11px] border-0 pb-0 pt-[19px];
   }
 
-  .wimpole-footer__logo {
+  .tw .wimpole-footer__logo {
     @apply w-[72px];
   }
 
-  .wimpole-footer__tagline,
-  .wimpole-footer__social .wimpole-footer__eyebrow,
-  .wimpole-footer__registration {
+  .tw .wimpole-footer__tagline,
+  .tw .wimpole-footer__social .wimpole-footer__eyebrow,
+  .tw .wimpole-footer__registration {
     @apply hidden;
   }
 
-  .wimpole-footer__social {
+  .tw .wimpole-footer__social {
     @apply gap-2;
   }
 
-  .wimpole-footer__payments {
+  .tw .wimpole-footer__payments {
     @apply w-full max-w-[324px] gap-1.5;
   }
 
-  .wimpole-footer__payments li {
+  .tw .wimpole-footer__payments li {
     @apply aspect-[52/34] h-auto min-w-0 flex-1;
   }
 
-  .wimpole-footer__amex {
+  .tw .wimpole-footer__amex {
     @apply text-xs;
   }
 
-  .wimpole-footer__legal {
+  .tw .wimpole-footer__legal {
     @apply block pt-4 text-[11px] leading-[13px];
   }
 
-  .wimpole-footer__legal :is(p, nav, nav > div, ul, li),
-  .wimpole-footer__registration-short {
+  .tw .wimpole-footer__legal :is(p, nav, nav > div, ul),
+  .tw .wimpole-footer__registration-short {
     @apply inline;
+  }
+
+  .tw .wimpole-footer__legal-links li {
+    @apply inline-block;
+  }
+
+  .tw .wimpole-footer__legal-links li:not(:last-child)::after {
+    content: "\00a0·\00a0";
+    @apply mx-0;
   }
 }

@@ -15,7 +15,7 @@ if (! defined('ABSPATH')) {
 	exit; // Exit if accessed directly.
 }
 
-define('HELLO_ELEMENTOR_CHILD_VERSION', '2.0.0');
+define('HELLO_ELEMENTOR_CHILD_VERSION', '2.0.1');
 
 /**
  * Load child theme scripts & styles.
@@ -75,24 +75,6 @@ add_action('acf/init', function () {
 				'label' => __('Newsletter form shortcode', 'hello-elementor-child'),
 				'type' => 'text',
 				'instructions' => __('Paste the Gravity Forms or Elementor template shortcode for a newsletter form with one email field, an Email address placeholder and a Subscribe button.', 'hello-elementor-child'),
-			],
-			[
-				'key' => 'field_wimpole_footer_facebook',
-				'name' => 'wimpole_footer_facebook',
-				'label' => 'Facebook',
-				'type' => 'url',
-			],
-			[
-				'key' => 'field_wimpole_footer_instagram',
-				'name' => 'wimpole_footer_instagram',
-				'label' => 'Instagram',
-				'type' => 'url',
-			],
-			[
-				'key' => 'field_wimpole_footer_tiktok',
-				'name' => 'wimpole_footer_tiktok',
-				'label' => 'TikTok',
-				'type' => 'url',
 			],
 		],
 		'location' => [[[
