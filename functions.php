@@ -66,6 +66,7 @@ if (function_exists('acf_add_options_page')) {
 	]);
 }
 
+
 add_filter('elementor/frontend/print_google_fonts', '__return_false');
 
 add_filter('elementor/fonts/groups', function ($groups) {
@@ -74,6 +75,7 @@ add_filter('elementor/fonts/groups', function ($groups) {
 });
 
 add_filter('elementor/fonts/additional_fonts', function ($fonts) {
+	$fonts['Montserrat']    = 'theme_fonts';
 	$fonts['Josefin Sans']  = 'theme_fonts';
 	$fonts['Marcellus']     = 'theme_fonts';
 	$fonts['Pinyon Script'] = 'theme_fonts';
