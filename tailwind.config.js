@@ -22,6 +22,7 @@ module.exports = {
         "line": "var(--line)",
         "line-2": "var(--line-2)",
         blush: "var(--blush)",
+        "ink-deep": "var(--ink-deep)",
         // blue: "#496AE5",
         // brand: "#620f62",
       },
@@ -31,6 +32,8 @@ module.exports = {
     fontFamily: {
       body: "var(--f-body)",
       display: "var(--f-display)",
+      numeral: "var(--f-numeral)",
+      script: "var(--f-script)",
       bebas: ["Bebas", "Impact", "sans-serif"],
     },
   },

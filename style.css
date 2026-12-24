@@ -860,6 +860,10 @@ form.search-pill.is-loading::before {
   visibility: visible;
 }
 
+.tw .invisible {
+  visibility: hidden;
+}
+
 .tw .static {
   position: static;
 }
@@ -884,6 +888,18 @@ form.search-pill.is-loading::before {
   inset: 0 auto 0 0;
 }
 
+.tw .bottom-\[130px\] {
+  bottom: 130px;
+}
+
+.tw .bottom-\[26px\] {
+  bottom: 26px;
+}
+
+.tw .bottom-\[60px\] {
+  bottom: 60px;
+}
+
 .tw .left-2\/4 {
   left: 50%;
 }
@@ -892,8 +908,16 @@ form.search-pill.is-loading::before {
   left: -13px;
 }
 
+.tw .left-\[20px\] {
+  left: 20px;
+}
+
 .tw .left-\[3px\] {
   left: 3px;
+}
+
+.tw .left-\[56px\] {
+  left: 56px;
 }
 
 .tw .right-0 {
@@ -902,6 +926,14 @@ form.search-pill.is-loading::before {
 
 .tw .right-\[-6px\] {
   right: -6px;
+}
+
+.tw .right-\[56px\] {
+  right: 56px;
+}
+
+.tw .top-0 {
+  top: 0px;
 }
 
 .tw .top-2\/4 {
@@ -928,8 +960,16 @@ form.search-pill.is-loading::before {
   top: 2px;
 }
 
+.tw .top-\[56px\] {
+  top: 56px;
+}
+
 .tw .z-40 {
   z-index: 40;
+}
+
+.tw .z-\[2\] {
+  z-index: 2;
 }
 
 .tw .z-\[60\] {
@@ -943,6 +983,11 @@ form.search-pill.is-loading::before {
 .tw .mx-6 {
   margin-left: 1.5rem;
   margin-right: 1.5rem;
+}
+
+.tw .mx-\[16px\] {
+  margin-left: 16px;
+  margin-right: 16px;
 }
 
 .tw .mx-\[24px\] {
@@ -967,8 +1012,20 @@ form.search-pill.is-loading::before {
   margin-bottom: 12px;
 }
 
+.tw .mb-\[16px\] {
+  margin-bottom: 16px;
+}
+
 .tw .mb-\[18px\] {
   margin-bottom: 18px;
+}
+
+.tw .mb-\[20px\] {
+  margin-bottom: 20px;
+}
+
+.tw .mb-\[22px\] {
+  margin-bottom: 22px;
 }
 
 .tw .mb-\[3px\] {
@@ -987,6 +1044,14 @@ form.search-pill.is-loading::before {
   margin-left: -32px;
 }
 
+.tw .ml-\[-4px\] {
+  margin-left: -4px;
+}
+
+.tw .ml-\[-8px\] {
+  margin-left: -8px;
+}
+
 .tw .ml-\[12px\] {
   margin-left: 12px;
 }
@@ -997,6 +1062,14 @@ form.search-pill.is-loading::before {
 
 .tw .ml-auto {
   margin-left: auto;
+}
+
+.tw .mr-0 {
+  margin-right: 0px;
+}
+
+.tw .mr-\[15px\] {
+  margin-right: 15px;
 }
 
 .tw .mr-\[17px\] {
@@ -1027,6 +1100,10 @@ form.search-pill.is-loading::before {
   margin-top: 14px;
 }
 
+.tw .mt-\[16px\] {
+  margin-top: 16px;
+}
+
 .tw .mt-\[23px\] {
   margin-top: 23px;
 }
@@ -1037,6 +1114,10 @@ form.search-pill.is-loading::before {
 
 .tw .mt-\[25px\] {
   margin-top: 25px;
+}
+
+.tw .mt-\[26px\] {
+  margin-top: 26px;
 }
 
 .tw .mt-\[28px\] {
@@ -1065,6 +1146,10 @@ form.search-pill.is-loading::before {
 
 .tw .mt-\[4px\] {
   margin-top: 4px;
+}
+
+.tw .mt-\[50px\] {
+  margin-top: 50px;
 }
 
 .tw .mt-\[53px\] {
@@ -1097,6 +1182,10 @@ form.search-pill.is-loading::before {
 
 .tw .grid {
   display: grid;
+}
+
+.tw .inline-grid {
+  display: inline-grid;
 }
 
 .tw .hidden {
@@ -1135,6 +1224,10 @@ form.search-pill.is-loading::before {
   height: 28px;
 }
 
+.tw .h-\[2px\] {
+  height: 2px;
+}
+
 .tw .h-\[42px\] {
   height: 42px;
 }
@@ -1143,12 +1236,20 @@ form.search-pill.is-loading::before {
   height: 44px;
 }
 
+.tw .h-\[4px\] {
+  height: 4px;
+}
+
 .tw .h-\[52px\] {
   height: 52px;
 }
 
 .tw .h-\[61px\] {
   height: 61px;
+}
+
+.tw .h-\[700px\] {
+  height: 700px;
 }
 
 .tw .h-\[72px\] {
@@ -1227,6 +1328,10 @@ form.search-pill.is-loading::before {
   width: 44px;
 }
 
+.tw .w-\[46\%\] {
+  width: 46%;
+}
+
 .tw .w-\[5\.5px\] {
   width: 5.5px;
 }
@@ -1243,6 +1348,10 @@ form.search-pill.is-loading::before {
   width: 84px;
 }
 
+.tw .w-\[8px\] {
+  width: 8px;
+}
+
 .tw .w-\[92px\] {
   width: 92px;
 }
@@ -1253,6 +1362,10 @@ form.search-pill.is-loading::before {
 
 .tw .w-\[calc\(100\%-24px\)\] {
   width: calc(100% - 24px);
+}
+
+.tw .w-\[calc\(100\%-48px\)\] {
+  width: calc(100% - 48px);
 }
 
 .tw .w-auto {
@@ -1272,12 +1385,20 @@ form.search-pill.is-loading::before {
   min-width: 0px;
 }
 
+.tw .max-w-\[1392px\] {
+  max-width: 1392px;
+}
+
 .tw .max-w-\[1440px\] {
   max-width: 1440px;
 }
 
 .tw .max-w-\[180px\] {
   max-width: 180px;
+}
+
+.tw .max-w-\[440px\] {
+  max-width: 440px;
 }
 
 .tw .max-w-\[min\(170px\2c 100\%\)\] {
@@ -1312,6 +1433,10 @@ form.search-pill.is-loading::before {
 
 .tw .transform {
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.tw .cursor-pointer {
+  cursor: pointer;
 }
 
 .tw .list-none {
@@ -1360,6 +1485,10 @@ form.search-pill.is-loading::before {
 
 .tw .justify-between {
   justify-content: space-between;
+}
+
+.tw .gap-0 {
+  gap: 0px;
 }
 
 .tw .gap-2 {
@@ -1434,6 +1563,10 @@ form.search-pill.is-loading::before {
   gap: 68px;
 }
 
+.tw .gap-\[6px\] {
+  gap: 6px;
+}
+
 .tw .gap-\[8px\] {
   gap: 8px;
 }
@@ -1478,6 +1611,10 @@ form.search-pill.is-loading::before {
   overflow-wrap: break-word;
 }
 
+.tw .\!rounded-full {
+  border-radius: 9999px !important;
+}
+
 .tw .rounded-3xl {
   border-radius: 1.5rem;
 }
@@ -1502,6 +1639,14 @@ form.search-pill.is-loading::before {
   border-radius: 22px;
 }
 
+.tw .rounded-\[24px\] {
+  border-radius: 24px;
+}
+
+.tw .rounded-\[2px\] {
+  border-radius: 2px;
+}
+
 .tw .rounded-\[32px\] {
   border-radius: 32px;
 }
@@ -1512,6 +1657,10 @@ form.search-pill.is-loading::before {
 
 .tw .rounded-md {
   border-radius: 0.375rem;
+}
+
+.tw .\!border {
+  border-width: 1px !important;
 }
 
 .tw .border {
@@ -1551,12 +1700,34 @@ form.search-pill.is-loading::before {
   border-top-width: 0px;
 }
 
+.tw .\!border-solid {
+  border-style: solid !important;
+}
+
 .tw .border-solid {
   border-style: solid;
 }
 
 .tw .border-none {
   border-style: none;
+}
+
+.tw .\!border-\[\#232523\] {
+  --tw-border-opacity: 1 !important;
+  border-color: rgb(35 37 35 / var(--tw-border-opacity, 1)) !important;
+}
+
+.tw .\!border-transparent {
+  border-color: transparent !important;
+}
+
+.tw .\!border-white {
+  --tw-border-opacity: 1 !important;
+  border-color: rgb(255 255 255 / var(--tw-border-opacity, 1)) !important;
+}
+
+.tw .\!border-white\/80 {
+  border-color: rgb(255 255 255 / 0.8) !important;
 }
 
 .tw .border-\[\#e6e2dc\] {
@@ -1580,8 +1751,18 @@ form.search-pill.is-loading::before {
   border-color: transparent;
 }
 
+.tw .\!bg-\[\#232523\] {
+  --tw-bg-opacity: 1 !important;
+  background-color: rgb(35 37 35 / var(--tw-bg-opacity, 1)) !important;
+}
+
 .tw .\!bg-transparent {
   background-color: transparent !important;
+}
+
+.tw .\!bg-white {
+  --tw-bg-opacity: 1 !important;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1)) !important;
 }
 
 .tw .bg-\[\#2e77bc\] {
@@ -1592,6 +1773,11 @@ form.search-pill.is-loading::before {
 .tw .bg-\[\#b8b5a1\] {
   --tw-bg-opacity: 1;
   background-color: rgb(184 181 161 / var(--tw-bg-opacity, 1));
+}
+
+.tw .bg-\[\#c9bdb1\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(201 189 177 / var(--tw-bg-opacity, 1));
 }
 
 .tw .bg-\[\#e8c4b8\] {
@@ -1625,6 +1811,18 @@ form.search-pill.is-loading::before {
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
 }
 
+.tw .bg-white\/50 {
+  background-color: rgb(255 255 255 / 0.5);
+}
+
+.tw .bg-white\/\[0\.4\] {
+  background-color: rgb(255 255 255 / 0.4);
+}
+
+.tw .bg-\[linear-gradient\(180deg\2c transparent_30\%\2c rgba\(20\2c 20\2c 18\2c \.62\)_100\%\)\2c linear-gradient\(90deg\2c transparent_35\%\2c rgba\(20\2c 20\2c 18\2c \.35\)_100\%\)\] {
+  background-image: linear-gradient(180deg,transparent 30%,rgba(20,20,18,.62) 100%),linear-gradient(90deg,transparent 35%,rgba(20,20,18,.35) 100%);
+}
+
 .tw .object-contain {
   -o-object-fit: contain;
      object-fit: contain;
@@ -1633,6 +1831,15 @@ form.search-pill.is-loading::before {
 .tw .object-cover {
   -o-object-fit: cover;
      object-fit: cover;
+}
+
+.tw .object-\[var\(--pos\2c 50\%_50\%\)\] {
+  -o-object-position: var(--pos,50% 50%);
+     object-position: var(--pos,50% 50%);
+}
+
+.tw .\!p-0 {
+  padding: 0px !important;
 }
 
 .tw .p-0 {
@@ -1674,6 +1881,11 @@ form.search-pill.is-loading::before {
   padding-right: 18px;
 }
 
+.tw .px-\[26px\] {
+  padding-left: 26px;
+  padding-right: 26px;
+}
+
 .tw .px-\[64px\] {
   padding-left: 64px;
   padding-right: 64px;
@@ -1697,6 +1909,11 @@ form.search-pill.is-loading::before {
 .tw .py-\[11px\] {
   padding-top: 11px;
   padding-bottom: 11px;
+}
+
+.tw .py-\[15px\] {
+  padding-top: 15px;
+  padding-bottom: 15px;
 }
 
 .tw .py-\[8px\] {
@@ -1804,6 +2021,14 @@ form.search-pill.is-loading::before {
   text-align: center;
 }
 
+.tw .font-\[\'Josefin_Sans\'\2c sans-serif\] {
+  font-family: 'Josefin Sans',sans-serif;
+}
+
+.tw .font-\[\'Pinyon_Script\'\2c cursive\] {
+  font-family: 'Pinyon Script',cursive;
+}
+
 .tw .font-body {
   font-family: var(--f-body);
 }
@@ -1812,12 +2037,24 @@ form.search-pill.is-loading::before {
   font-family: var(--f-display);
 }
 
+.tw .font-script {
+  font-family: var(--f-script);
+}
+
+.tw .font-numeral {
+  font-family: var(--f-numeral);
+}
+
 .tw .text-\[10px\] {
   font-size: 10px;
 }
 
 .tw .text-\[11px\] {
   font-size: 11px;
+}
+
+.tw .text-\[120px\] {
+  font-size: 120px;
 }
 
 .tw .text-\[12px\] {
@@ -1830,6 +2067,14 @@ form.search-pill.is-loading::before {
 
 .tw .text-\[14px\] {
   font-size: 14px;
+}
+
+.tw .text-\[16px\] {
+  font-size: 16px;
+}
+
+.tw .text-\[17px\] {
+  font-size: 17px;
 }
 
 .tw .text-\[19px\] {
@@ -1850,6 +2095,14 @@ form.search-pill.is-loading::before {
 
 .tw .text-\[28px\] {
   font-size: 28px;
+}
+
+.tw .text-\[56px\] {
+  font-size: 56px;
+}
+
+.tw .text-\[92px\] {
+  font-size: 92px;
 }
 
 .tw .text-sm {
@@ -1886,6 +2139,10 @@ form.search-pill.is-loading::before {
   line-height: 1rem;
 }
 
+.tw .leading-\[0\.9\] {
+  line-height: 0.9;
+}
+
 .tw .leading-\[1\.25\] {
   line-height: 1.25;
 }
@@ -1900,6 +2157,10 @@ form.search-pill.is-loading::before {
 
 .tw .leading-\[1\.45\] {
   line-height: 1.45;
+}
+
+.tw .leading-\[1\.4\] {
+  line-height: 1.4;
 }
 
 .tw .leading-\[13px\] {
@@ -1934,12 +2195,20 @@ form.search-pill.is-loading::before {
   line-height: 36px;
 }
 
+.tw .leading-none {
+  line-height: 1;
+}
+
 .tw .leading-normal {
   line-height: 1.5;
 }
 
 .tw .leading-tight {
   line-height: 1.25;
+}
+
+.tw .tracking-\[-\.01em\] {
+  letter-spacing: -.01em;
 }
 
 .tw .tracking-\[\.04em\] {
@@ -1966,8 +2235,31 @@ form.search-pill.is-loading::before {
   letter-spacing: 0.16em;
 }
 
+.tw .tracking-\[0\.18em\] {
+  letter-spacing: 0.18em;
+}
+
 .tw .tracking-normal {
   letter-spacing: 0em;
+}
+
+.tw .\!text-\[\#232523\] {
+  --tw-text-opacity: 1 !important;
+  color: rgb(35 37 35 / var(--tw-text-opacity, 1)) !important;
+}
+
+.tw .\!text-ink {
+  color: var(--ink) !important;
+}
+
+.tw .\!text-white {
+  --tw-text-opacity: 1 !important;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1)) !important;
+}
+
+.tw .text-\[\#232523\] {
+  --tw-text-opacity: 1;
+  color: rgb(35 37 35 / var(--tw-text-opacity, 1));
 }
 
 .tw .text-\[var\(--muted\)\] {
@@ -2007,8 +2299,16 @@ form.search-pill.is-loading::before {
   text-underline-offset: 3px;
 }
 
+.tw .opacity-0 {
+  opacity: 0;
+}
+
 .tw .opacity-\[0\.4\] {
   opacity: 0.4;
+}
+
+.tw .opacity-\[0\.7\] {
+  opacity: 0.7;
 }
 
 .tw .opacity-\[0\.95\] {
@@ -2017,6 +2317,10 @@ form.search-pill.is-loading::before {
 
 .tw .mix-blend-multiply {
   mix-blend-mode: multiply;
+}
+
+.tw .outline {
+  outline-style: solid;
 }
 
 .tw .blur {
@@ -2034,8 +2338,20 @@ form.search-pill.is-loading::before {
   transition-duration: 150ms;
 }
 
+.tw .transition-\[opacity\2c visibility\] {
+  transition-property: opacity,visibility;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
 .tw .transition-all {
   transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.tw .transition-opacity {
+  transition-property: opacity;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
 }
@@ -2048,6 +2364,14 @@ form.search-pill.is-loading::before {
 
 .tw .duration-200 {
   transition-duration: 200ms;
+}
+
+.tw .duration-700 {
+  transition-duration: 700ms;
+}
+
+.tw .ease-\[ease\] {
+  transition-timing-function: ease;
 }
 
 .tw .\[background\:var\(--asw\)\] {
@@ -2095,16 +2419,41 @@ form.search-pill.is-loading::before {
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
+.tw .hover\:scale-\[1\.05\]:hover {
+  --tw-scale-x: 1.05;
+  --tw-scale-y: 1.05;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
 .tw .hover\:border-line-2:hover {
   border-color: var(--line-2);
+}
+
+.tw .hover\:\!bg-transparent:hover {
+  background-color: transparent !important;
+}
+
+.tw .hover\:\!bg-white:hover {
+  --tw-bg-opacity: 1 !important;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1)) !important;
 }
 
 .tw .hover\:bg-sand:hover {
   background-color: var(--sand);
 }
 
+.tw .hover\:\!text-\[\#232523\]:hover {
+  --tw-text-opacity: 1 !important;
+  color: rgb(35 37 35 / var(--tw-text-opacity, 1)) !important;
+}
+
 .tw .hover\:\!text-ink:hover {
   color: var(--ink) !important;
+}
+
+.tw .hover\:\!text-white:hover {
+  --tw-text-opacity: 1 !important;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1)) !important;
 }
 
 .tw .hover\:text-ink:hover {
@@ -2135,8 +2484,22 @@ form.search-pill.is-loading::before {
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
+.tw .focus\:\!bg-transparent:focus {
+  background-color: transparent !important;
+}
+
+.tw .focus\:\!bg-white:focus {
+  --tw-bg-opacity: 1 !important;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1)) !important;
+}
+
 .tw .focus\:\!text-ink:focus {
   color: var(--ink) !important;
+}
+
+.tw .focus\:\!text-white:focus {
+  --tw-text-opacity: 1 !important;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1)) !important;
 }
 
 .tw .focus-visible\:outline:focus-visible {
@@ -2158,6 +2521,25 @@ form.search-pill.is-loading::before {
 .tw :is(.group:hover .group-hover\:translate-x-\[3px\]) {
   --tw-translate-x: 3px;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.tw .data-\[theme\=dark\]\:text-\[\#232523\][data-theme="dark"] {
+  --tw-text-opacity: 1;
+  color: rgb(35 37 35 / var(--tw-text-opacity, 1));
+}
+
+.tw :is(.group[data-theme="dark"] .group-data-\[theme\=dark\]\:\!border-\[\#232523\]) {
+  --tw-border-opacity: 1 !important;
+  border-color: rgb(35 37 35 / var(--tw-border-opacity, 1)) !important;
+}
+
+.tw :is(.group[data-theme="dark"] .group-data-\[theme\=dark\]\:bg-\[rgba\(36\2c 36\2c 36\2c \.3\)\]) {
+  background-color: rgba(36,36,36,.3);
+}
+
+.tw :is(.group[data-theme="dark"] .group-data-\[theme\=dark\]\:\!text-\[\#232523\]) {
+  --tw-text-opacity: 1 !important;
+  color: rgb(35 37 35 / var(--tw-text-opacity, 1)) !important;
 }
 
 @media (max-width: 1360px) {
@@ -2305,17 +2687,77 @@ form.search-pill.is-loading::before {
 }
 
 @media not all and (min-width: 768px) {
+  .tw .max-md\:bottom-\[70px\] {
+    bottom: 70px;
+  }
+
+  .tw .max-md\:left-\[20px\] {
+    left: 20px;
+  }
+
+  .tw .max-md\:right-\[20px\] {
+    right: 20px;
+  }
+
   .tw .max-md\:mx-\[8px\] {
     margin-left: 8px;
     margin-right: 8px;
+  }
+
+  .tw .max-md\:mb-\[16px\] {
+    margin-bottom: 16px;
+  }
+
+  .tw .max-md\:mb-\[6px\] {
+    margin-bottom: 6px;
+  }
+
+  .tw .max-md\:ml-\[-2px\] {
+    margin-left: -2px;
+  }
+
+  .tw .max-md\:mt-0 {
+    margin-top: 0px;
+  }
+
+  .tw .max-md\:mt-\[12px\] {
+    margin-top: 12px;
   }
 
   .tw .max-md\:mt-\[8px\] {
     margin-top: 8px;
   }
 
+  .tw .max-md\:flex {
+    display: flex;
+  }
+
+  .tw .max-md\:hidden {
+    display: none;
+  }
+
+  .tw .max-md\:h-1\/2 {
+    height: 50%;
+  }
+
   .tw .max-md\:h-\[40px\] {
     height: 40px;
+  }
+
+  .tw .max-md\:h-\[560px\] {
+    height: 560px;
+  }
+
+  .tw .max-md\:w-\[calc\(100\%-16px\)\] {
+    width: calc(100% - 16px);
+  }
+
+  .tw .max-md\:w-full {
+    width: 100%;
+  }
+
+  .tw .max-md\:flex-1 {
+    flex: 1 1 0%;
   }
 
   .tw .max-md\:gap-\[12px\] {
@@ -2324,6 +2766,25 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:rounded-\[20px\] {
     border-radius: 20px;
+  }
+
+  .tw .max-md\:bg-\[linear-gradient\(180deg\2c transparent_30\%\2c rgba\(20\2c 20\2c 18\2c \.65\)_100\%\)\] {
+    background-image: linear-gradient(180deg,transparent 30%,rgba(20,20,18,.65) 100%);
+  }
+
+  .tw .max-md\:object-\[var\(--pos-m\2c 50\%_50\%\)\] {
+    -o-object-position: var(--pos-m,50% 50%);
+       object-position: var(--pos-m,50% 50%);
+  }
+
+  .tw .max-md\:px-\[20px\] {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .tw .max-md\:py-\[14px\] {
+    padding-top: 14px;
+    padding-bottom: 14px;
   }
 
   .tw .max-md\:pl-\[12px\] {
@@ -2338,8 +2799,36 @@ form.search-pill.is-loading::before {
     padding-right: 16px;
   }
 
+  .tw .max-md\:text-\[10px\] {
+    font-size: 10px;
+  }
+
+  .tw .max-md\:text-\[11px\] {
+    font-size: 11px;
+  }
+
   .tw .max-md\:text-\[13px\] {
     font-size: 13px;
+  }
+
+  .tw .max-md\:text-\[34px\] {
+    font-size: 34px;
+  }
+
+  .tw .max-md\:text-\[44px\] {
+    font-size: 44px;
+  }
+
+  .tw .max-md\:text-\[52px\] {
+    font-size: 52px;
+  }
+
+  .tw .max-md\:tracking-\[0\.16em\] {
+    letter-spacing: 0.16em;
+  }
+
+  .tw .max-md\:tracking-normal {
+    letter-spacing: 0em;
   }
 
   .tw .max-md\:before\:hidden::before {
@@ -2589,6 +3078,41 @@ form.search-pill.is-loading::before {
   }
 }
 
+@media (min-width: 768px) {
+  @media (max-width: 1360px) {
+    .tw .md\:max-\[1360px\]\:text-\[104px\] {
+      font-size: 104px;
+    }
+  }
+}
+
+.tw .\[\&\.is-active\]\:visible.is-active {
+  visibility: visible;
+}
+
+.tw .\[\&\.is-active\]\:w-\[24px\].is-active {
+  width: 24px;
+}
+
+.tw .\[\&\.is-active\]\:bg-white.is-active {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+
+.tw .\[\&\.is-active\]\:opacity-100.is-active {
+  opacity: 1;
+}
+
+.tw :is(.group[data-theme="dark"] .group-data-\[theme\=dark\]\:\[\&\.is-active\]\:bg-\[\#232523\].is-active) {
+  --tw-bg-opacity: 1;
+  background-color: rgb(35 37 35 / var(--tw-bg-opacity, 1));
+}
+
+.tw :is(.group[data-theme="dark"] .group-data-\[theme\=dark\]\:\[\&\.is-active\]\:bg-\[\#242424\].is-active) {
+  --tw-bg-opacity: 1;
+  background-color: rgb(36 36 36 / var(--tw-bg-opacity, 1));
+}
+
 @media (max-width: 760px) {
   .tw :is(.max-\[760px\]\:\[\&\>div\]\:inline>div) {
     display: inline;
@@ -2651,6 +3175,12 @@ form.search-pill.is-loading::before {
 
   .tw :is(.max-\[760px\]\:\[\&\>li\]\:flex-1>li) {
     flex: 1 1 0%;
+  }
+}
+
+@media not all and (min-width: 768px) {
+  .tw :is(.max-md\:\[\&_a\+a\]\:hidden a+a) {
+    display: none;
   }
 }
 
