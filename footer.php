@@ -101,13 +101,12 @@ $footer_menu_link_classes = '[&_a]:font-body [&_a]:font-normal [&_a]:text-inheri
 				<div class="mt-[31px] flex items-center gap-2.5 max-[1180px]:m-0 max-[760px]:gap-2">
 					<p class="w-[94px] whitespace-nowrap max-[1360px]:w-[84px] max-[760px]:hidden <?php echo esc_attr($footer_eyebrow_classes); ?>"><?php esc_html_e('Follow us', 'hello-elementor-child'); ?></p>
 					<?php foreach ($footer_socials as $social) : ?>
-						<?php $tag = $social['url'] ? 'a' : 'span'; ?>
-						<<?php echo $tag; ?> class="grid h-11 w-11 place-items-center rounded-full border border-solid border-ink-2 [&_svg]:block [&_svg]:h-[18px] [&_svg]:w-[18px]"
+						<a class="grid h-11 w-11 place-items-center rounded-full border border-solid border-ink-2 [&_svg]:block [&_svg]:h-[18px] [&_svg]:w-[18px]"
 							<?php if ($social['url']) : ?>
 								href="<?php echo esc_url($social['url']); ?>" aria-label="<?php echo esc_attr(sprintf(__('Follow us on %s', 'hello-elementor-child'), $social['label'])); ?>"
 							<?php endif; ?>>
 							<span aria-hidden="true"><?php echo $social['icon']; // Sanitized SVG from the announcement settings. ?></span>
-						</<?php echo $tag; ?>>
+						</a>
 					<?php endforeach; ?>
 				</div>
 			<?php endif; ?>

@@ -70,12 +70,14 @@ add_action('get_header', function () {
 	}
 
 	$shortcode = trim((string) get_field('wimpole_footer_newsletter', 'option'));
-	if (preg_match('/^\[gravityform\s+(.+)\]$/', $shortcode, $matches)) {
-		$attributes = shortcode_parse_atts($matches[1]);
-		$form_id = absint($attributes['id'] ?? 0);
-		if ($form_id) {
-			gravity_form_enqueue_scripts($form_id, filter_var($attributes['ajax'] ?? false, FILTER_VALIDATE_BOOLEAN));
-		}
+	if (!preg_match('/^\[gravityform\s+(.+)\]$/', $shortcode, $matches)) {
+		return;
+	}
+
+	$attributes = shortcode_parse_atts($matches[1]);
+	$form_id = absint($attributes['id'] ?? 0);
+	if ($form_id) {
+		gravity_form_enqueue_scripts($form_id, filter_var($attributes['ajax'] ?? false, FILTER_VALIDATE_BOOLEAN));
 	}
 });
 
