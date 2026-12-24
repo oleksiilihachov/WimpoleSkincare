@@ -427,6 +427,580 @@ body {
  * by plugins, then adds custom utility classes.
  */
 
+.wimpole-footer-wrap {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1440px;
+}
+
+.wimpole-footer {
+  margin-left: 1.5rem;
+  margin-right: 1.5rem;
+  margin-bottom: 1.5rem;
+  margin-top: 120px;
+  border-radius: 32px;
+  background-color: var(--ink);
+  padding-left: 2rem;
+  padding-right: 2rem;
+  padding-bottom: 33px;
+  padding-top: 2rem;
+  font-family: var(--f-body);
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.wimpole-footer :where(p, ul) {
+  margin: 0px;
+}
+
+.wimpole-footer :where(ul) {
+  list-style-type: none;
+  padding: 0px;
+}
+
+.wimpole-footer__top {
+  display: grid;
+  gap: 2rem;
+  border-width: 0px;
+  border-bottom-width: 1px;
+  border-style: solid;
+  border-color: var(--ink-2);
+  padding-bottom: 2.5rem;
+}
+
+.wimpole-footer__top--split {
+  grid-template-columns: 500px minmax(0, 1fr);
+  gap: 68px;
+}
+
+.wimpole-footer__eyebrow {
+  margin: 0px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  line-height: 13px;
+  letter-spacing: .16em;
+  color: var(--blush);
+}
+
+.wimpole-footer__newsletter {
+  min-height: 300px;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.wimpole-footer__newsletter h2 {
+  margin-bottom: 0px;
+  margin-top: 0.5rem;
+  font-family: var(--f-display);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 36px;
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.wimpole-footer__newsletter-copy {
+  margin-top: 45px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  line-height: 17px;
+  color: var(--muted);
+}
+
+.wimpole-footer__form {
+  --newsletter-button-height: 44px;
+  --newsletter-button-width: 110px;
+  margin-top: 53px;
+}
+
+.wimpole-footer__form :is(
+  form:has(> .gform_body):has(> .gform_footer),
+  .elementor-form-fields-wrapper:has(> .elementor-field-type-email):has(> .elementor-field-type-submit)
+) {
+  grid-template-columns: minmax(0, 1fr) auto;
+  position: relative;
+  margin: 0px;
+  display: grid;
+  align-items: flex-start;
+  gap: 0.5rem;
+  border-radius: 28px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--ink-2);
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 23px;
+  padding-right: 5px;
+}
+
+.wimpole-footer__form :is(.gform_body, .elementor-field-type-email, .elementor-field-type-submit) {
+  margin: 0px;
+  width: 100%;
+  min-width: 0px;
+  padding: 0px;
+}
+
+.wimpole-footer__form :is(.gform_footer, .elementor-field-type-submit) {
+  margin: 0px;
+  width: auto;
+  padding: 0px;
+}
+
+.wimpole-footer__form :is(.gfield--type-email .gfield_label, .elementor-field-type-email label) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.wimpole-footer__form form input[type="email"] {
+  min-height: var(--newsletter-button-height);
+  margin: 0px;
+  width: 100%;
+  min-width: 0px;
+  border-radius: 0px;
+  border-width: 0px;
+  background-color: transparent;
+  padding: 0px;
+  font-family: var(--f-body);
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.wimpole-footer__form form input[type="email"]::-moz-placeholder {
+  color: var(--muted);
+}
+
+.wimpole-footer__form form input[type="email"]::placeholder {
+  color: var(--muted);
+}
+
+.wimpole-footer__form form :is(button[type="submit"], input[type="submit"]) {
+  min-height: var(--newsletter-button-height);
+  min-width: var(--newsletter-button-width);
+  margin: 0px;
+  border-radius: 9999px;
+  border-width: 0px;
+  background-color: var(--blush);
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  padding-top: 0px;
+  padding-bottom: 0px;
+  font-family: var(--f-body);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: var(--ink);
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.wimpole-footer__form form :is(button[type="submit"], input[type="submit"]):hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(242 212 202 / var(--tw-bg-opacity, 1));
+  color: var(--ink);
+}
+
+.wimpole-footer__form form :is(input[type="email"], button[type="submit"], input[type="submit"]):focus-visible {
+  outline-style: solid;
+  outline-width: 2px;
+  outline-color: var(--blush);
+}
+
+.wimpole-footer__form .elementor-form-fields-wrapper > :not(.elementor-field-type-email, .elementor-field-type-submit) {
+  grid-column: 1 / -1;
+}
+
+.wimpole-footer__menus {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding-top: 0.5rem;
+}
+
+.wimpole-footer__links {
+  margin-top: 23px;
+  display: grid;
+  list-style-type: none;
+  gap: 15px;
+  padding: 0px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  line-height: 17px;
+}
+
+.wimpole-footer__links a,
+.wimpole-footer__legal-links a {
+  color: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.wimpole-footer__links a:hover,
+.wimpole-footer__legal-links a:hover {
+  text-decoration-line: underline;
+  text-underline-offset: 3px;
+}
+
+.wimpole-footer :where(a, button, input):focus-visible {
+  outline-style: solid;
+  outline-width: 2px;
+  outline-offset: 2px;
+  outline-color: var(--blush);
+}
+
+.wimpole-footer__brand {
+  display: flex;
+  min-height: 116px;
+  align-items: flex-start;
+  border-width: 0px;
+  border-bottom-width: 1px;
+  border-style: solid;
+  border-color: var(--ink-2);
+}
+
+.wimpole-footer__logo {
+  margin-right: 43px;
+  margin-top: 25px;
+  display: block;
+  width: 84px;
+  flex-shrink: 0;
+}
+
+.wimpole-footer__logo img {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.wimpole-footer__tagline {
+  margin-right: 17px;
+  margin-top: 47px;
+  width: 320px;
+  font-size: 13px;
+  line-height: 1rem;
+  color: var(--muted);
+}
+
+.wimpole-footer__social {
+  margin-top: 31px;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.wimpole-footer__social .wimpole-footer__eyebrow {
+  width: 94px;
+  white-space: nowrap;
+}
+
+.wimpole-footer__social a {
+  display: grid;
+  height: 2.75rem;
+  width: 2.75rem;
+  place-items: center;
+  border-radius: 9999px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--ink-2);
+}
+
+.wimpole-footer__payments {
+  margin-left: auto;
+  margin-top: 35px;
+  display: flex;
+  list-style-type: none;
+  gap: 0.5rem;
+  padding: 0px;
+}
+
+.wimpole-footer__payments li {
+  height: 34px;
+  width: 52px;
+  flex-shrink: 0;
+}
+
+.wimpole-footer__payments img {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+.wimpole-footer__amex {
+  display: grid;
+  place-items: center;
+  border-radius: 0.375rem;
+  --tw-bg-opacity: 1;
+  background-color: rgb(46 119 188 / var(--tw-bg-opacity, 1));
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+
+.wimpole-footer__amex abbr {
+  text-decoration-line: none;
+}
+
+.wimpole-footer__super {
+  display: grid;
+  place-items: center;
+  border-radius: 0.375rem;
+  border-width: 1px;
+  border-style: solid;
+  --tw-border-opacity: 1;
+  border-color: rgb(230 226 220 / var(--tw-border-opacity, 1));
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+
+.wimpole-footer__super img {
+  height: auto;
+  width: 77%;
+}
+
+.wimpole-footer__legal {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-top: 23px;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  line-height: 15px;
+  color: var(--muted);
+}
+
+.wimpole-footer__legal-links {
+  display: flex;
+  list-style-type: none;
+  flex-wrap: wrap;
+  row-gap: 0.25rem;
+  padding: 0px;
+}
+
+.wimpole-footer__legal-links li + li::before {
+  content: "·";
+  margin-left: 9.5px;
+  margin-right: 9.5px;
+}
+
+.wimpole-footer__registration-short {
+  display: none;
+}
+
+@media (max-width: 1360px) {
+  .wimpole-footer__top--split {
+    grid-template-columns: 420px minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .wimpole-footer__newsletter {
+    padding-left: 0px;
+    padding-right: 1rem;
+  }
+
+  .wimpole-footer__social .wimpole-footer__eyebrow {
+    width: 84px;
+  }
+
+  .wimpole-footer__tagline {
+    width: 240px;
+  }
+
+  .wimpole-footer__logo {
+    margin-right: 1.75rem;
+  }
+}
+
+@media (max-width: 1180px) {
+  .wimpole-footer__top--split {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+
+  .wimpole-footer__newsletter {
+    min-height: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-bottom: 0.5rem;
+    padding-top: 1rem;
+  }
+
+  .wimpole-footer__brand {
+    min-height: 0px;
+    flex-wrap: wrap;
+    align-items: center;
+    -moz-column-gap: 1.75rem;
+         column-gap: 1.75rem;
+    row-gap: 1.25rem;
+    padding-top: 25px;
+    padding-bottom: 25px;
+  }
+
+  .wimpole-footer__logo,
+  .wimpole-footer__tagline,
+  .wimpole-footer__social,
+  .wimpole-footer__payments {
+    margin: 0px;
+  }
+
+  .wimpole-footer__legal {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 760px) {
+  .wimpole-footer {
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+    margin-top: 3.5rem;
+    border-radius: 1.5rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-bottom: 31px;
+    padding-top: 0px;
+  }
+
+  .wimpole-footer__eyebrow {
+    font-size: 10px;
+    line-height: .75rem;
+  }
+
+  .wimpole-footer__top {
+    gap: 60px;
+    padding-bottom: 3rem;
+    padding-top: 2rem;
+  }
+
+  .wimpole-footer__newsletter {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+
+  .wimpole-footer__newsletter h2 {
+    margin-top: 5px;
+    font-size: min(22px, 5.65vw);
+    line-height: 1.75rem;
+  }
+
+  .wimpole-footer__newsletter-copy {
+    margin-top: 35px;
+    max-width: 300px;
+    font-size: 13px;
+    line-height: 1rem;
+  }
+
+  .wimpole-footer__form {
+    --newsletter-button-height: 40px;
+    --newsletter-button-width: 100px;
+    margin-top: 38px;
+  }
+
+  .wimpole-footer__form :is(
+    form:has(> .gform_body):has(> .gform_footer),
+    .elementor-form-fields-wrapper:has(> .elementor-field-type-email):has(> .elementor-field-type-submit)
+  ) {
+    padding-left: 17px;
+  }
+
+  .wimpole-footer__form form input[type="email"] {
+    font-size: 13px;
+  }
+
+  .wimpole-footer__form form :is(button[type="submit"], input[type="submit"]) {
+    font-size: 10px;
+  }
+
+  .wimpole-footer__menus {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    -moz-column-gap: 1.5rem;
+         column-gap: 1.5rem;
+    row-gap: 46px;
+    padding-top: 0px;
+  }
+
+  .wimpole-footer__links {
+    margin-top: 0.875rem;
+    gap: 0.75rem;
+    font-size: 13px;
+    line-height: 1rem;
+  }
+
+  .wimpole-footer__brand {
+    justify-content: space-between;
+    -moz-column-gap: 0px;
+         column-gap: 0px;
+    row-gap: 11px;
+    border-width: 0px;
+    padding-bottom: 0px;
+    padding-top: 19px;
+  }
+
+  .wimpole-footer__logo {
+    width: 72px;
+  }
+
+  .wimpole-footer__tagline,
+  .wimpole-footer__social .wimpole-footer__eyebrow,
+  .wimpole-footer__registration {
+    display: none;
+  }
+
+  .wimpole-footer__social {
+    gap: 0.5rem;
+  }
+
+  .wimpole-footer__payments {
+    width: 100%;
+    max-width: 324px;
+    gap: 0.375rem;
+  }
+
+  .wimpole-footer__payments li {
+    aspect-ratio: 52/34;
+    height: auto;
+    min-width: 0px;
+    flex: 1 1 0%;
+  }
+
+  .wimpole-footer__amex {
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+
+  .wimpole-footer__legal {
+    display: block;
+    padding-top: 1rem;
+    font-size: 11px;
+    line-height: 13px;
+  }
+
+  .wimpole-footer__legal :is(p, nav, nav > div, ul, li),
+  .wimpole-footer__registration-short {
+    display: inline;
+  }
+}
+
+/**
+ * This injects Tailwind's utility classes and any utility classes registered
+ * by plugins, then adds custom utility classes.
+ */
+
 .tw .sr-only {
   position: absolute;
   width: 1px;
