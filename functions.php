@@ -19,6 +19,12 @@ define('HELLO_ELEMENTOR_CHILD_VERSION', '2.0.1');
 
 require_once 'inc/search.php';
 
+add_action('elementor/widgets/register', static function ($widgets_manager) {
+	require_once __DIR__ . '/builder/class-our-brands-widget.php';
+
+	$widgets_manager->register(new Wimpole_Our_Brands_Widget());
+});
+
 /**
  * Load child theme scripts & styles.
  *

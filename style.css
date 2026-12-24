@@ -860,6 +860,10 @@ form.search-pill.is-loading::before {
   visibility: visible;
 }
 
+.tw .static {
+  position: static;
+}
+
 .tw .fixed {
   position: fixed;
 }
@@ -1103,6 +1107,14 @@ form.search-pill.is-loading::before {
   height: 2.75rem;
 }
 
+.tw .h-14 {
+  height: 3.5rem;
+}
+
+.tw .h-3\.5 {
+  height: 0.875rem;
+}
+
 .tw .h-\[112px\] {
   height: 112px;
 }
@@ -1155,6 +1167,14 @@ form.search-pill.is-loading::before {
   height: 100%;
 }
 
+.tw .max-h-10 {
+  max-height: 2.5rem;
+}
+
+.tw .max-h-14 {
+  max-height: 3.5rem;
+}
+
 .tw .min-h-\[116px\] {
   min-height: 116px;
 }
@@ -1169,6 +1189,10 @@ form.search-pill.is-loading::before {
 
 .tw .w-11 {
   width: 2.75rem;
+}
+
+.tw .w-3\.5 {
+  width: 0.875rem;
 }
 
 .tw .w-\[140px\] {
@@ -1231,6 +1255,10 @@ form.search-pill.is-loading::before {
   width: calc(100% - 24px);
 }
 
+.tw .w-auto {
+  width: auto;
+}
+
 .tw .w-full {
   width: 100%;
 }
@@ -1250,6 +1278,10 @@ form.search-pill.is-loading::before {
 
 .tw .max-w-\[180px\] {
   max-width: 180px;
+}
+
+.tw .max-w-\[min\(170px\2c 100\%\)\] {
+  max-width: min(170px, 100%);
 }
 
 .tw .max-w-full {
@@ -1318,6 +1350,10 @@ form.search-pill.is-loading::before {
   align-items: center;
 }
 
+.tw .items-baseline {
+  align-items: baseline;
+}
+
 .tw .justify-center {
   justify-content: center;
 }
@@ -1326,12 +1362,32 @@ form.search-pill.is-loading::before {
   justify-content: space-between;
 }
 
+.tw .gap-14 {
+  gap: 3.5rem;
+}
+
 .tw .gap-2 {
   gap: 0.5rem;
 }
 
 .tw .gap-2\.5 {
   gap: 0.625rem;
+}
+
+.tw .gap-3 {
+  gap: 0.75rem;
+}
+
+.tw .gap-3\.5 {
+  gap: 0.875rem;
+}
+
+.tw .gap-4 {
+  gap: 1rem;
+}
+
+.tw .gap-5 {
+  gap: 1.25rem;
 }
 
 .tw .gap-6 {
@@ -1422,6 +1478,14 @@ form.search-pill.is-loading::before {
   white-space: pre;
 }
 
+.tw .break-words {
+  overflow-wrap: break-word;
+}
+
+.tw .rounded-3xl {
+  border-radius: 1.5rem;
+}
+
 .tw .rounded-\[14px\] {
   border-radius: 14px;
 }
@@ -1432,6 +1496,10 @@ form.search-pill.is-loading::before {
 
 .tw .rounded-\[18px\] {
   border-radius: 18px;
+}
+
+.tw .rounded-\[20px\] {
+  border-radius: 20px;
 }
 
 .tw .rounded-\[22px\] {
@@ -1477,6 +1545,10 @@ form.search-pill.is-loading::before {
 
 .tw .border-r-0 {
   border-right-width: 0px;
+}
+
+.tw .border-t {
+  border-top-width: 1px;
 }
 
 .tw .border-t-0 {
@@ -1540,6 +1612,10 @@ form.search-pill.is-loading::before {
   background-color: rgba(35,37,35,0.45);
 }
 
+.tw .bg-\[var\(--stone\)\] {
+  background-color: var(--stone);
+}
+
 .tw .bg-blush {
   background-color: var(--blush);
 }
@@ -1548,9 +1624,18 @@ form.search-pill.is-loading::before {
   background-color: var(--ink);
 }
 
+.tw .bg-sand {
+  background-color: var(--sand);
+}
+
 .tw .bg-white {
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+
+.tw .object-contain {
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 
 .tw .object-cover {
@@ -1558,13 +1643,43 @@ form.search-pill.is-loading::before {
      object-fit: cover;
 }
 
+.tw .object-center {
+  -o-object-position: center;
+     object-position: center;
+}
+
+.tw .object-left {
+  -o-object-position: left;
+     object-position: left;
+}
+
 .tw .p-0 {
   padding: 0px;
+}
+
+.tw .px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.tw .px-5 {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.tw .px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
 }
 
 .tw .px-8 {
   padding-left: 2rem;
   padding-right: 2rem;
+}
+
+.tw .px-\[120px\] {
+  padding-left: 120px;
+  padding-right: 120px;
 }
 
 .tw .px-\[12px\] {
@@ -1585,6 +1700,11 @@ form.search-pill.is-loading::before {
 .tw .px-\[64px\] {
   padding-left: 64px;
   padding-right: 64px;
+}
+
+.tw .py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
 }
 
 .tw .py-8 {
@@ -1611,8 +1731,16 @@ form.search-pill.is-loading::before {
   padding-bottom: 2.5rem;
 }
 
+.tw .pb-6 {
+  padding-bottom: 1.5rem;
+}
+
 .tw .pb-\[10px\] {
   padding-bottom: 10px;
+}
+
+.tw .pb-\[18px\] {
+  padding-bottom: 18px;
 }
 
 .tw .pb-\[21px\] {
@@ -1651,6 +1779,18 @@ form.search-pill.is-loading::before {
   padding-top: 0.5rem;
 }
 
+.tw .pt-3 {
+  padding-top: 0.75rem;
+}
+
+.tw .pt-5 {
+  padding-top: 1.25rem;
+}
+
+.tw .pt-7 {
+  padding-top: 1.75rem;
+}
+
 .tw .pt-8 {
   padding-top: 2rem;
 }
@@ -1681,6 +1821,10 @@ form.search-pill.is-loading::before {
 
 .tw .pt-\[8px\] {
   padding-top: 8px;
+}
+
+.tw .text-center {
+  text-align: center;
 }
 
 .tw .font-body {
@@ -1777,6 +1921,10 @@ form.search-pill.is-loading::before {
   line-height: 1.35;
 }
 
+.tw .leading-\[1\.45\] {
+  line-height: 1.45;
+}
+
 .tw .leading-\[13px\] {
   line-height: 13px;
 }
@@ -1807,6 +1955,14 @@ form.search-pill.is-loading::before {
 
 .tw .leading-\[36px\] {
   line-height: 36px;
+}
+
+.tw .leading-normal {
+  line-height: 1.5;
+}
+
+.tw .leading-tight {
+  line-height: 1.25;
 }
 
 .tw .tracking-\[\.04em\] {
@@ -1891,10 +2047,20 @@ form.search-pill.is-loading::before {
   filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
 
+.tw .transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
 .tw .transition-all {
   transition-property: all;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
+}
+
+.tw .duration-200 {
+  transition-duration: 200ms;
 }
 
 .tw .\[background\:var\(--asw\)\] {
@@ -1937,12 +2103,20 @@ form.search-pill.is-loading::before {
   background-color: var(--ink-2);
 }
 
+.tw .hover\:border-line-2:hover {
+  border-color: var(--line-2);
+}
+
 .tw .hover\:bg-sand:hover {
   background-color: var(--sand);
 }
 
 .tw .hover\:\!text-ink:hover {
   color: var(--ink) !important;
+}
+
+.tw .hover\:text-ink:hover {
+  color: var(--ink);
 }
 
 .tw .hover\:underline:hover {
@@ -1957,8 +2131,60 @@ form.search-pill.is-loading::before {
   opacity: 0.88;
 }
 
+.tw .hover\:shadow-\[0_10px_24px_rgba\(55\2c 58\2c 54\2c \.08\)\]:hover {
+  --tw-shadow: 0 10px 24px rgba(55,58,54,.08);
+  --tw-shadow-colored: 0 10px 24px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.tw .hover\:shadow-\[0_8px_20px_rgba\(55\2c 58\2c 54\2c \.06\)\]:hover {
+  --tw-shadow: 0 8px 20px rgba(55,58,54,.06);
+  --tw-shadow-colored: 0 8px 20px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
 .tw .focus\:\!text-ink:focus {
   color: var(--ink) !important;
+}
+
+.tw .focus-visible\:outline:focus-visible {
+  outline-style: solid;
+}
+
+.tw .focus-visible\:outline-2:focus-visible {
+  outline-width: 2px;
+}
+
+.tw .focus-visible\:outline-offset-\[3px\]:focus-visible {
+  outline-offset: 3px;
+}
+
+.tw .focus-visible\:outline-ink:focus-visible {
+  outline-color: var(--ink);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tw .motion-safe\:transition-transform {
+    transition-property: transform;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+  }
+
+  .tw .motion-safe\:hover\:-translate-y-0\.5:hover {
+    --tw-translate-y: -0.125rem;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+  }
+
+  .tw :is(.group:hover .motion-safe\:group-hover\:translate-x-\[3px\]) {
+    --tw-translate-x: 3px;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tw .motion-reduce\:transition-none {
+    transition-property: none;
+  }
 }
 
 @media (max-width: 1360px) {
@@ -1992,6 +2218,13 @@ form.search-pill.is-loading::before {
 
   .tw .max-\[1360px\]\:pr-4 {
     padding-right: 1rem;
+  }
+}
+
+@media (max-width: 1280px) {
+  .tw .max-\[1280px\]\:px-16 {
+    padding-left: 4rem;
+    padding-right: 4rem;
   }
 }
 
@@ -2095,6 +2328,21 @@ form.search-pill.is-loading::before {
   }
 }
 
+@media (max-width: 1024px) {
+  .tw .max-\[1024px\]\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tw .max-\[1024px\]\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .tw .max-\[1024px\]\:px-10 {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
 @media not all and (min-width: 768px) {
   .tw .max-md\:mx-\[8px\] {
     margin-left: 8px;
@@ -2181,6 +2429,22 @@ form.search-pill.is-loading::before {
     display: none;
   }
 
+  .tw .max-\[760px\]\:h-11 {
+    height: 2.75rem;
+  }
+
+  .tw .max-\[760px\]\:h-14 {
+    height: 3.5rem;
+  }
+
+  .tw .max-\[760px\]\:max-h-10 {
+    max-height: 2.5rem;
+  }
+
+  .tw .max-\[760px\]\:max-h-11 {
+    max-height: 2.75rem;
+  }
+
   .tw .max-\[760px\]\:w-\[72px\] {
     width: 72px;
   }
@@ -2215,6 +2479,10 @@ form.search-pill.is-loading::before {
 
   .tw .max-\[760px\]\:gap-3 {
     gap: 0.75rem;
+  }
+
+  .tw .max-\[760px\]\:gap-9 {
+    gap: 2.25rem;
   }
 
   .tw .max-\[760px\]\:gap-\[60px\] {
@@ -2252,6 +2520,21 @@ form.search-pill.is-loading::before {
     padding-right: 0.5rem;
   }
 
+  .tw .max-\[760px\]\:px-3 {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .tw .max-\[760px\]\:px-4 {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .tw .max-\[760px\]\:px-5 {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
   .tw .max-\[760px\]\:px-6 {
     padding-left: 1.5rem;
     padding-right: 1.5rem;
@@ -2260,6 +2543,16 @@ form.search-pill.is-loading::before {
   .tw .max-\[760px\]\:py-0 {
     padding-top: 0px;
     padding-bottom: 0px;
+  }
+
+  .tw .max-\[760px\]\:py-3\.5 {
+    padding-top: 0.875rem;
+    padding-bottom: 0.875rem;
+  }
+
+  .tw .max-\[760px\]\:py-5 {
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
   }
 
   .tw .max-\[760px\]\:pb-0 {
@@ -2290,6 +2583,11 @@ form.search-pill.is-loading::before {
     padding-top: 19px;
   }
 
+  .tw .max-\[760px\]\:text-2xl {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+
   .tw .max-\[760px\]\:text-\[10px\] {
     font-size: 10px;
   }
@@ -2304,6 +2602,11 @@ form.search-pill.is-loading::before {
 
   .tw .max-\[760px\]\:text-\[min\(22px\2c 5\.65vw\)\] {
     font-size: min(22px, 5.65vw);
+  }
+
+  .tw .max-\[760px\]\:text-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
   }
 
   .tw .max-\[760px\]\:text-xs {
