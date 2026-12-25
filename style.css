@@ -1228,6 +1228,10 @@ form.search-pill.is-loading::before {
   height: 2px;
 }
 
+.tw .h-\[30px\] {
+  height: 30px;
+}
+
 .tw .h-\[42px\] {
   height: 42px;
 }
@@ -1246,6 +1250,10 @@ form.search-pill.is-loading::before {
 
 .tw .h-\[61px\] {
   height: 61px;
+}
+
+.tw .h-\[6px\] {
+  height: 6px;
 }
 
 .tw .h-\[700px\] {
@@ -1312,12 +1320,24 @@ form.search-pill.is-loading::before {
   width: 28px;
 }
 
+.tw .w-\[30px\] {
+  width: 30px;
+}
+
 .tw .w-\[320px\] {
   width: 320px;
 }
 
+.tw .w-\[380px\] {
+  width: 380px;
+}
+
 .tw .w-\[390px\] {
   width: 390px;
+}
+
+.tw .w-\[400px\] {
+  width: 400px;
 }
 
 .tw .w-\[42px\] {
@@ -1334,6 +1354,10 @@ form.search-pill.is-loading::before {
 
 .tw .w-\[5\.5px\] {
   width: 5.5px;
+}
+
+.tw .w-\[592px\] {
+  width: 592px;
 }
 
 .tw .w-\[64px\] {
@@ -1441,6 +1465,12 @@ form.search-pill.is-loading::before {
 
 .tw .list-none {
   list-style-type: none;
+}
+
+.tw .appearance-none {
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
 }
 
 .tw .grid-cols-4 {
@@ -1559,12 +1589,20 @@ form.search-pill.is-loading::before {
   gap: 4px;
 }
 
+.tw .gap-\[64px\] {
+  gap: 64px;
+}
+
 .tw .gap-\[68px\] {
   gap: 68px;
 }
 
 .tw .gap-\[6px\] {
   gap: 6px;
+}
+
+.tw .gap-\[80px\] {
+  gap: 80px;
 }
 
 .tw .gap-\[8px\] {
@@ -1823,6 +1861,10 @@ form.search-pill.is-loading::before {
   background-image: linear-gradient(180deg,transparent 30%,rgba(20,20,18,.62) 100%),linear-gradient(90deg,transparent 35%,rgba(20,20,18,.35) 100%);
 }
 
+.tw .bg-\[linear-gradient\(to_right\2c var\(--ink\)_var\(--p\2c 0\%\)\2c \#fff_var\(--p\2c 0\%\)\)\] {
+  background-image: linear-gradient(to right,var(--ink) var(--p,0%),#fff var(--p,0%));
+}
+
 .tw .object-contain {
   -o-object-fit: contain;
      object-fit: contain;
@@ -1844,6 +1886,10 @@ form.search-pill.is-loading::before {
 
 .tw .p-0 {
   padding: 0px;
+}
+
+.tw .p-\[72px\] {
+  padding: 72px;
 }
 
 .tw .px-2 {
@@ -1881,6 +1927,11 @@ form.search-pill.is-loading::before {
   padding-right: 18px;
 }
 
+.tw .px-\[24px\] {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
 .tw .px-\[26px\] {
   padding-left: 26px;
   padding-right: 26px;
@@ -1916,6 +1967,11 @@ form.search-pill.is-loading::before {
   padding-bottom: 15px;
 }
 
+.tw .py-\[19px\] {
+  padding-top: 19px;
+  padding-bottom: 19px;
+}
+
 .tw .py-\[8px\] {
   padding-top: 8px;
   padding-bottom: 8px;
@@ -1947,6 +2003,10 @@ form.search-pill.is-loading::before {
 
 .tw .pb-\[33px\] {
   padding-bottom: 33px;
+}
+
+.tw .pb-\[36px\] {
+  padding-bottom: 36px;
 }
 
 .tw .pl-\[15px\] {
@@ -2009,6 +2069,10 @@ form.search-pill.is-loading::before {
   padding-top: 23px;
 }
 
+.tw .pt-\[36px\] {
+  padding-top: 36px;
+}
+
 .tw .pt-\[4px\] {
   padding-top: 4px;
 }
@@ -2021,12 +2085,8 @@ form.search-pill.is-loading::before {
   text-align: center;
 }
 
-.tw .font-\[\'Josefin_Sans\'\2c sans-serif\] {
-  font-family: 'Josefin Sans',sans-serif;
-}
-
-.tw .font-\[\'Pinyon_Script\'\2c cursive\] {
-  font-family: 'Pinyon Script',cursive;
+.tw .font-\[\'Marcellus\'\2c Georgia\2c serif\] {
+  font-family: 'Marcellus',Georgia,serif;
 }
 
 .tw .font-body {
@@ -2037,12 +2097,12 @@ form.search-pill.is-loading::before {
   font-family: var(--f-display);
 }
 
-.tw .font-script {
-  font-family: var(--f-script);
-}
-
 .tw .font-numeral {
   font-family: var(--f-numeral);
+}
+
+.tw .font-script {
+  font-family: var(--f-script);
 }
 
 .tw .text-\[10px\] {
@@ -2067,6 +2127,10 @@ form.search-pill.is-loading::before {
 
 .tw .text-\[14px\] {
   font-size: 14px;
+}
+
+.tw .text-\[15px\] {
+  font-size: 15px;
 }
 
 .tw .text-\[16px\] {
@@ -2097,8 +2161,20 @@ form.search-pill.is-loading::before {
   font-size: 28px;
 }
 
+.tw .text-\[44px\] {
+  font-size: 44px;
+}
+
+.tw .text-\[48px\] {
+  font-size: 48px;
+}
+
 .tw .text-\[56px\] {
   font-size: 56px;
+}
+
+.tw .text-\[72px\] {
+  font-size: 72px;
 }
 
 .tw .text-\[92px\] {
@@ -2155,12 +2231,20 @@ form.search-pill.is-loading::before {
   line-height: 1.35;
 }
 
+.tw .leading-\[1\.3\] {
+  line-height: 1.3;
+}
+
 .tw .leading-\[1\.45\] {
   line-height: 1.45;
 }
 
 .tw .leading-\[1\.4\] {
   line-height: 1.4;
+}
+
+.tw .leading-\[1\.5\] {
+  line-height: 1.5;
 }
 
 .tw .leading-\[13px\] {
@@ -2179,8 +2263,16 @@ form.search-pill.is-loading::before {
   line-height: 20px;
 }
 
+.tw .leading-\[21px\] {
+  line-height: 21px;
+}
+
 .tw .leading-\[24px\] {
   line-height: 24px;
+}
+
+.tw .leading-\[26px\] {
+  line-height: 26px;
 }
 
 .tw .leading-\[27px\] {
@@ -2193,6 +2285,10 @@ form.search-pill.is-loading::before {
 
 .tw .leading-\[36px\] {
   line-height: 36px;
+}
+
+.tw .leading-\[84px\] {
+  line-height: 84px;
 }
 
 .tw .leading-none {
@@ -2262,6 +2358,11 @@ form.search-pill.is-loading::before {
   color: rgb(35 37 35 / var(--tw-text-opacity, 1));
 }
 
+.tw .text-\[\#b3b3b1\] {
+  --tw-text-opacity: 1;
+  color: rgb(179 179 177 / var(--tw-text-opacity, 1));
+}
+
 .tw .text-\[var\(--muted\)\] {
   color: var(--muted);
 }
@@ -2319,6 +2420,11 @@ form.search-pill.is-loading::before {
   mix-blend-mode: multiply;
 }
 
+.tw .outline-none {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
 .tw .outline {
   outline-style: solid;
 }
@@ -2346,6 +2452,12 @@ form.search-pill.is-loading::before {
 
 .tw .transition-all {
   transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.tw .transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
 }
@@ -2412,6 +2524,10 @@ form.search-pill.is-loading::before {
 .tw .before\:bg-ink-2::before {
   content: var(--tw-content);
   background-color: var(--ink-2);
+}
+
+.tw .last\:border-b:last-child {
+  border-bottom-width: 1px;
 }
 
 .tw .hover\:-translate-y-0\.5:hover {
@@ -2516,6 +2632,23 @@ form.search-pill.is-loading::before {
 
 .tw .focus-visible\:outline-ink:focus-visible {
   outline-color: var(--ink);
+}
+
+.tw :is(.group[open] .group-open\:hidden) {
+  display: none;
+}
+
+.tw :is(.group[open] .group-open\:bg-ink) {
+  background-color: var(--ink);
+}
+
+.tw :is(.group[open] .group-open\:pb-\[8px\]) {
+  padding-bottom: 8px;
+}
+
+.tw :is(.group[open] .group-open\:text-white) {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
 
 .tw :is(.group:hover .group-hover\:translate-x-\[3px\]) {
@@ -2760,8 +2893,24 @@ form.search-pill.is-loading::before {
     flex: 1 1 0%;
   }
 
+  .tw .max-md\:flex-col {
+    flex-direction: column;
+  }
+
+  .tw .max-md\:items-stretch {
+    align-items: stretch;
+  }
+
   .tw .max-md\:gap-\[12px\] {
     gap: 12px;
+  }
+
+  .tw .max-md\:gap-\[16px\] {
+    gap: 16px;
+  }
+
+  .tw .max-md\:gap-\[24px\] {
+    gap: 24px;
   }
 
   .tw .max-md\:rounded-\[20px\] {
@@ -2777,14 +2926,29 @@ form.search-pill.is-loading::before {
        object-position: var(--pos-m,50% 50%);
   }
 
+  .tw .max-md\:px-\[16px\] {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
   .tw .max-md\:px-\[20px\] {
     padding-left: 20px;
     padding-right: 20px;
   }
 
+  .tw .max-md\:px-\[22px\] {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
   .tw .max-md\:py-\[14px\] {
     padding-top: 14px;
     padding-bottom: 14px;
+  }
+
+  .tw .max-md\:py-\[32px\] {
+    padding-top: 32px;
+    padding-bottom: 32px;
   }
 
   .tw .max-md\:pl-\[12px\] {
@@ -2811,8 +2975,16 @@ form.search-pill.is-loading::before {
     font-size: 13px;
   }
 
+  .tw .max-md\:text-\[28px\] {
+    font-size: 28px;
+  }
+
   .tw .max-md\:text-\[34px\] {
     font-size: 34px;
+  }
+
+  .tw .max-md\:text-\[40px\] {
+    font-size: 40px;
   }
 
   .tw .max-md\:text-\[44px\] {
@@ -2821,6 +2993,10 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:text-\[52px\] {
     font-size: 52px;
+  }
+
+  .tw .max-md\:leading-\[60px\] {
+    line-height: 60px;
   }
 
   .tw .max-md\:tracking-\[0\.16em\] {
@@ -3111,6 +3287,79 @@ form.search-pill.is-loading::before {
 .tw :is(.group[data-theme="dark"] .group-data-\[theme\=dark\]\:\[\&\.is-active\]\:bg-\[\#242424\].is-active) {
   --tw-bg-opacity: 1;
   background-color: rgb(36 36 36 / var(--tw-bg-opacity, 1));
+}
+
+.tw .\[\&\:\:-moz-range-thumb\]\:h-\[16px\]::-moz-range-thumb {
+  height: 16px;
+}
+
+.tw .\[\&\:\:-moz-range-thumb\]\:w-\[16px\]::-moz-range-thumb {
+  width: 16px;
+}
+
+.tw .\[\&\:\:-moz-range-thumb\]\:rounded-full::-moz-range-thumb {
+  border-radius: 9999px;
+}
+
+.tw .\[\&\:\:-moz-range-thumb\]\:border-\[4px\]::-moz-range-thumb {
+  border-width: 4px;
+}
+
+.tw .\[\&\:\:-moz-range-thumb\]\:border-solid::-moz-range-thumb {
+  border-style: solid;
+}
+
+.tw .\[\&\:\:-moz-range-thumb\]\:border-white::-moz-range-thumb {
+  --tw-border-opacity: 1;
+  border-color: rgb(255 255 255 / var(--tw-border-opacity, 1));
+}
+
+.tw .\[\&\:\:-moz-range-thumb\]\:bg-ink::-moz-range-thumb {
+  background-color: var(--ink);
+}
+
+.tw .\[\&\:\:-webkit-details-marker\]\:hidden::-webkit-details-marker {
+  display: none;
+}
+
+.tw .\[\&\:\:-webkit-slider-thumb\]\:h-\[24px\]::-webkit-slider-thumb {
+  height: 24px;
+}
+
+.tw .\[\&\:\:-webkit-slider-thumb\]\:w-\[24px\]::-webkit-slider-thumb {
+  width: 24px;
+}
+
+.tw .\[\&\:\:-webkit-slider-thumb\]\:appearance-none::-webkit-slider-thumb {
+  -webkit-appearance: none;
+          appearance: none;
+}
+
+.tw .\[\&\:\:-webkit-slider-thumb\]\:rounded-full::-webkit-slider-thumb {
+  border-radius: 9999px;
+}
+
+.tw .\[\&\:\:-webkit-slider-thumb\]\:border-\[4px\]::-webkit-slider-thumb {
+  border-width: 4px;
+}
+
+.tw .\[\&\:\:-webkit-slider-thumb\]\:border-solid::-webkit-slider-thumb {
+  border-style: solid;
+}
+
+.tw .\[\&\:\:-webkit-slider-thumb\]\:border-white::-webkit-slider-thumb {
+  --tw-border-opacity: 1;
+  border-color: rgb(255 255 255 / var(--tw-border-opacity, 1));
+}
+
+.tw .\[\&\:\:-webkit-slider-thumb\]\:bg-ink::-webkit-slider-thumb {
+  background-color: var(--ink);
+}
+
+.tw .focus-visible\:\[\&\:\:-webkit-slider-thumb\]\:shadow-\[0_0_0_3px_rgba\(55\2c 58\2c 54\2c \.35\)\]::-webkit-slider-thumb:focus-visible {
+  --tw-shadow: 0 0 0 3px rgba(55,58,54,.35);
+  --tw-shadow-colored: 0 0 0 3px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
 @media (max-width: 760px) {
