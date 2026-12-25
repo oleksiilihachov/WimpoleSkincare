@@ -121,10 +121,10 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
         <section class="wmp-faq flex gap-[80px] font-body text-ink max-md:flex-col max-md:gap-[16px]">
             <div class="w-[380px] shrink-0 max-md:w-full">
                 <?php if ($s['eyebrow']) : ?>
-                    <p class="m-0 text-[11px] font-semibold tracking-[0.18em] uppercase leading-[16px]"><?php echo esc_html($s['eyebrow']); ?></p>
+                    <p class="m-0 text-[12px] font-semibold tracking-[0.18em] uppercase leading-[1.3]"><?php echo esc_html($s['eyebrow']); ?></p>
                 <?php endif; ?>
                 <?php if ($s['title']) : ?>
-                    <h2 class="mt-[12px] mb-0 font-display font-normal text-ink text-[44px] leading-[1.2] max-md:text-[28px]"><?php echo nl2br(esc_html($s['title'])); ?></h2>
+                    <h2 class="mt-[12px] mb-0 font-['Marcellus',Georgia,serif] font-normal text-ink text-[44px] leading-[1.2] max-md:text-[28px]"><?php echo nl2br(esc_html($s['title'])); ?></h2>
                 <?php endif; ?>
             </div>
 
@@ -132,7 +132,7 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
                 <?php foreach ($items as $item) : ?>
                     <details class="group border-0 border-t border-solid border-line last:border-b"<?php echo 'yes' === ($item['open'] ?? '') ? ' open' : ''; ?>>
                         <summary class="flex items-center justify-between gap-[16px] py-[19px] cursor-pointer list-none [&::-webkit-details-marker]:hidden group-open:pb-[8px]">
-                            <span class="font-display text-[20px] leading-[26px]"><?php echo esc_html($item['question']); ?></span>
+                            <span class="font-['Marcellus',Georgia,serif] text-[20px] leading-[26px]"><?php echo esc_html($item['question']); ?></span>
                             <span class="grid place-items-center shrink-0 w-[30px] h-[30px] rounded-full bg-sand text-ink transition-colors group-open:bg-ink group-open:text-white" aria-hidden="true">
                                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
                                     <path d="M2.5 7h9" />

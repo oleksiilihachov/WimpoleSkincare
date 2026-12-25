@@ -35,8 +35,6 @@ class Wimpole_Earnings_Calculator_Widget extends \Elementor\Widget_Base
     protected function register_controls()
     {
         $c = \Elementor\Controls_Manager::class;
-
-        // Texts
         $this->start_controls_section('section_text', ['label' => 'Text']);
 
         $this->add_control('eyebrow', [
@@ -130,7 +128,6 @@ class Wimpole_Earnings_Calculator_Widget extends \Elementor\Widget_Base
     protected function render()
     {
         $s = $this->get_settings_for_display();
-
         $min   = max(0, (int) $s['min']);
         $max   = max($min + 1, (int) $s['max']);
         $start = min($max, max($min, (int) $s['start']));
@@ -145,17 +142,17 @@ class Wimpole_Earnings_Calculator_Widget extends \Elementor\Widget_Base
 
             <div class="w-[592px] max-w-full min-w-0 max-md:w-full">
                 <?php if ($s['eyebrow']) : ?>
-                    <p class="m-0 text-[11px] font-semibold tracking-[0.18em] uppercase leading-[16px]"><?php echo esc_html($s['eyebrow']); ?></p>
+                    <p class="m-0 text-[12px] font-semibold tracking-[0.18em] uppercase leading-[1.3]"><?php echo esc_html($s['eyebrow']); ?></p>
                 <?php endif; ?>
                 <?php if ($s['title']) : ?>
-                    <h2 class="mt-[16px] mb-0 font-display font-normal text-ink text-[48px] leading-[1.2] max-md:text-[28px]"><?php echo nl2br(esc_html($s['title'])); ?></h2>
+                    <h2 class="mt-[16px] mb-0 font-['Marcellus',Georgia,serif] font-normal text-ink text-[48px] leading-[1.2] max-md:text-[28px]"><?php echo nl2br(esc_html($s['title'])); ?></h2>
                 <?php endif; ?>
                 <?php if ($s['note']) : ?>
                     <p class="mt-[16px] mb-0 text-[14px] leading-[1.5] text-ink-2"><?php echo esc_html($s['note']); ?></p>
                 <?php endif; ?>
 
                 <?php if ($s['slider_label']) : ?>
-                    <label class="block mt-[16px] text-[11px] font-semibold tracking-[0.18em] uppercase leading-[16px]" for="<?php echo esc_attr($id); ?>"><?php echo esc_html($s['slider_label']); ?></label>
+                    <label class="block mt-[16px] text-[12px] font-semibold tracking-[0.18em] uppercase leading-[1.3]" for="<?php echo esc_attr($id); ?>"><?php echo esc_html($s['slider_label']); ?></label>
                 <?php endif; ?>
 
                 <input id="<?php echo esc_attr($id); ?>"
@@ -178,12 +175,12 @@ class Wimpole_Earnings_Calculator_Widget extends \Elementor\Widget_Base
                 </p>
             </div>
 
-            <div class="w-[400px] shrink-0 px-[24px] pt-[36px] pb-[36px] rounded-[20px] bg-ink-deep text-white text-center max-md:w-full max-md:px-[16px]" aria-live="polite">
+            <div class="w-[400px] shrink-0 px-[24px] pt-[36px] pb-[36px] rounded-[20px] bg-ink text-white text-center max-md:w-full max-md:px-[16px]" aria-live="polite">
                 <?php if ($s['result_label']) : ?>
-                    <p class="m-0 text-[11px] font-semibold tracking-[0.18em] uppercase leading-[16px] text-white/70"><?php echo esc_html($s['result_label']); ?></p>
+                    <p class="m-0 text-[12px] font-semibold tracking-[0.18em] uppercase leading-[1.3] text-[#b3b3b1]"><?php echo esc_html($s['result_label']); ?></p>
                 <?php endif; ?>
                 <p class="wmp-calc__month mt-[8px] mb-0 font-numeral font-semibold text-[72px] leading-[84px] max-md:text-[52px] max-md:leading-[60px]">£<?php echo esc_html($this->money($month)); ?></p>
-                <p class="mt-[8px] mb-0 text-[13px] leading-[21px] text-white/70">
+                <p class="mt-[8px] mb-0 text-[13px] leading-[21px] text-[#b3b3b1]">
                     <?php echo esc_html($s['month_text']); ?> ·
                     <span class="wmp-calc__year">£<?php echo esc_html($this->money($month * 12)); ?></span>
                     <?php echo esc_html($s['year_text']); ?>
