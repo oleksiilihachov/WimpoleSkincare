@@ -63,8 +63,9 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
             'label_block' => true,
         ]);
         $item->add_control('answer', [
-            'label' => 'Answer',
-            'type'  => $c::TEXTAREA,
+            'label'       => 'Answer',
+            'type'        => $c::TEXTAREA,
+            'description' => 'Allowed: links, bold, italic, lists. Empty answers are hidden.',
             'rows'  => 4,
         ]);
         $item->add_control('open', [
@@ -106,13 +107,39 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
             ],
         ]);
 
+        $this->add_control('schema', [
+            'label'        => 'Include schema',
+            'type'         => $c::SWITCHER,
+            'default'      => 'yes',
+            'return_value' => 'yes',
+            'separator'    => 'before',
+            'description'  => 'Adds FAQPage structured data for Google. Use it on one FAQ per page only.',
+        ]);
+
         $this->end_controls_section();
     }
 
     protected function render()
     {
-        $s     = $this->get_settings_for_display();
-        $items = array_filter($s['items'] ?? [], static fn($i) => ! empty($i['question']));
+        $s        = $this->get_settings_for_display();
+        $allowed  = ['p' => [], 'br' => [], 'ul' => [], 'ol' => [], 'li' => [], 'strong' => [], 'em' => [], 'a' => ['href' => []]];
+        $items    = [];
+        $entities = [];
+
+        foreach ($s['items'] ?? [] as $item) {
+            $question = trim(wp_strip_all_tags($item['question'] ?? ''));
+            $answer   = trim(wp_kses($item['answer'] ?? '', $allowed));
+
+            if (! $question || ! $answer) {
+                continue;
+            }
+            $items[]    = ['question' => $question, 'answer' => $answer, 'open' => $item['open'] ?? ''];
+            $entities[] = [
+                '@type'          => 'Question',
+                'name'           => $question,
+                'acceptedAnswer' => ['@type' => 'Answer', 'text' => $answer],
+            ];
+        }
 
         if (! $items) {
             return;
@@ -130,7 +157,7 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
 
             <div class="flex-1 min-w-0">
                 <?php foreach ($items as $item) : ?>
-                    <details class="group border-0 border-t border-solid border-line last:border-b"<?php echo 'yes' === ($item['open'] ?? '') ? ' open' : ''; ?>>
+                    <details class="group border-0 border-t border-solid border-line last:border-b"<?php echo 'yes' === $item['open'] ? ' open' : ''; ?>>
                         <summary class="flex items-center justify-between gap-[16px] py-[19px] cursor-pointer list-none [&::-webkit-details-marker]:hidden group-open:pb-[8px]">
                             <span class="font-['Marcellus',Georgia,serif] text-[20px] leading-[26px]"><?php echo esc_html($item['question']); ?></span>
                             <span class="grid place-items-center shrink-0 w-[30px] h-[30px] rounded-full bg-sand text-ink transition-colors group-open:bg-ink group-open:text-white" aria-hidden="true">
@@ -140,13 +167,18 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
                                 </svg>
                             </span>
                         </summary>
-                        <?php if (! empty($item['answer'])) : ?>
-                            <p class="m-0 pb-[18px] text-[15px] leading-[24px] text-ink-2"><?php echo nl2br(esc_html($item['answer'])); ?></p>
-                        <?php endif; ?>
+                        <div class="pb-[18px] text-[15px] leading-[24px] text-ink-2 [&_p]:m-0 [&_p+p]:mt-[8px] [&_ul]:my-[8px] [&_ul]:pl-[20px] [&_ol]:my-[8px] [&_ol]:pl-[20px] [&_a]:text-ink [&_a]:underline"><?php echo wpautop($item['answer']); ?></div>
                     </details>
                 <?php endforeach; ?>
             </div>
         </section>
 <?php
+        if ('yes' === $s['schema'] && $entities) {
+            echo '<script type="application/ld+json">' . wp_json_encode([
+                '@context'   => 'https://schema.org',
+                '@type'      => 'FAQPage',
+                'mainEntity' => $entities,
+            ], JSON_UNESCAPED_UNICODE) . '</script>';
+        }
     }
 }

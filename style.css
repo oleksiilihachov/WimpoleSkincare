@@ -2211,6 +2211,10 @@ form.search-pill.is-loading::before {
   text-transform: uppercase;
 }
 
+.tw .italic {
+  font-style: italic;
+}
+
 .tw .leading-4 {
   line-height: 1rem;
 }
@@ -3469,6 +3473,14 @@ form.search-pill.is-loading::before {
   color: inherit;
 }
 
+.tw :is(.\[\&_a\]\:text-ink a) {
+  color: var(--ink);
+}
+
+.tw :is(.\[\&_a\]\:underline a) {
+  text-decoration-line: underline;
+}
+
 .tw :is(.\[\&_a\]\:no-underline a) {
   text-decoration-line: none;
 }
@@ -3483,6 +3495,23 @@ form.search-pill.is-loading::before {
 
 .tw :is(.\[\&_a\]\:\[overflow-wrap\:anywhere\] a) {
   overflow-wrap: anywhere;
+}
+
+.tw :is(.\[\&_ol\]\:my-\[8px\] ol) {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.tw :is(.\[\&_ol\]\:pl-\[20px\] ol) {
+  padding-left: 20px;
+}
+
+.tw :is(.\[\&_p\+p\]\:mt-\[8px\] p+p) {
+  margin-top: 8px;
+}
+
+.tw :is(.\[\&_p\]\:m-0 p) {
+  margin: 0px;
 }
 
 .tw :is(.\[\&_svg\]\:block svg) {
@@ -3505,5 +3534,14 @@ form.search-pill.is-loading::before {
   .tw :is(.max-md\:\[\&_svg\]\:w-\[16px\] svg) {
     width: 16px;
   }
+}
+
+.tw :is(.\[\&_ul\]\:my-\[8px\] ul) {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.tw :is(.\[\&_ul\]\:pl-\[20px\] ul) {
+  padding-left: 20px;
 }
 
