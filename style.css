@@ -1000,6 +1000,11 @@ form.search-pill.is-loading::before {
   margin-right: auto;
 }
 
+.tw .mx-0 {
+  margin-left: 0px;
+  margin-right: 0px;
+}
+
 .tw .mb-0 {
   margin-bottom: 0px;
 }
@@ -1172,6 +1177,18 @@ form.search-pill.is-loading::before {
   margin-top: 72px;
 }
 
+.tw .ml-\[8px\] {
+  margin-left: 8px;
+}
+
+.tw .mt-\[10px\] {
+  margin-top: 10px;
+}
+
+.tw .mt-\[22px\] {
+  margin-top: 22px;
+}
+
 .tw .box-border {
   box-sizing: border-box;
 }
@@ -1292,6 +1309,10 @@ form.search-pill.is-loading::before {
   height: 80px;
 }
 
+.tw .\!h-\[72px\] {
+  height: 72px !important;
+}
+
 .tw .max-h-14 {
   max-height: 3.5rem;
 }
@@ -1314,6 +1335,10 @@ form.search-pill.is-loading::before {
 
 .tw .min-h-\[300px\] {
   min-height: 300px;
+}
+
+.tw .min-h-\[92px\] {
+  min-height: 92px;
 }
 
 .tw .w-11 {
@@ -1677,6 +1702,12 @@ form.search-pill.is-loading::before {
   overscroll-behavior: contain;
 }
 
+.tw .truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .tw .whitespace-nowrap {
   white-space: nowrap;
 }
@@ -1735,6 +1766,14 @@ form.search-pill.is-loading::before {
 
 .tw .rounded-md {
   border-radius: 0.375rem;
+}
+
+.tw .\!rounded-\[10px\] {
+  border-radius: 10px !important;
+}
+
+.tw .rounded-\[10px\] {
+  border-radius: 10px;
 }
 
 .tw .\!border {
@@ -2153,6 +2192,22 @@ form.search-pill.is-loading::before {
   padding-top: 8px;
 }
 
+.tw .pb-\[26px\] {
+  padding-bottom: 26px;
+}
+
+.tw .pl-\[12px\] {
+  padding-left: 12px;
+}
+
+.tw .pr-\[27px\] {
+  padding-right: 27px;
+}
+
+.tw .pt-\[32px\] {
+  padding-top: 32px;
+}
+
 .tw .text-center {
   text-align: center;
 }
@@ -2261,6 +2316,10 @@ form.search-pill.is-loading::before {
 .tw .text-xs {
   font-size: 0.75rem;
   line-height: 1rem;
+}
+
+.tw .text-\[30px\] {
+  font-size: 30px;
 }
 
 .tw .font-bold {
@@ -2939,6 +2998,11 @@ form.search-pill.is-loading::before {
     margin-right: 8px;
   }
 
+  .tw .max-md\:my-\[16px\] {
+    margin-top: 16px;
+    margin-bottom: 16px;
+  }
+
   .tw .max-md\:mb-\[16px\] {
     margin-bottom: 16px;
   }
@@ -2999,6 +3063,22 @@ form.search-pill.is-loading::before {
     height: auto;
   }
 
+  .tw .max-md\:\!h-\[60px\] {
+    height: 60px !important;
+  }
+
+  .tw .max-md\:h-\[76px\] {
+    height: 76px;
+  }
+
+  .tw .max-md\:h-\[60px\] {
+    height: 60px;
+  }
+
+  .tw .max-md\:min-h-\[76px\] {
+    min-height: 76px;
+  }
+
   .tw .max-md\:w-\[calc\(100\%-16px\)\] {
     width: calc(100% - 16px);
   }
@@ -3009,6 +3089,10 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:w-\[130px\] {
     width: 130px;
+  }
+
+  .tw .max-md\:w-\[48px\] {
+    width: 48px;
   }
 
   .tw .max-md\:flex-1 {
@@ -3039,6 +3123,18 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:gap-\[24px\] {
     gap: 24px;
+  }
+
+  .tw .max-md\:gap-\[10px\] {
+    gap: 10px;
+  }
+
+  .tw .max-md\:gap-\[8px\] {
+    gap: 8px;
+  }
+
+  .tw .max-md\:whitespace-normal {
+    white-space: normal;
   }
 
   .tw .max-md\:rounded-\[20px\] {
@@ -3079,6 +3175,21 @@ form.search-pill.is-loading::before {
     padding-bottom: 32px;
   }
 
+  .tw .max-md\:px-\[10px\] {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .tw .max-md\:px-\[12px\] {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .tw .max-md\:py-\[6px\] {
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+
   .tw .max-md\:pl-\[12px\] {
     padding-left: 12px;
   }
@@ -3093,6 +3204,14 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:pt-0 {
     padding-top: 0px;
+  }
+
+  .tw .max-md\:pb-\[18px\] {
+    padding-bottom: 18px;
+  }
+
+  .tw .max-md\:pt-\[20px\] {
+    padding-top: 20px;
   }
 
   .tw .max-md\:text-\[10px\] {
@@ -3129,6 +3248,14 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:text-\[9px\] {
     font-size: 9px;
+  }
+
+  .tw .max-md\:text-\[12px\] {
+    font-size: 12px;
+  }
+
+  .tw .max-md\:text-\[22px\] {
+    font-size: 22px;
   }
 
   .tw .max-md\:leading-\[60px\] {
@@ -3644,6 +3771,14 @@ form.search-pill.is-loading::before {
 
 .tw :is(.\[\&_a\]\:\[overflow-wrap\:anywhere\] a) {
   overflow-wrap: anywhere;
+}
+
+.tw :is(.\[\&_del\]\:opacity-60 del) {
+  opacity: 0.6;
+}
+
+.tw :is(.\[\&_ins\]\:no-underline ins) {
+  text-decoration-line: none;
 }
 
 .tw :is(.\[\&_ol\]\:my-\[8px\] ol) {
