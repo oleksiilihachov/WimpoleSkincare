@@ -1,0 +1,4 @@
+.shop-sidebar {
+    scrollbar-width: thin;
+    scrollbar-color: var(--line-2) transparent;
+}

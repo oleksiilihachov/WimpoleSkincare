@@ -172,7 +172,7 @@ class Wimpole_Hero_Slider_Widget extends \Elementor\Widget_Base
         $total = count($slides);
         $delay = 'yes' === $settings['autoplay'] ? max(2, (int) $settings['delay']) * 1000 : 0;
 ?>
-        <section class="wmp-hero relative w-[calc(100%-48px)] max-w-[1392px] mx-auto mt-[16px] h-[700px] rounded-[24px] overflow-hidden bg-[#c9bdb1] max-md:w-[calc(100%-16px)] max-md:h-[560px] max-md:mt-[12px] max-md:rounded-[20px]"
+        <section class="wmp-hero relative w-[calc(100%-48px)] max-w-[1440px] mx-auto mt-[16px] h-[700px] rounded-[24px] overflow-hidden bg-[#c9bdb1] max-md:w-[calc(100%-16px)] max-md:h-[560px] max-md:mt-[12px] max-md:rounded-[20px]"
             aria-roledescription="carousel"
             aria-label="Featured"
             data-delay="<?php echo (int) $delay; ?>">

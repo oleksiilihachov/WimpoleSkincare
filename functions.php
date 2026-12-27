@@ -19,6 +19,8 @@ define('HELLO_ELEMENTOR_CHILD_VERSION', '2.0.1');
 
 require_once 'inc/search.php';
 require_once 'inc/elementor/init.php';
+require_once 'inc/wimpole-taxonomies.php';
+require_once 'inc/wimpole-shop.php';
 
 /**
  * Load child theme scripts & styles.

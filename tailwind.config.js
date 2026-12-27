@@ -6,6 +6,7 @@ module.exports = {
     "./functions.php",
     "./blocks/**/*.php",
     "./woocommerce/**/*.php",
+    "./template-parts/**/*.php",
     "./builder/**/*.php",
     "./inc/view/**/*.php",
     "./inc/elementor/**/*.php",
