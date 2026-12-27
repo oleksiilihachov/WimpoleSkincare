@@ -148,7 +148,7 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
         <section class="wmp-faq flex gap-[80px] font-body text-ink max-md:flex-col max-md:gap-[16px]">
             <div class="w-[380px] shrink-0 max-md:w-full">
                 <?php if ($s['eyebrow']) : ?>
-                    <p class="m-0 text-[12px] font-semibold tracking-[0.18em] uppercase leading-[1.3]"><?php echo esc_html($s['eyebrow']); ?></p>
+                    <p class="m-0 text-[12px] font-semibold tracking-[0.18em] uppercase leading-[1.3] text-ink-2"><?php echo esc_html($s['eyebrow']); ?></p>
                 <?php endif; ?>
                 <?php if ($s['title']) : ?>
                     <h2 class="mt-[12px] mb-0 font-['Marcellus',Georgia,serif] font-normal text-ink text-[44px] leading-[1.2] max-md:text-[28px]"><?php echo nl2br(esc_html($s['title'])); ?></h2>
