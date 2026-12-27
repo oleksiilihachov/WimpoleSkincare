@@ -2721,10 +2721,6 @@ form.search-pill.is-loading::before {
   color: var(--ink) !important;
 }
 
-.tw .\!text-ink-2 {
-  color: var(--ink-2) !important;
-}
-
 .tw .\!text-white {
   --tw-text-opacity: 1 !important;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1)) !important;
@@ -3226,10 +3222,6 @@ form.search-pill.is-loading::before {
     display: grid;
   }
 
-  .tw .max-lg\:\!hidden {
-    display: none !important;
-  }
-
   .tw .max-lg\:hidden {
     display: none;
   }
@@ -3279,10 +3271,6 @@ form.search-pill.is-loading::before {
 
   .tw .max-lg\:pb-\[56px\] {
     padding-bottom: 56px;
-  }
-
-  .tw .max-lg\:pt-\[20px\] {
-    padding-top: 20px;
   }
 
   .tw .max-lg\:text-\[42px\] {
@@ -3337,12 +3325,12 @@ form.search-pill.is-loading::before {
     order: 1;
   }
 
-  .tw .max-md\:order-3 {
-    order: 3;
-  }
-
   .tw .max-md\:order-2 {
     order: 2;
+  }
+
+  .tw .max-md\:order-3 {
+    order: 3;
   }
 
   .tw .max-md\:col-span-full {
@@ -3418,6 +3406,10 @@ form.search-pill.is-loading::before {
     height: 40px;
   }
 
+  .tw .max-md\:h-\[43px\] {
+    height: 43px;
+  }
+
   .tw .max-md\:h-\[560px\] {
     height: 560px;
   }
@@ -3432,10 +3424,6 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:h-auto {
     height: auto;
-  }
-
-  .tw .max-md\:h-\[43px\] {
-    height: 43px;
   }
 
   .tw .max-md\:min-h-\[76px\] {
@@ -3504,12 +3492,12 @@ form.search-pill.is-loading::before {
     gap: 24px;
   }
 
-  .tw .max-md\:gap-\[8px\] {
-    gap: 8px;
-  }
-
   .tw .max-md\:gap-\[6px\] {
     gap: 6px;
+  }
+
+  .tw .max-md\:gap-\[8px\] {
+    gap: 8px;
   }
 
   .tw .max-md\:gap-x-\[8px\] {
@@ -3558,6 +3546,11 @@ form.search-pill.is-loading::before {
     padding-right: 22px;
   }
 
+  .tw .max-md\:px-\[6px\] {
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+
   .tw .max-md\:px-\[8px\] {
     padding-left: 8px;
     padding-right: 8px;
@@ -3576,11 +3569,6 @@ form.search-pill.is-loading::before {
   .tw .max-md\:py-\[6px\] {
     padding-top: 6px;
     padding-bottom: 6px;
-  }
-
-  .tw .max-md\:px-\[6px\] {
-    padding-left: 6px;
-    padding-right: 6px;
   }
 
   .tw .max-md\:pl-\[12px\] {
