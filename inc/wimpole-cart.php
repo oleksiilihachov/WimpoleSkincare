@@ -43,6 +43,15 @@ function wimpole_free_delivery(): ?array
             continue;
         }
 
+        // With "amount OR coupon", a free shipping coupon unlocks delivery on its own.
+        if ($method->requires === 'either') {
+            foreach ($cart->get_coupons() as $coupon) {
+                if ($coupon->get_free_shipping() && $coupon->is_valid()) {
+                    return ['left' => 0, 'percent' => 100];
+                }
+            }
+        }
+
         // Same sum WooCommerce compares with the minimum.
         $spent = (float) $cart->get_displayed_subtotal();
 

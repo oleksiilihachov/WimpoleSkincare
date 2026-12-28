@@ -23,7 +23,11 @@ if (! defined('ABSPATH')) {
             </button>
         </header>
 
-        <p data-cart-added hidden class="!mt-[12px] !mb-0 mx-[32px] max-md:mx-[16px] px-[14px] py-[12px] rounded-[12px] bg-[#b8b5a1] text-[14px] leading-[1.4] [&[hidden]]:hidden"></p>
+        <p data-cart-added hidden class="mt-[12px] mb-0 mx-[32px] max-md:mx-[16px] px-[14px] py-[12px] rounded-[12px] bg-[#b8b5a1] text-[14px] leading-[1.4] [&[hidden]]:hidden">
+            <span class="w-[24px] h-[24px] rounded-full bg-white flex items-center justify-center">
+                
+            </span>
+        </p>
 
         <div data-cart-content class="flex-1 min-h-0 flex flex-col">
             <p class="m-0 px-[32px] py-[24px] text-[14px] text-ink-2">Loading…</p>

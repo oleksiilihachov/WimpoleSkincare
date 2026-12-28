@@ -62,7 +62,7 @@ foreach ($cart->get_cross_sells() as $id) {
                         <span>
                             <?php echo $free['left'] > 0
                                 ? 'Add ' . wp_kses_post(wc_price($free['left'])) . ' more for free UK delivery.'
-                                : 'You’ve unlocked free UK delivery (1–2 working days).'; ?>
+                                : 'You’ve unlocked free UK delivery.'; ?>
                         </span>
                     </p>
                     <span class="block h-[6px] rounded-full bg-white overflow-hidden">

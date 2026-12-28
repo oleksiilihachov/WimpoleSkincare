@@ -1584,6 +1584,10 @@ form.search-pill.is-loading::before {
   height: 100%;
 }
 
+.tw .h-\[24px\] {
+  height: 24px;
+}
+
 .tw .max-h-14 {
   max-height: 3.5rem;
 }
@@ -1779,6 +1783,10 @@ form.search-pill.is-loading::before {
 .tw .w-max {
   width: -moz-max-content;
   width: max-content;
+}
+
+.tw .w-\[24px\] {
+  width: 24px;
 }
 
 .tw .min-w-0 {
@@ -2345,6 +2353,11 @@ form.search-pill.is-loading::before {
 
 .tw .bg-white\/\[0\.4\] {
   background-color: rgb(255 255 255 / 0.4);
+}
+
+.tw .bg-\[\#B8B5A1\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(184 181 161 / var(--tw-bg-opacity, 1));
 }
 
 .tw .bg-\[linear-gradient\(180deg\2c transparent_30\%\2c rgba\(20\2c 20\2c 18\2c \.62\)_100\%\)\2c linear-gradient\(90deg\2c transparent_35\%\2c rgba\(20\2c 20\2c 18\2c \.35\)_100\%\)\] {
