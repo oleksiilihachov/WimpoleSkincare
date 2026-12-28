@@ -59,7 +59,7 @@ $image = get_field('image', $parent_term ?: $term);
                 </p>
             <?php endif; ?>
             <h1 class="font-display font-normal text-[64px] leading-[1.2] m-0 max-lg:text-[42px] max-md:text-[36px]">
-                <?php echo $head_fields['override_title'] ? $head_fields['override_title'] : $term->name; ?>
+                <?php echo ! empty($head_fields['override_title']) ? $head_fields['override_title'] : ($term ? $term->name : woocommerce_page_title(false)); ?>
             </h1>
             <?php if ($head_fields['copy']): ?>
                 <p class="text-[17px] leading-[1.6] text-ink-2">

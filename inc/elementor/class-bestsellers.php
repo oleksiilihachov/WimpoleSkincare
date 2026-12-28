@@ -184,8 +184,11 @@ class Wimpole_Bestsellers_Widget extends \Elementor\Widget_Base
                             <?php echo wp_kses_post($product->get_price_html()); ?>
                         </p>
                     </div>
-                    <a class="shrink-0 inline-flex items-center justify-center px-[18px] py-[11px] rounded-full bg-ink text-white hover:opacity-[0.88] text-[11px] font-semibold tracking-[0.12em] uppercase leading-[1.2] no-underline transition-opacity"
-                        href="<?php echo esc_url($product->get_permalink()); ?>"><?php echo esc_html($settings['button']); ?></a>
+                    <a class="shrink-0 inline-flex items-center justify-center px-[18px] py-[11px] rounded-full bg-ink text-white hover:opacity-[0.88] text-[11px] font-semibold tracking-[0.12em] uppercase leading-[1.2] no-underline transition-opacity aria-busy:opacity-50"
+                        href="<?php echo esc_url($product->get_permalink()); ?>"
+                        <?php if ($product->supports('ajax_add_to_cart') && $product->is_purchasable()) : ?>
+                            data-add-to-cart="<?php echo (int) $product->get_id(); ?>" data-name="<?php echo esc_attr($product->get_name()); ?>" rel="nofollow"
+                        <?php endif; ?>><?php echo esc_html($settings['button']); ?></a>
                 </li>
             <?php endforeach; ?>
         </ul>

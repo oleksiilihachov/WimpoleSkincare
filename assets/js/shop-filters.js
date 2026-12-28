@@ -5,9 +5,11 @@
 (() => {
     const root = document.querySelector('[data-shop]');
 
-    if (!root || !window.fetch || !window.DOMParser) {
+    // Run once, even if the file is included twice: a second copy would undo every click.
+    if (!root || root.dataset.ready || !window.fetch || !window.DOMParser) {
         return;
     }
+    root.dataset.ready = 'true';
 
     const STORE = 'wimpoleShop';
     let saved = { closed: [], hidden: false };
@@ -89,7 +91,7 @@
             expanded: [...root.querySelectorAll('[data-expanded="true"]')].map((group) => group.dataset.group),
             focus: focused?.dataset.param
                 ? `[data-param="${focused.dataset.param}"][value="${CSS.escape(focused.value)}"]`
-                : focused?.matches('[data-sort]') ? '[data-sort]' : null,
+                : focused?.closest('[data-sort-open], [data-sort-menu]') ? '[data-sort-open]' : null,
         };
     };
 
@@ -133,6 +135,7 @@
             }
 
             const state = snapshot();
+            sortMenu(false);
             root.innerHTML = next.innerHTML;
             restore(state);
             root.removeAttribute('aria-busy');
@@ -159,6 +162,34 @@
         document.documentElement.style.overflow = open ? 'hidden' : '';
     };
 
+    const phone = window.matchMedia('(max-width: 767px)');
+    const compact = window.matchMedia('(max-width: 1023px)'); // filters are a full-screen sheet
+
+    const SORT = '[data-sort-open], [data-sort-menu]'; // does not depend on the wrapper
+
+    // Sort: a dropdown on desktop, a bottom sheet on phones. Both are the same markup.
+    function sortMenu(open) {
+        const button = root.querySelector('[data-sort-open]');
+
+        if (!button || (button.getAttribute('aria-expanded') === 'true') === open) {
+            return;
+        }
+
+        button.setAttribute('aria-expanded', String(open));
+        root.querySelector('[data-sort-menu]').hidden = !open;
+        root.querySelector('[data-sort-scrim]').hidden = !open;
+        document.documentElement.style.overflow = open && phone.matches ? 'hidden' : '';
+
+        if (open) {
+            root.querySelector('[data-sort-option][aria-current="true"]')?.focus({ preventScroll: true });
+        }
+    }
+
+    const closeSort = () => {
+        sortMenu(false);
+        root.querySelector('[data-sort-open]')?.focus({ preventScroll: true });
+    };
+
     root.addEventListener('change', (event) => {
         const input = event.target;
 
@@ -176,7 +207,7 @@
             input.value = value;
         }
 
-        if (input.matches('[data-param], [data-sort], [data-price], [data-range]')) {
+        if (input.matches('[data-param], [data-price], [data-range]')) {
             load(buildUrl());
         }
     });
@@ -211,15 +242,24 @@
     });
 
     root.addEventListener('click', (event) => {
-        const target = event.target.closest('a[data-shop-link], [data-pagination] a, [data-shop-toggle], [data-shop-open], [data-shop-close], [data-more]');
+        const target = event.target.closest('a[data-shop-link], [data-pagination] a, [data-shop-toggle], [data-shop-open], [data-shop-close], [data-sort-open], [data-sort-close], [data-more]');
 
         if (!target || event.metaKey || event.ctrlKey || event.shiftKey) {
             return;
         }
 
-        if (target.matches('a')) {
+        if (target.matches('[data-sort-open]')) {
+            sortMenu(target.getAttribute('aria-expanded') !== 'true');
+        } else if (target.matches('[data-sort-close]')) {
+            closeSort();
+        } else if (target.matches('a')) {
             event.preventDefault();
+            if (target.matches('[data-sort-option]')) {
+                closeSort();
+            }
             load(target.href, { scroll: Boolean(target.closest('[data-pagination]')) });
+        } else if (target.matches('[data-shop-toggle]') && compact.matches) {
+            sheet(true);
         } else if (target.matches('[data-shop-toggle]')) {
             saved.hidden = !saved.hidden;
             root.dataset.filters = saved.hidden ? 'hidden' : '';
@@ -256,10 +296,52 @@
         }
     });
 
+    // Arrow keys move between the sort options.
+    root.addEventListener('keydown', (event) => {
+        if (!event.target.closest(SORT) || !['ArrowDown', 'ArrowUp'].includes(event.key)) {
+            return;
+        }
+
+        event.preventDefault();
+        sortMenu(true);
+
+        const items = [...root.querySelectorAll('[data-sort-option]')];
+        const step = event.key === 'ArrowDown' ? 1 : -1;
+        const next = items.indexOf(document.activeElement) + step;
+        items[(next + items.length) % items.length].focus();
+    });
+
+    // Close the sort menu when the focus or a click goes elsewhere.
+    root.addEventListener('focusout', (event) => {
+        const next = event.relatedTarget;
+
+        if (event.target.closest(SORT) && next && !next.closest(SORT)) {
+            sortMenu(false);
+        }
+    });
+
+    document.addEventListener('click', (event) => {
+        if (!event.target.closest(SORT)) {
+            sortMenu(false);
+        }
+    });
+
     document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape') {
+        if (event.key !== 'Escape') {
+            return;
+        }
+
+        if (root.querySelector('[data-sort-open][aria-expanded="true"]')) {
+            closeSort();
+        } else if (root.dataset.sheet) {
             sheet(false);
         }
+    });
+
+    // Rotating a tablet must not leave the page locked behind a hidden sheet.
+    compact.addEventListener('change', () => {
+        sortMenu(false);
+        sheet(false);
     });
 
     window.addEventListener('popstate', () => load(location.href, { push: false }));
