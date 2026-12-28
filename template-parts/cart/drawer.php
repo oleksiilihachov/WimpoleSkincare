@@ -5,18 +5,18 @@ if (! defined('ABSPATH')) {
     exit;
 }
 ?>
-<div data-cart-drawer hidden class="fixed inset-0 z-[10000000]">
+<div data-cart-drawer hidden class="fixed inset-0 z-[200]">
     <div data-cart-close class="absolute inset-0 bg-[rgba(35,37,35,0.45)] opacity-0 transition-opacity duration-300 [[data-open]_&]:opacity-100"></div>
 
     <aside data-cart-panel role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" tabindex="-1"
         class="absolute top-0 right-0 bottom-0 w-[520px] max-w-full flex flex-col bg-[#f9f8f6] text-ink outline-none translate-x-full transition-transform duration-300 ease-out [[data-open]_&]:translate-x-0">
 
-        <header class="flex items-center justify-between gap-[16px] pl-[32px] pr-[24px] py-[14px] max-md:pl-[16px] max-md:pr-[8px] border-0 border-b border-solid border-line">
-            <h2 id="cart-drawer-title" class="!m-0 font-display text-[22px] font-normal leading-[1.3]">
+        <header class="flex items-center justify-between gap-[16px] pl-[32px] pr-[24px] py-[14px] border-0 border-b border-solid border-line">
+            <h2 id="cart-drawer-title" class="m-0 font-display text-[22px] font-normal leading-[1.3]">
                 Your bag <span data-cart-title-count class="text-[13px] text-ink-2 font-body"></span>
             </h2>
             <button type="button" data-cart-close aria-label="Close bag"
-                class="grid place-items-center w-[44px] h-[44px] !p-0 !border-0 !rounded-full !bg-transparent !text-ink cursor-pointer hover:!bg-sand">
+                class="grid place-items-center w-[44px] h-[44px] p-0 border-0 rounded-full bg-transparent text-ink cursor-pointer hover:bg-sand">
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
                     <path d="M5 5L15 15M15 5L5 15" stroke="#373A36" stroke-width="1.5" stroke-linecap="round" />
                 </svg>

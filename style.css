@@ -974,6 +974,25 @@ form.search-pill.is-loading::before {
   border: 1px solid var(--line-2);
 }
 
+.bqty button {
+  width: 36px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 99px;
+  padding: 0;
+  border: none;
+  background: transparent !important;
+  color: var(--ink) !important;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.bqty button:disabled {
+  opacity: .35;
+  cursor: default;
+}
+
 /**
  * This injects Tailwind's utility classes and any utility classes registered
  * by plugins, then adds custom utility classes.
@@ -1139,16 +1158,16 @@ form.search-pill.is-loading::before {
   z-index: 40;
 }
 
-.tw .z-\[10000000\] {
-  z-index: 10000000;
-}
-
 .tw .z-\[1000\] {
   z-index: 1000;
 }
 
 .tw .z-\[1001\] {
   z-index: 1001;
+}
+
+.tw .z-\[200\] {
+  z-index: 200;
 }
 
 .tw .z-\[2\] {
@@ -1201,16 +1220,8 @@ form.search-pill.is-loading::before {
   margin-bottom: 0px !important;
 }
 
-.tw .\!mb-\[10px\] {
-  margin-bottom: 10px !important;
-}
-
 .tw .\!mb-\[12px\] {
   margin-bottom: 12px !important;
-}
-
-.tw .\!mt-0 {
-  margin-top: 0px !important;
 }
 
 .tw .\!mt-\[12px\] {
@@ -1227,6 +1238,10 @@ form.search-pill.is-loading::before {
 
 .tw .mb-6 {
   margin-bottom: 1.5rem;
+}
+
+.tw .mb-\[10px\] {
+  margin-bottom: 10px;
 }
 
 .tw .mb-\[12px\] {
@@ -1311,6 +1326,10 @@ form.search-pill.is-loading::before {
 
 .tw .mr-\[43px\] {
   margin-right: 43px;
+}
+
+.tw .mt-0 {
+  margin-top: 0px;
 }
 
 .tw .mt-2 {
@@ -1637,10 +1656,6 @@ form.search-pill.is-loading::before {
   width: 190px;
 }
 
-.tw .w-\[20px\] {
-  width: 20px;
-}
-
 .tw .w-\[22px\] {
   width: 22px;
 }
@@ -1667,10 +1682,6 @@ form.search-pill.is-loading::before {
 
 .tw .w-\[320px\] {
   width: 320px;
-}
-
-.tw .w-\[36px\] {
-  width: 36px;
 }
 
 .tw .w-\[380px\] {
@@ -1969,6 +1980,10 @@ form.search-pill.is-loading::before {
 
 .tw .gap-\[28px\] {
   gap: 28px;
+}
+
+.tw .gap-\[2px\] {
+  gap: 2px;
 }
 
 .tw .gap-\[44px\] {
@@ -2996,6 +3011,11 @@ form.search-pill.is-loading::before {
   color: rgb(35 37 35 / var(--tw-text-opacity, 1));
 }
 
+.tw .text-\[\#8a8b87\] {
+  --tw-text-opacity: 1;
+  color: rgb(138 139 135 / var(--tw-text-opacity, 1));
+}
+
 .tw .text-\[\#a3392b\] {
   --tw-text-opacity: 1;
   color: rgb(163 57 43 / var(--tw-text-opacity, 1));
@@ -3241,10 +3261,6 @@ form.search-pill.is-loading::before {
   border-color: var(--line-2);
 }
 
-.tw .hover\:\!bg-sand:hover {
-  background-color: var(--sand) !important;
-}
-
 .tw .hover\:\!bg-transparent:hover {
   background-color: transparent !important;
 }
@@ -3350,14 +3366,6 @@ form.search-pill.is-loading::before {
 
 .tw .focus-visible\:outline-ink:focus-visible {
   outline-color: var(--ink);
-}
-
-.tw .disabled\:cursor-default:disabled {
-  cursor: default;
-}
-
-.tw .disabled\:opacity-30:disabled {
-  opacity: 0.3;
 }
 
 .tw :is(.group[open] .group-open\:hidden) {
@@ -4060,20 +4068,12 @@ form.search-pill.is-loading::before {
     padding-left: 12px;
   }
 
-  .tw .max-md\:pl-\[16px\] {
-    padding-left: 16px;
-  }
-
   .tw .max-md\:pr-\[12px\] {
     padding-right: 12px;
   }
 
   .tw .max-md\:pr-\[16px\] {
     padding-right: 16px;
-  }
-
-  .tw .max-md\:pr-\[8px\] {
-    padding-right: 8px;
   }
 
   .tw .max-md\:pt-0 {
