@@ -65,6 +65,12 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
             'return_value' => 'yes',
             'condition' => ['layout' => 'help'],
         ]);
+        $this->add_control('compact', [
+            'label' => __('Compact accordion', 'hello-elementor-child'),
+            'type' => $c::SWITCHER,
+            'return_value' => 'yes',
+            'condition' => ['layout' => 'help'],
+        ]);
 
         $this->add_control('eyebrow', [
             'label'       => 'Eyebrow',
@@ -185,6 +191,14 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
             return;
         }
         $help = 'help' === ($s['layout'] ?? '');
+        $compact = $help && 'yes' === ($s['compact'] ?? '');
+        $summary_spacing = $compact ? 'py-4 group-open:pb-2' : ($help ? 'py-5 group-open:pb-2.5 group-first:pt-4' : 'py-[19px] group-open:pb-[8px]');
+        $question_style = $compact ? 'font-body text-[17px] font-medium leading-6' : "font-['Marcellus',Georgia,serif] text-[20px] leading-[26px]";
+        $icon_style = $compact
+            ? 'h-4 w-4 text-ink'
+            : 'h-[30px] w-[30px] rounded-full bg-sand text-ink transition-colors group-open:bg-ink group-open:text-white';
+        $answer_style = $compact ? 'pb-4 text-sm leading-normal' : ($help ? 'pb-5' : 'pb-[18px]') . ' text-[15px] leading-[24px]';
+        $item_style = ! $help ? 'last:border-b' : ($compact ? 'scroll-mt-8' : 'scroll-mt-8 first:border-t-0');
         $group = sanitize_title($s['search_group'] ?? '') ?: 'help';
         $count = count($items);
 ?>
@@ -199,7 +213,7 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
                 <?php endif; ?>
             </div>
             <?php elseif ('yes' === ($s['show_count'] ?? '')) : ?>
-                <p data-help-count class="m-0 pb-4 text-xs font-semibold uppercase tracking-[.16em] text-ink-2" aria-live="polite"><?php
+                <p data-help-count class="m-0 text-xs font-semibold uppercase tracking-[.18em] text-ink-2" aria-live="polite"><?php
                     /* translators: %s: number of questions. */
                     echo esc_html(sprintf(_n('%s question', '%s questions', $count, 'hello-elementor-child'), number_format_i18n($count)));
                 ?></p>
@@ -207,17 +221,17 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
 
             <div class="flex-1 min-w-0">
                 <?php foreach ($items as $item) : ?>
-                    <details class="group border-0 border-t border-solid border-line last:border-b<?php echo $help ? ' scroll-mt-8' : ''; ?>"<?php if ($help) : ?> data-help-question id="<?php echo esc_attr($item['anchor']); ?>"<?php endif; ?><?php echo 'yes' === $item['open'] ? ' open' : ''; ?>>
-                        <summary class="flex items-center justify-between gap-[16px] py-[19px] cursor-pointer list-none [&::-webkit-details-marker]:hidden group-open:pb-[8px]">
-                            <span class="font-['Marcellus',Georgia,serif] text-[20px] leading-[26px]"><?php echo esc_html($item['question']); ?></span>
-                            <span class="grid place-items-center shrink-0 w-[30px] h-[30px] rounded-full bg-sand text-ink transition-colors group-open:bg-ink group-open:text-white" aria-hidden="true">
+                    <details class="group border-0 border-t border-solid border-line <?php echo esc_attr($item_style); ?>"<?php if ($help) : ?> data-help-question id="<?php echo esc_attr($item['anchor']); ?>"<?php endif; ?><?php echo 'yes' === $item['open'] ? ' open' : ''; ?>>
+                        <summary class="flex items-center justify-between gap-[16px] cursor-pointer list-none [&::-webkit-details-marker]:hidden <?php echo esc_attr($summary_spacing); ?>">
+                            <span class="<?php echo esc_attr($question_style); ?>"><?php echo esc_html($item['question']); ?></span>
+                            <span class="grid place-items-center shrink-0 <?php echo esc_attr($icon_style); ?>" aria-hidden="true">
                                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
                                     <path d="M2.5 7h9" />
                                     <path class="group-open:hidden" d="M7 2.5v9" />
                                 </svg>
                             </span>
                         </summary>
-                        <div class="pb-[18px] text-[15px] leading-[24px] text-ink-2 [&_p]:m-0 [&_p+p]:mt-[8px] [&_ul]:my-[8px] [&_ul]:pl-[20px] [&_ol]:my-[8px] [&_ol]:pl-[20px] [&_a]:text-ink [&_a]:underline"><?php echo wpautop($item['answer']); ?></div>
+                        <div class="text-ink-2 [&_p]:m-0 [&_p+p]:mt-[8px] [&_ul]:my-[8px] [&_ul]:pl-[20px] [&_ol]:my-[8px] [&_ol]:pl-[20px] [&_a]:text-ink [&_a]:underline <?php echo esc_attr($answer_style); ?>"><?php echo wpautop($item['answer']); ?></div>
                     </details>
                 <?php endforeach; ?>
             </div>

@@ -67,14 +67,19 @@ final class Wimpole_Help_Search_Widget extends Widget_Base
 		$results_id = $input_id . '-results';
 		?>
 		<div data-help-search="<?php echo $hub ? 'hub' : 'topic'; ?>" data-help-group="<?php echo esc_attr($group); ?>" class="w-full font-body <?php echo $hub ? 'mx-auto max-w-[640px]' : 'max-w-[560px]'; ?>">
-			<form role="search" class="m-0 flex w-full items-center gap-2.5 rounded-full bg-white py-1.5 pl-5 pr-1.5 text-ink focus-within:outline focus-within:outline-2 focus-within:outline-ink max-[480px]:gap-2 max-[480px]:pl-3">
+			<form role="search" class="m-0 flex w-full items-center gap-2.5 rounded-full bg-white pl-5 text-ink focus-within:outline focus-within:outline-2 focus-within:outline-ink <?php echo $hub ? 'py-[9px] pr-2 max-md:min-h-16 max-md:pr-5' : 'py-1.5 pr-1.5 max-md:min-h-[54px] max-[350px]:min-h-16'; ?>">
 				<svg aria-hidden="true" class="block shrink-0" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
 					<circle cx="8.5" cy="8.5" r="5.5"></circle><path d="m13 13 4 4" stroke-linecap="round"></path>
 				</svg>
 				<label class="sr-only" for="<?php echo esc_attr($input_id); ?>"><?php esc_html_e('Search help', 'hello-elementor-child'); ?></label>
-				<input id="<?php echo esc_attr($input_id); ?>" type="search" autocomplete="off" class="min-w-0 flex-1 !border-0 !bg-transparent !p-0 text-sm leading-normal text-ink focus:!outline-none"
-					placeholder="<?php echo esc_attr($settings['placeholder']); ?>"<?php if ($hub) : ?> aria-controls="<?php echo esc_attr($results_id); ?>"<?php endif; ?>>
-				<button type="submit" class="shrink-0 !rounded-full !border-0 !bg-ink !px-[18px] !py-3 !text-xs !font-medium leading-tight !text-white hover:!bg-ink-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink">
+				<div class="relative min-w-0 flex-1">
+					<input id="<?php echo esc_attr($input_id); ?>" type="search" autocomplete="off" class="peer block w-full !border-0 !bg-transparent !p-0 leading-normal text-ink focus:!outline-none max-md:placeholder:!text-transparent <?php echo $hub ? 'text-[15px]' : 'text-sm'; ?>"
+						placeholder="<?php echo esc_attr($settings['placeholder']); ?>"<?php if ($hub) : ?> aria-controls="<?php echo esc_attr($results_id); ?>"<?php endif; ?>>
+					<span aria-hidden="true" class="pointer-events-none absolute left-0 right-0 top-1/2 hidden -translate-y-1/2 text-left text-ink-2 max-md:peer-placeholder-shown:block <?php echo $hub ? 'text-[15px] leading-6' : 'text-sm leading-normal'; ?>">
+						<?php echo esc_html($settings['placeholder']); ?>
+					</span>
+				</div>
+				<button type="submit" class="shrink-0 !rounded-full !border-0 !bg-ink !px-[18px] !py-3 !text-xs !font-semibold uppercase tracking-[.12em] !leading-[14px] !text-white hover:!bg-ink-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink<?php echo $hub ? ' max-md:!hidden' : ''; ?>">
 					<?php esc_html_e('Search', 'hello-elementor-child'); ?>
 				</button>
 			</form>
