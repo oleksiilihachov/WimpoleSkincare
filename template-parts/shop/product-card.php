@@ -22,6 +22,9 @@ $is_new  = $created && $created->getTimestamp() > time() - 30 * DAY_IN_SECONDS;
 $variable = $product->is_type('variable');
 $price    = $variable ? $product->get_variation_price('min') : $product->get_price();
 $price    = $price === '' ? '' : wc_get_price_excluding_tax($product, ['price' => $price]);
+
+// Simple products in stock go straight to the bag; the rest open the product page.
+$can_add = $product->supports('ajax_add_to_cart') && $product->is_purchasable() && $product->is_in_stock();
 ?>
 <li class="m-0 min-w-0 flex flex-col gap-[16px] max-md:gap-[10px]">
     <div class="relative block h-[400px] max-md:h-[214px] rounded-[20px] max-md:rounded-[14px] bg-white overflow-hidden  ">
@@ -47,6 +50,10 @@ $price    = $price === '' ? '' : wc_get_price_excluding_tax($product, ['price' =
                 <?php echo ($variable ? 'From ' : '') . wp_kses_post(wc_price($price)); ?> ex VAT
             </p>
         <?php endif; ?>
-        <a class="inline-flex items-center justify-center min-h-[48px] px-[26px] py-[15px] rounded-full bg-ink text-white text-[12px] font-semibold tracking-[0.12em] uppercase hover:opacity-90 max-md:min-h-[38px] max-md:px-[10px] max-md:py-0" href="<?php echo esc_url($url); ?>">Proceed</a>
+        <a class="inline-flex items-center justify-center min-h-[48px] px-[26px] py-[15px] rounded-full bg-ink text-white text-[12px] font-semibold tracking-[0.12em] uppercase hover:opacity-90 max-md:min-h-[38px] max-md:px-[10px] max-md:py-0 aria-busy:opacity-50"
+            href="<?php echo esc_url($url); ?>"
+            <?php if ($can_add) : ?>
+                data-add-to-cart="<?php echo (int) $product->get_id(); ?>" data-name="<?php echo esc_attr($name); ?>" rel="nofollow"
+            <?php endif; ?>>Proceed</a>
     </div>
 </li>

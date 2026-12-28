@@ -146,16 +146,15 @@ $drawer_promo = get_field('drawer_promo', 'option');
 					</svg>
 				</a>
 				<a class="relative w-[44px] h-[44px] rounded-full bg-ink grid place-items-center"
-					href="<?php echo home_url('/cart/'); ?>"
-					aria-label="Your bag, 2 items">
+					href="<?php echo esc_url(wc_get_cart_url()); ?>"
+					data-cart-open aria-label="Your bag">
 					<svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" overflow="visible" style="display: block;" width="22" height="22" viewBox="0 0 22 22" fill="none">
 						<g id="Icon/bag">
 							<path id="Vector" d="M4.58333 7.33333H17.4167L16.5 18.3333H5.5L4.58333 7.33333Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
 							<path id="Vector_2" d="M8.25 7.33333V5.95833C8.25 5.22899 8.53973 4.52951 9.05546 4.01379C9.57118 3.49806 10.2707 3.20833 11 3.20833C11.7293 3.20833 12.4288 3.49806 12.9445 4.01379C13.4603 4.52951 13.75 5.22899 13.75 5.95833V7.33333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
 						</g>
 					</svg>
-					<span class="absolute top-[-6px] right-[-6px] w-[20px] h-[20px] rounded-full bg-blush text-ink text-[10px] font-semibold grid place-items-center"
-						aria-hidden="true">2</span>
+					<?php get_template_part('template-parts/cart/count'); ?>
 				</a>
 			</div>
 		</div>

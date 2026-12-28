@@ -21,6 +21,7 @@ require_once 'inc/search.php';
 require_once 'inc/elementor/init.php';
 require_once 'inc/wimpole-taxonomies.php';
 require_once 'inc/wimpole-shop.php';
+require_once 'inc/wimpole-cart.php';
 
 /**
  * Load child theme scripts & styles.
