@@ -1,6 +1,7 @@
 /**
  * Cart drawer.
  *  [data-add-to-cart="ID"]  adds the product and opens the drawer (the link is the fallback)
+ *                           several products at once: data-add-to-cart="ID,ID,ID"
  *  [data-cart-open]         opens the drawer (bag icon in the header)
  */
 (() => {
@@ -104,20 +105,37 @@
     button.setAttribute('aria-busy', 'true');
 
     try {
-      const data = await request('add_to_cart', {
-        product_id: button.dataset.addToCart,
-        quantity: button.dataset.quantity || 1,
-      });
+      const ids = button.dataset.addToCart.split(',').filter(Boolean);
+      let data = null;
+      let count = 0;
+      let failed = null;
+
+      // WooCommerce takes one product per request.
+      for (const id of ids) {
+        const result = await request('add_to_cart', { product_id: id, quantity: button.dataset.quantity || 1 });
+
+        if (result.error) {
+          failed = result;
+        } else {
+          data = result;
+          count += 1;
+        }
+      }
 
       // Out of stock, needs options and so on: the product page explains why.
-      if (data.error) {
-        location.assign(data.product_url || button.href);
+      if (!data) {
+        location.assign(failed?.product_url || button.href);
         return;
       }
 
       apply(data.fragments);
       open();
-      announceAdded(button.dataset.name);
+      announceAdded(ids.length > 1 ? `${count} products` : button.dataset.name);
+
+      // Shows WooCommerce's message about the one that could not be added.
+      if (failed) {
+        refresh();
+      }
 
       // Lets analytics and other plugins know, the same way WooCommerce does.
       if (window.jQuery) {

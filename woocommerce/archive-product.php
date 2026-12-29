@@ -13,6 +13,7 @@ $parent_page = $parent_page ? get_post($parent_page) : null;
 
 $head_fields = get_field('head', $term);
 $image = get_field('image', $parent_term ?: $term);
+$builder = get_field('builder', $parent_term ?: $term);
 ?>
 
 <main id="content" class="max-w-[1440px] mx-auto">
@@ -93,6 +94,8 @@ $image = get_field('image', $parent_term ?: $term);
 
 
     <?php get_template_part('template-parts/shop/listing'); ?>
+
+    <?php echo get_category_builder_html($builder); ?>
 </main>
 
 <?php

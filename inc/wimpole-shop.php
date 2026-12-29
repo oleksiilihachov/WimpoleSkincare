@@ -410,3 +410,42 @@ function wimpole_quick_chips(array $view, array $selected, array $price, string 
 
     return $chips;
 }
+
+
+function get_category_builder_html($sections)
+{
+    ob_start();
+    foreach ($sections as $section) {
+        switch ($section['acf_fc_layout']) {
+            case 'ready_made_routine':
+                get_template_part('template-parts/shop/ready_made_routine', null, [
+                    'data' => $section,
+                ]);
+                break;
+            case 'understanding':
+                get_template_part('template-parts/shop/understanding', null, [
+                    'data' => $section,
+                ]);
+                break;
+            case 'help_cards':
+                get_template_part('template-parts/shop/help_cards', null, [
+                    'data' => $section,
+                ]);
+                break;
+            case 'faq':
+                get_template_part('template-parts/shop/faq', null, [
+                    'data' => $section,
+                ]);
+                break;
+            case 'related_categories':
+                get_template_part('template-parts/shop/related_categories', null, [
+                    'data' => $section,
+                ]);
+                break;
+            default:
+                break;
+        }
+    }
+
+    return ob_get_clean();
+}

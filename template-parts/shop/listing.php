@@ -53,11 +53,6 @@ $chips = array_merge($chips, wimpole_quick_chips($view, $selected, $price, $orde
 $pill = 'inline-flex items-center gap-[8px] px-[16px] py-[10px] rounded-full border border-solid border-line-2 !bg-transparent text-ink text-[13px] font-medium cursor-pointer hover:border-ink';
 ?>
 
-<style>
-    #wpadminbar {
-        display: none;
-    }
-</style>
 <div data-shop data-base="<?php echo esc_url($base); ?>" class="group scroll-mt-[24px]">
 
     <div class="toolbar flex items-center justify-between gap-[16px] px-[24px] max-md:px-[16px] py-[18px] border-0 border-y border-solid border-line max-md:grid max-md:grid-cols-2 max-md:gap-[12px]">
