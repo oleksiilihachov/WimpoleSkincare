@@ -47,6 +47,9 @@ if ($price !== [null, null]) {
     $chips[] = [$text, wimpole_listing_url($base, $selected, [null, null], $orderby)];
 }
 
+// Quick filters that have no checkbox in the sidebar.
+$chips = array_merge($chips, wimpole_quick_chips($view, $selected, $price, $orderby, $base));
+
 $pill = 'inline-flex items-center gap-[8px] px-[16px] py-[10px] rounded-full border border-solid border-line-2 !bg-transparent text-ink text-[13px] font-medium cursor-pointer hover:border-ink';
 ?>
 

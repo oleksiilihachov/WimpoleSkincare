@@ -344,3 +344,69 @@ function wimpole_card_meta(WC_Product $product): string
 
     return implode(' · ', $parts);
 }
+
+/** The quick filters of a term that have at least one product on its page. */
+function wimpole_quick_filters(?WP_Term $term): array
+{
+    $rows = $term && function_exists('get_field') ? get_field('quick_filters', $term) : null;
+
+    if (! $rows) {
+        return [];
+    }
+
+    $products = wimpole_listing_data($term)['products'];
+    $selected = wimpole_selected();
+    $filters  = [];
+
+    foreach ($rows as $row) {
+        $param    = (string) ($row['filter_by'] ?? '');
+        $taxonomy = wimpole_filter_groups()[$param][1] ?? '';
+        $found    = $taxonomy ? get_term((int) ($row['term_' . $param] ?? 0), $taxonomy) : null;
+
+        if (! $found instanceof WP_Term) {
+            continue;
+        }
+        $slug = $found->slug;
+
+        foreach ($products as $product) {
+            if (isset($product['values'][$param][$slug])) {
+                $filters[] = [
+                    'param'  => $param,
+                    'slug'   => $slug,
+                    'label'  => trim((string) ($row['label'] ?? '')) ?: html_entity_decode($found->name),
+                    'color'  => sanitize_hex_color((string) ($row['color'] ?? '')),
+                    'active' => in_array($slug, $selected[$param] ?? [], true),
+                ];
+                break;
+            }
+        }
+    }
+
+    return $filters;
+}
+
+/**
+ * "Active filter" chips for values that have no checkbox in the sidebar
+ * (a sub-concern on its parent's page, for example). Same shape as $chips in listing.php.
+ */
+function wimpole_quick_chips(array $view, array $selected, array $price, string $orderby, string $base): array
+{
+    $chips = [];
+
+    foreach ($selected as $param => $slugs) {
+        $listed   = array_column($view['groups'][$param]['options'] ?? [], 'slug');
+        $taxonomy = wimpole_filter_groups()[$param][1];
+
+        foreach (array_diff($slugs, $listed) as $slug) {
+            $term = get_term_by('slug', $slug, $taxonomy);
+
+            if ($term) {
+                $rest         = $selected;
+                $rest[$param] = array_values(array_diff($slugs, [$slug]));
+                $chips[]      = [html_entity_decode($term->name), wimpole_listing_url($base, array_filter($rest), $price, $orderby)];
+            }
+        }
+    }
+
+    return $chips;
+}

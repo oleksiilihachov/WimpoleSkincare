@@ -38,6 +38,13 @@
         root.querySelectorAll('[data-param]:checked').forEach((input) => {
             (values[input.dataset.param] ||= []).push(input.value);
         });
+        // An active quick filter without a checkbox (a sub-concern, say) must survive other changes.
+        document.querySelectorAll('[data-narrow][aria-current="true"]').forEach((chip) => {
+            const [param, value] = chip.dataset.narrow.split(':');
+            if (!root.querySelector(`[data-param="${param}"][value="${value}"]`)) {
+                (values[param] ||= []).push(value);
+            }
+        });
         Object.entries(values).forEach(([param, list]) => url.searchParams.set(param, list.join(',')));
 
         root.querySelectorAll('[data-price]').forEach((input) => {
@@ -52,6 +59,35 @@
         }
 
         return url.toString().replaceAll('%2C', ',');
+    };
+
+    const markQuick = (chip, on) => {
+        if (on) {
+            chip.setAttribute('aria-current', 'true');
+        } else {
+            chip.removeAttribute('aria-current');
+        }
+    };
+
+    // The quick filters sit outside [data-shop], so they follow the address after every load.
+    const syncQuick = (address) => {
+        const params = new URL(address, location.href).searchParams;
+
+        document.querySelectorAll('[data-narrow]').forEach((chip) => {
+            const [param, value] = chip.dataset.narrow.split(':');
+            const list = (params.get(param) || '').split(',').filter(Boolean);
+            const on = list.includes(value);
+            const next = on ? list.filter((item) => item !== value) : [...list, value];
+            const url = new URL(address, location.href);
+
+            if (next.length) {
+                url.searchParams.set(param, next.join(','));
+            } else {
+                url.searchParams.delete(param);
+            }
+            chip.href = url.toString().replaceAll('%2C', ',');
+            markQuick(chip, on);
+        });
     };
 
     const searchBrands = (input) => {
@@ -138,6 +174,7 @@
             sortMenu(false);
             root.innerHTML = next.innerHTML;
             restore(state);
+            syncQuick(url);
             root.removeAttribute('aria-busy');
 
             if (push) {
@@ -342,6 +379,26 @@
     compact.addEventListener('change', () => {
         sortMenu(false);
         sheet(false);
+    });
+
+    // Quick filters in the page header: toggle the value and jump to the products.
+    document.addEventListener('click', (event) => {
+        const chip = event.target.closest('a[data-narrow]');
+
+        if (!chip || event.metaKey || event.ctrlKey || event.shiftKey) {
+            return;
+        }
+        event.preventDefault();
+
+        const [param, value] = chip.dataset.narrow.split(':');
+        const on = chip.getAttribute('aria-current') !== 'true';
+        const input = root.querySelector(`[data-param="${param}"][value="${value}"]`);
+
+        if (input) {
+            input.checked = on;
+        }
+        markQuick(chip, on);
+        load(buildUrl(), { scroll: true });
     });
 
     window.addEventListener('popstate', () => load(location.href, { push: false }));

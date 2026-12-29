@@ -128,3 +128,22 @@
 .shop-pager .page-numbers.prev {
     border: 1px solid var(--line-2);
 }
+
+.bqty button {
+    width: 36px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 99px;
+    padding: 0;
+    border: none;
+    background: transparent !important;
+    color: var(--ink) !important;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.bqty button:disabled {
+    opacity: .35;
+    cursor: default;
+}

@@ -66,15 +66,7 @@ $image = get_field('image', $parent_term ?: $term);
                     <?php echo $head_fields['copy']; ?>
                 </p>
             <?php endif; ?>
-            <ul class="flex flex-wrap gap-[8px] p-0 m-0 list-none" aria-label="Narrow it down">
-                <li>
-                    <a class="inline-flex items-center gap-[8px] h-[36px] pl-[14px] pr-[16px] rounded-full text-[13px] bg-white text-ink font-medium transition-all hover:shadow-[0_0_0_1px_var(--line-2)]"
-                        href="#listing" data-narrow="tag:darkspots">
-                        <i aria-hidden="true" class="w-[10px] h-[10px] rounded-full [background:var(--sw)]"></i>
-                        Dark spots
-                    </a>
-                </li>
-            </ul>
+            <?php get_template_part('template-parts/shop/quick-filters'); ?>
             <?php if ($head_fields['links']): ?>
                 <div class="flex items-center gap-[28px] flex-wrap">
                     <?php foreach ($head_fields['links'] as $link): ?>
