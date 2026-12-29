@@ -1344,6 +1344,10 @@ form.search-pill.is-loading::before {
   margin-top: 0.5rem;
 }
 
+.tw .mt-\[-8px\] {
+  margin-top: -8px;
+}
+
 .tw .mt-\[11px\] {
   margin-top: 11px;
 }
@@ -1496,6 +1500,14 @@ form.search-pill.is-loading::before {
   height: 113px;
 }
 
+.tw .h-\[170px\] {
+  height: 170px;
+}
+
+.tw .h-\[18px\] {
+  height: 18px;
+}
+
 .tw .h-\[20px\] {
   height: 20px;
 }
@@ -1506,6 +1518,10 @@ form.search-pill.is-loading::before {
 
 .tw .h-\[24px\] {
   height: 24px;
+}
+
+.tw .h-\[265px\] {
+  height: 265px;
 }
 
 .tw .h-\[28px\] {
@@ -1672,8 +1688,16 @@ form.search-pill.is-loading::before {
   width: 140px;
 }
 
+.tw .w-\[18px\] {
+  width: 18px;
+}
+
 .tw .w-\[190px\] {
   width: 190px;
+}
+
+.tw .w-\[220px\] {
+  width: 220px;
 }
 
 .tw .w-\[22px\] {
@@ -1708,6 +1732,10 @@ form.search-pill.is-loading::before {
   width: 320px;
 }
 
+.tw .w-\[340px\] {
+  width: 340px;
+}
+
 .tw .w-\[380px\] {
   width: 380px;
 }
@@ -1734,6 +1762,10 @@ form.search-pill.is-loading::before {
 
 .tw .w-\[46\%\] {
   width: 46%;
+}
+
+.tw .w-\[460px\] {
+  width: 460px;
 }
 
 .tw .w-\[5\.5px\] {
@@ -1899,12 +1931,20 @@ form.search-pill.is-loading::before {
           appearance: none;
 }
 
+.tw .grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .tw .grid-cols-3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .tw .grid-cols-4 {
   grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.tw .grid-cols-6 {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 
 .tw .grid-cols-\[500px_minmax\(0\2c 1fr\)\] {
@@ -1937,6 +1977,10 @@ form.search-pill.is-loading::before {
 
 .tw .items-baseline {
   align-items: baseline;
+}
+
+.tw .items-stretch {
+  align-items: stretch;
 }
 
 .tw .justify-center {
@@ -2027,6 +2071,10 @@ form.search-pill.is-loading::before {
   gap: 2px;
 }
 
+.tw .gap-\[32px\] {
+  gap: 32px;
+}
+
 .tw .gap-\[44px\] {
   gap: 44px;
 }
@@ -2037,6 +2085,10 @@ form.search-pill.is-loading::before {
 
 .tw .gap-\[4px\] {
   gap: 4px;
+}
+
+.tw .gap-\[56px\] {
+  gap: 56px;
 }
 
 .tw .gap-\[64px\] {
@@ -2057,6 +2109,10 @@ form.search-pill.is-loading::before {
 
 .tw .gap-\[8px\] {
   gap: 8px;
+}
+
+.tw .gap-\[96px\] {
+  gap: 96px;
 }
 
 .tw .gap-x-\[24px\] {
@@ -2427,12 +2483,24 @@ form.search-pill.is-loading::before {
   padding: 12px;
 }
 
+.tw .p-\[14px\] {
+  padding: 14px;
+}
+
+.tw .p-\[40px\] {
+  padding: 40px;
+}
+
 .tw .p-\[48px\] {
   padding: 48px;
 }
 
 .tw .p-\[4px\] {
   padding: 4px;
+}
+
+.tw .p-\[56px\] {
+  padding: 56px;
 }
 
 .tw .p-\[72px\] {
@@ -2603,6 +2671,11 @@ form.search-pill.is-loading::before {
   padding-bottom: 24px;
 }
 
+.tw .py-\[26px\] {
+  padding-top: 26px;
+  padding-bottom: 26px;
+}
+
 .tw .py-\[4px\] {
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2754,8 +2827,16 @@ form.search-pill.is-loading::before {
   padding-top: 10px;
 }
 
+.tw .pt-\[120px\] {
+  padding-top: 120px;
+}
+
 .tw .pt-\[12px\] {
   padding-top: 12px;
+}
+
+.tw .pt-\[140px\] {
+  padding-top: 140px;
 }
 
 .tw .pt-\[16px\] {
@@ -3107,6 +3188,10 @@ form.search-pill.is-loading::before {
 
 .tw .tracking-\[0\.18em\] {
   letter-spacing: 0.18em;
+}
+
+.tw .tracking-\[0\.4em\] {
+  letter-spacing: 0.4em;
 }
 
 .tw .tracking-normal {
@@ -3540,6 +3625,10 @@ form.search-pill.is-loading::before {
   padding-top: 1rem;
 }
 
+.tw :is(.group[open] .group-open\:block) {
+  display: block;
+}
+
 .tw :is(.group[open] .group-open\:hidden) {
   display: none;
 }
@@ -3572,6 +3661,12 @@ form.search-pill.is-loading::before {
 
 .tw :is(.group:hover .group-hover\:translate-x-\[3px\]) {
   --tw-translate-x: 3px;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.tw :is(.group:hover .group-hover\:scale-\[1\.04\]) {
+  --tw-scale-x: 1.04;
+  --tw-scale-y: 1.04;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
@@ -3654,8 +3749,32 @@ form.search-pill.is-loading::before {
     height: auto;
   }
 
+  .tw .max-xl\:w-\[360px\] {
+    width: 360px;
+  }
+
   .tw .max-xl\:w-\[44\%\] {
     width: 44%;
+  }
+
+  .tw .max-xl\:w-auto {
+    width: auto;
+  }
+
+  .tw .max-xl\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .tw .max-xl\:flex-col {
+    flex-direction: column;
+  }
+
+  .tw .max-xl\:items-stretch {
+    align-items: stretch;
+  }
+
+  .tw .max-xl\:gap-\[56px\] {
+    gap: 56px;
   }
 }
 
@@ -3793,12 +3912,24 @@ form.search-pill.is-loading::before {
     width: auto;
   }
 
+  .tw .max-lg\:w-full {
+    width: 100%;
+  }
+
+  .tw .max-lg\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .tw .max-lg\:flex-col {
     flex-direction: column;
   }
 
   .tw .max-lg\:place-items-center {
     place-items: center;
+  }
+
+  .tw .max-lg\:gap-\[32px\] {
+    gap: 32px;
   }
 
   .tw .max-lg\:overflow-y-auto {
@@ -3808,6 +3939,10 @@ form.search-pill.is-loading::before {
   .tw .max-lg\:bg-\[\#f9f8f6\] {
     --tw-bg-opacity: 1;
     background-color: rgb(249 248 246 / var(--tw-bg-opacity, 1));
+  }
+
+  .tw .max-lg\:p-\[32px\] {
+    padding: 32px;
   }
 
   .tw .max-lg\:px-\[16px\] {
@@ -4101,6 +4236,10 @@ form.search-pill.is-loading::before {
     transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
   }
 
+  .tw .max-md\:grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+
   .tw .max-md\:grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -4131,6 +4270,10 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:gap-\[24px\] {
     gap: 24px;
+  }
+
+  .tw .max-md\:gap-\[32px\] {
+    gap: 32px;
   }
 
   .tw .max-md\:gap-\[6px\] {
@@ -4201,6 +4344,10 @@ form.search-pill.is-loading::before {
        object-position: var(--pos-m,50% 50%);
   }
 
+  .tw .max-md\:p-\[24px\] {
+    padding: 24px;
+  }
+
   .tw .max-md\:px-\[10px\] {
     padding-left: 10px;
     padding-right: 10px;
@@ -4244,6 +4391,11 @@ form.search-pill.is-loading::before {
   .tw .max-md\:py-\[14px\] {
     padding-top: 14px;
     padding-bottom: 14px;
+  }
+
+  .tw .max-md\:py-\[16px\] {
+    padding-top: 16px;
+    padding-bottom: 16px;
   }
 
   .tw .max-md\:py-\[17px\] {
