@@ -68,9 +68,9 @@ final class Wimpole_Help_Search_Widget extends Widget_Base
 				</svg>
 				<label class="sr-only" for="<?php echo esc_attr($input_id); ?>"><?php esc_html_e('Search help', 'hello-elementor-child'); ?></label>
 				<div class="relative min-w-0 flex-1">
-					<input id="<?php echo esc_attr($input_id); ?>" type="search" autocomplete="off" class="peer block w-full !border-0 !bg-transparent !p-0 leading-normal text-ink focus:!outline-none max-md:placeholder:!text-transparent <?php echo $hub ? 'text-[15px]' : 'text-sm'; ?>"
+					<input id="<?php echo esc_attr($input_id); ?>" type="search" autocomplete="off" class="peer block w-full !border-0 !bg-transparent !p-0 leading-normal text-ink focus:!outline-none placeholder:text-[#8a8b87] placeholder:opacity-100 max-md:placeholder:!text-transparent <?php echo $hub ? 'text-[15px]' : 'text-sm'; ?>"
 						placeholder="<?php echo esc_attr($settings['placeholder']); ?>"<?php if ($hub) : ?> aria-controls="<?php echo esc_attr($results_id); ?>"<?php endif; ?>>
-					<span aria-hidden="true" class="pointer-events-none absolute left-0 right-0 top-1/2 hidden -translate-y-1/2 text-left text-ink-2 max-md:peer-placeholder-shown:block <?php echo $hub ? 'text-[15px] leading-6' : 'text-sm leading-normal'; ?>">
+					<span aria-hidden="true" class="pointer-events-none absolute left-0 right-0 top-1/2 hidden -translate-y-1/2 text-left text-[#8a8b87] max-md:peer-placeholder-shown:block <?php echo $hub ? 'text-[15px] leading-6' : 'text-sm leading-normal'; ?>">
 						<?php echo esc_html($settings['placeholder']); ?>
 					</span>
 				</div>

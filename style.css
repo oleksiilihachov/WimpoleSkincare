@@ -3113,6 +3113,11 @@ form.search-pill.is-loading::before {
   color: rgb(35 37 35 / var(--tw-text-opacity, 1));
 }
 
+.tw .text-\[\#8a8b87\] {
+  --tw-text-opacity: 1;
+  color: rgb(138 139 135 / var(--tw-text-opacity, 1));
+}
+
 .tw .text-\[\#a3392b\] {
   --tw-text-opacity: 1;
   color: rgb(163 57 43 / var(--tw-text-opacity, 1));
@@ -3296,6 +3301,24 @@ form.search-pill.is-loading::before {
 }
 
 /* @import "./utilities.css"; */
+
+.tw .placeholder\:text-\[\#8a8b87\]::-moz-placeholder {
+  --tw-text-opacity: 1;
+  color: rgb(138 139 135 / var(--tw-text-opacity, 1));
+}
+
+.tw .placeholder\:text-\[\#8a8b87\]::placeholder {
+  --tw-text-opacity: 1;
+  color: rgb(138 139 135 / var(--tw-text-opacity, 1));
+}
+
+.tw .placeholder\:opacity-100::-moz-placeholder {
+  opacity: 1;
+}
+
+.tw .placeholder\:opacity-100::placeholder {
+  opacity: 1;
+}
 
 .tw .before\:absolute::before {
   content: var(--tw-content);
