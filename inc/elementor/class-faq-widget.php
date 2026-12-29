@@ -64,7 +64,6 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
             'label' => __('Compact accordion', 'hello-elementor-child'),
             'type' => $c::SWITCHER,
             'return_value' => 'yes',
-            'condition' => ['layout' => 'help'],
         ]);
 
         $this->add_control('eyebrow', [
@@ -80,6 +79,13 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
             'rows'        => 2,
             'default'     => 'Share & Earn, answered.',
             'description' => 'Press Enter for a line break',
+            'condition'   => ['layout' => 'split'],
+        ]);
+        $this->add_control('text', [
+            'label'       => __('Text under title', 'hello-elementor-child'),
+            'type'        => $c::TEXTAREA,
+            'rows'        => 2,
+            'description' => __('Optional. Allowed: links, bold, italic.', 'hello-elementor-child'),
             'condition'   => ['layout' => 'split'],
         ]);
 
@@ -186,7 +192,7 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
             return;
         }
         $help = 'help' === ($s['layout'] ?? '');
-        $compact = $help && 'yes' === ($s['compact'] ?? '');
+        $compact = 'yes' === ($s['compact'] ?? '');
         $summary_spacing = $compact ? 'py-4 group-open:pb-2' : ($help ? 'py-5 group-open:pb-2.5 group-first:pt-4' : 'py-[19px] group-open:pb-[8px]');
         $question_style = $compact ? 'font-body text-[17px] font-medium leading-6' : "font-['Marcellus',Georgia,serif] text-[20px] leading-[26px]";
         $icon_style = $compact
@@ -196,6 +202,8 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
         $item_style = ! $help ? 'last:border-b' : ($compact ? 'scroll-mt-8' : 'scroll-mt-8 first:border-t-0');
         $group = sanitize_title($s['search_group'] ?? '') ?: 'help';
         $count = count($items);
+        $text = trim(wp_kses($s['text'] ?? '', ['a' => ['href' => []], 'strong' => [], 'em' => [], 'br' => []]));
+        $title_size = $compact ? 'text-[48px] max-md:text-[32px]' : 'text-[44px] max-md:text-[28px]';
 ?>
         <section class="wmp-faq font-body text-ink <?php echo $help ? 'min-w-0' : 'flex gap-[80px] max-md:flex-col max-md:gap-[16px]'; ?>"<?php if ($help) : ?> data-help-accordion="<?php echo esc_attr($group); ?>" aria-label="<?php esc_attr_e('Frequently asked questions', 'hello-elementor-child'); ?>"<?php endif; ?>>
             <?php if (!$help) : ?>
@@ -204,7 +212,10 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
                     <p class="m-0 text-[12px] font-semibold tracking-[0.18em] uppercase leading-[1.3] text-ink-2"><?php echo esc_html($s['eyebrow']); ?></p>
                 <?php endif; ?>
                 <?php if ($s['title']) : ?>
-                    <h2 class="mt-[12px] mb-0 font-['Marcellus',Georgia,serif] font-normal text-ink text-[44px] leading-[1.2] max-md:text-[28px]"><?php echo nl2br(esc_html($s['title'])); ?></h2>
+                    <h2 class="mt-[12px] mb-0 font-['Marcellus',Georgia,serif] font-normal text-ink leading-[1.2] <?php echo esc_attr($title_size); ?>"><?php echo nl2br(esc_html($s['title'])); ?></h2>
+                <?php endif; ?>
+                <?php if ($text) : ?>
+                    <p class="mt-[12px] mb-0 text-[14px] leading-[21px] text-ink-2 [&_a]:text-inherit [&_a]:no-underline"><?php echo $text; ?></p>
                 <?php endif; ?>
             </div>
             <?php elseif ('yes' === ($s['show_count'] ?? '')) : ?>
