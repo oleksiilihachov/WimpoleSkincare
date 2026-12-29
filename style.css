@@ -4482,6 +4482,10 @@ form.search-pill.is-loading::before {
     font-size: 28px;
   }
 
+  .tw .max-md\:text-\[32px\] {
+    font-size: 32px;
+  }
+
   .tw .max-md\:text-\[34px\] {
     font-size: 34px;
   }
