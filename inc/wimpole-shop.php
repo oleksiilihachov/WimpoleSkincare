@@ -153,6 +153,14 @@ function wimpole_listing_data(?WP_Term $term, string $search = ''): array
         }
     }
 
+    foreach (['skin' => 'skin_type', 'strength' => 'strength', 'ingredient' => 'key_ingredient'] as $param => $taxonomy) {
+        if (taxonomy_exists($taxonomy)) {
+            foreach (get_terms(['taxonomy' => $taxonomy, 'hide_empty' => false]) as $item) {
+                $options[$param][$item->slug] = html_entity_decode($item->name);
+            }
+        }
+    }
+
     $order = wimpole_option_order();
 
     foreach ($options as $param => &$list) {
@@ -289,13 +297,6 @@ add_action('pre_get_posts', function (WP_Query $query) {
 // "Recommended" is the manual product order (Menu order).
 add_filter('woocommerce_default_catalog_orderby', function () {
     return 'menu_order';
-});
-
-add_action('wp_enqueue_scripts', function () {
-    if (is_shop() || is_product_taxonomy()) {
-        $file = 'assets/js/shop-filters.js';
-        wp_enqueue_script('wimpole-shop', get_theme_file_uri($file), [], filemtime(get_theme_file_path($file)), true);
-    }
 });
 
 /** Brands live in product categories. */
