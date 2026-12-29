@@ -1812,11 +1812,6 @@ form.search-pill.is-loading::before {
   gap: 8px;
 }
 
-.tw .gap-x-5 {
-  -moz-column-gap: 1.25rem;
-       column-gap: 1.25rem;
-}
-
 .tw .gap-x-\[24px\] {
   -moz-column-gap: 24px;
        column-gap: 24px;
@@ -1824,10 +1819,6 @@ form.search-pill.is-loading::before {
 
 .tw .gap-y-1 {
   row-gap: 0.25rem;
-}
-
-.tw .gap-y-2\.5 {
-  row-gap: 0.625rem;
 }
 
 .tw .gap-y-\[10px\] {
@@ -3679,11 +3670,6 @@ form.search-pill.is-loading::before {
     gap: 8px;
   }
 
-  .tw .max-md\:gap-x-3 {
-    -moz-column-gap: 0.75rem;
-         column-gap: 0.75rem;
-  }
-
   .tw .max-md\:gap-x-\[8px\] {
     -moz-column-gap: 8px;
          column-gap: 8px;
@@ -4368,12 +4354,6 @@ form.search-pill.is-loading::before {
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
 
-@media not all and (min-width: 768px) {
-  .tw :is(.max-md\:\[\&_\.elementor-heading-title\]\:\!font-body .elementor-heading-title) {
-    font-family: var(--f-body) !important;
-  }
-}
-
 .tw :is(.\[\&_\.page-numbers\]\:grid .page-numbers) {
   display: grid;
 }
@@ -4549,10 +4529,6 @@ form.search-pill.is-loading::before {
   color: var(--ink-2);
 }
 
-.tw :is(.group\/help-card:hover .group-hover\/help-card\:\[\&_span\]\:\!bg-ink span) {
-  background-color: var(--ink) !important;
-}
-
 .tw :is(.\[\&_svg\]\:block svg) {
   display: block;
 }
@@ -4563,10 +4539,6 @@ form.search-pill.is-loading::before {
 
 .tw :is(.\[\&_svg\]\:w-\[18px\] svg) {
   width: 18px;
-}
-
-.tw :is(.group\/help-card:hover .group-hover\/help-card\:\[\&_svg\]\:\[filter\:brightness\(0\)_invert\(1\)\] svg) {
-  filter: brightness(0) invert(1);
 }
 
 @media not all and (min-width: 768px) {

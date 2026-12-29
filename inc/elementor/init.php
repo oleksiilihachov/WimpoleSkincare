@@ -24,14 +24,3 @@ add_action('elementor/widgets/register', static function ($widgets_manager) {
 	$widgets_manager->register(new Wimpole_Brands_Slider_Widget());
 	$widgets_manager->register(new Wimpole_Bestsellers_Widget());
 });
-
-add_action('wp_enqueue_scripts', static function () {
-	$script = '/assets/js/help-search.js';
-	wp_register_script(
-		'wimpole-help-search',
-		get_stylesheet_directory_uri() . $script,
-		['wp-i18n'],
-		(string) filemtime(get_stylesheet_directory() . $script),
-		true
-	);
-});

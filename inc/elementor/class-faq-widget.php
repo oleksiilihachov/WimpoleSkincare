@@ -31,11 +31,6 @@ class Wimpole_Faq_Widget extends \Elementor\Widget_Base
         return ['wimpole', 'faq', 'questions', 'accordion'];
     }
 
-    public function get_script_depends(): array
-    {
-        return ['wimpole-help-search'];
-    }
-
     protected function register_controls()
     {
         $c = \Elementor\Controls_Manager::class;

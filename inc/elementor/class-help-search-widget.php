@@ -25,11 +25,6 @@ final class Wimpole_Help_Search_Widget extends Widget_Base
 		return 'eicon-search';
 	}
 
-	public function get_script_depends(): array
-	{
-		return ['wimpole-help-search'];
-	}
-
 	protected function register_controls(): void
 	{
 		$this->start_controls_section('search_settings', ['label' => __('Search', 'hello-elementor-child')]);
@@ -118,7 +113,7 @@ final class Wimpole_Help_Search_Widget extends Widget_Base
 						$index[] = [
 							'question' => $item['question'],
 							'answer' => wp_strip_all_tags(wpautop($item['answer'])),
-							'topic' => get_the_title($page),
+							'topic' => html_entity_decode(get_the_title($page), ENT_QUOTES, 'UTF-8'),
 							'url' => get_permalink($page) . '#' . $item['anchor'],
 						];
 					}

@@ -1,5 +1,5 @@
 (() => {
-  const { __, _n, sprintf } = wp.i18n;
+  const questions = (n) => `${n} question${n === 1 ? "" : "s"}`;
   const normalise = (value) => value.toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "");
   const terms = (value) => normalise(value).match(/[\p{L}\p{N}]+/gu) || [];
   const matches = (value, words) => {
@@ -32,9 +32,7 @@
 
       const label = accordion.querySelector("[data-help-count]");
       if (label) {
-        label.textContent = words.length
-          ? sprintf(_n("%1$d of %2$d question", "%1$d of %2$d questions", items.length, "hello-elementor-child"), visible, items.length)
-          : sprintf(_n("%d question", "%d questions", items.length, "hello-elementor-child"), items.length);
+        label.textContent = words.length ? `${visible} of ${questions(items.length)}` : questions(items.length);
       }
       accordion.querySelector("[data-help-empty]").hidden = visible > 0;
     });
@@ -56,7 +54,7 @@
     const visible = matchesForQuery.slice(0, 12);
     if (!visible.length) {
       const empty = document.createElement("p");
-      empty.textContent = __("No questions match that search.", "hello-elementor-child");
+      empty.textContent = "No questions match that search.";
       results.append(empty);
     }
 
@@ -70,8 +68,8 @@
       results.append(link);
     });
     status.textContent = visible.length
-      ? sprintf(__("Showing %1$d of %2$d matching questions.", "hello-elementor-child"), visible.length, matchesForQuery.length)
-      : __("No matching questions.", "hello-elementor-child");
+      ? `Showing ${visible.length} of ${matchesForQuery.length} matching questions.`
+      : "No matching questions.";
   }
 
   function runSearch(widget) {

@@ -14,15 +14,6 @@ module.exports = {
     "./home.php",
     "./assets/js/*.js",
   ],
-  // Used in Elementor content (Help pages), so not found in the theme files.
-  safelist: [
-    "max-md:[&_.elementor-heading-title]:!font-body",
-    "group-hover/help-card:[&_span]:!bg-ink",
-    "group-hover/help-card:[&_svg]:[filter:brightness(0)_invert(1)]",
-    "flex", "flex-wrap", "inline-flex", "items-center", "whitespace-nowrap",
-    "gap-2", "gap-x-5", "gap-y-2.5", "max-md:gap-x-3",
-    "font-body", "text-sm", "leading-normal", "text-ink", "underline", "underline-offset-[3px]",
-  ],
   theme: {
     extend: {
       colors: {
