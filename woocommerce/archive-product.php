@@ -12,7 +12,20 @@ $parent_page = $term ? get_field('parent_page', $parent_term ?: $term) : null;
 $parent_page = $parent_page ? get_post($parent_page) : null;
 
 $head_fields = get_field('head', $term);
-$image = get_field('image', $parent_term ?: $term);
+$image_term = $parent_term ?: $term;
+$image      = $image_term ? get_field('image', $image_term) : null;
+$is_logo    = false;
+
+if (! $image && $image_term && $image_term->taxonomy === 'product_cat') {
+    $thumb_id = (int) get_term_meta($image_term->term_id, 'thumbnail_id', true);
+    $url      = $thumb_id ? wp_get_attachment_image_url($thumb_id, 'large') : '';
+
+    if ($url) {
+        $image   = ['url' => $url, 'alt' => $image_term->name];
+        $is_logo = true;
+    }
+}
+
 $builder = get_field('builder', $parent_term ?: $term);
 ?>
 
