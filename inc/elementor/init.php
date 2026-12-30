@@ -12,6 +12,7 @@ add_action('elementor/widgets/register', static function ($widgets_manager) {
 	require_once __DIR__ . '/class-earnings-calculator.php';
 	require_once __DIR__ . '/class-faq-widget.php';
 	require_once __DIR__ . '/class-help-search-widget.php';
+	require_once __DIR__ . '/class-on-this-page-widget.php';
 	require_once __DIR__ . '/class-brands-slider.php';
 	require_once __DIR__ . '/class-bestsellers.php';
 
@@ -21,6 +22,12 @@ add_action('elementor/widgets/register', static function ($widgets_manager) {
 	$widgets_manager->register(new Wimpole_Earnings_Calculator_Widget());
 	$widgets_manager->register(new Wimpole_Faq_Widget());
 	$widgets_manager->register(new Wimpole_Help_Search_Widget());
+	$widgets_manager->register(new Wimpole_On_This_Page_Widget());
 	$widgets_manager->register(new Wimpole_Brands_Slider_Widget());
 	$widgets_manager->register(new Wimpole_Bestsellers_Widget());
+});
+
+// The class is loaded only when Elementor registers its widgets.
+add_filter('elementor/frontend/the_content', static function ($html) {
+	return class_exists('Wimpole_On_This_Page_Widget', false) ? Wimpole_On_This_Page_Widget::fill($html) : $html;
 });
