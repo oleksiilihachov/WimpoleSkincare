@@ -116,6 +116,16 @@ function get_product_builder_html($sections, $brand, $product)
                     'data' => $section,
                 ]);
                 break;
+            case 'faqs':
+                get_template_part('template-parts/product/faqs', null, [
+                    'data' => $section,
+                ]);
+                break;
+            case 'complete_the_routine':
+                get_template_part('template-parts/product/complete_the_routine', null, [
+                    'data' => $section,
+                ]);
+                break;
             default:
                 break;
         }
