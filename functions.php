@@ -23,6 +23,7 @@ require_once 'inc/wimpole-taxonomies.php';
 require_once 'inc/wimpole-shop.php';
 require_once 'inc/wimpole-cart.php';
 require_once 'inc/wimpole-collections.php';
+require_once 'inc/wimpole-product.php';
 
 /**
  * Load child theme scripts & styles.

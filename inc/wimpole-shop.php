@@ -317,7 +317,6 @@ function wimpole_brand_name(int $product_id): string
 function wimpole_card_name(WC_Product $product, string $brand): string
 {
     $name = html_entity_decode($product->get_name());
-    $name = preg_replace('/[\s\-–,]*\(?\b\d+(?:\.\d+)?\s?(?:ml|mls|g)\b\)?\s*$/iu', '', $name) ?: $name;
 
     if ($brand === '') {
         return $name;
@@ -336,10 +335,6 @@ function wimpole_card_meta(WC_Product $product): string
 
     if ($types && ! is_wp_error($types)) {
         $parts[] = html_entity_decode($types[0]->name);
-    }
-
-    if (preg_match('/(\d+(?:\.\d+)?)\s?(ml|g)s?\b/i', $product->get_name(), $size)) {
-        $parts[] = $size[1] . strtolower($size[2]);
     }
 
     return implode(' · ', $parts);

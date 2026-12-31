@@ -1148,6 +1148,10 @@ form.search-pill.is-loading::before {
   right: -6px;
 }
 
+.tw .right-\[20px\] {
+  right: 20px;
+}
+
 .tw .right-\[56px\] {
   right: 56px;
 }
@@ -1188,6 +1192,10 @@ form.search-pill.is-loading::before {
   top: 16px;
 }
 
+.tw .top-\[20px\] {
+  top: 20px;
+}
+
 .tw .top-\[24px\] {
   top: 24px;
 }
@@ -1206,6 +1214,14 @@ form.search-pill.is-loading::before {
 
 .tw .top-\[calc\(50\%\+5px\)\] {
   top: calc(50% + 5px);
+}
+
+.tw .bottom-\[16px\] {
+  bottom: 16px;
+}
+
+.tw .left-\[16px\] {
+  left: 16px;
 }
 
 .tw .z-10 {
@@ -1272,6 +1288,11 @@ form.search-pill.is-loading::before {
 .tw .my-\[-7px\] {
   margin-top: -7px;
   margin-bottom: -7px;
+}
+
+.tw .my-\[15px\] {
+  margin-top: 15px;
+  margin-bottom: 15px;
 }
 
 .tw .\!mb-\[12px\] {
@@ -1378,6 +1399,10 @@ form.search-pill.is-loading::before {
   margin-right: 43px;
 }
 
+.tw .mr-\[8px\] {
+  margin-right: 8px;
+}
+
 .tw .mt-0 {
   margin-top: 0px;
 }
@@ -1388,6 +1413,10 @@ form.search-pill.is-loading::before {
 
 .tw .mt-\[-8px\] {
   margin-top: -8px;
+}
+
+.tw .mt-\[10px\] {
+  margin-top: 10px;
 }
 
 .tw .mt-\[11px\] {
@@ -1442,6 +1471,10 @@ form.search-pill.is-loading::before {
   margin-top: 35px;
 }
 
+.tw .mt-\[40px\] {
+  margin-top: 40px;
+}
+
 .tw .mt-\[45px\] {
   margin-top: 45px;
 }
@@ -1472,6 +1505,10 @@ form.search-pill.is-loading::before {
 
 .tw .mt-auto {
   margin-top: auto;
+}
+
+.tw .mt-\[48px\] {
+  margin-top: 48px;
 }
 
 .tw .box-border {
@@ -1510,6 +1547,10 @@ form.search-pill.is-loading::before {
   display: none;
 }
 
+.tw .aspect-\[760\/900\] {
+  aspect-ratio: 760/900;
+}
+
 .tw .\!h-full {
   height: 100% !important;
 }
@@ -1528,6 +1569,10 @@ form.search-pill.is-loading::before {
 
 .tw .h-4 {
   height: 1rem;
+}
+
+.tw .h-48 {
+  height: 12rem;
 }
 
 .tw .h-\[10px\] {
@@ -1578,6 +1623,10 @@ form.search-pill.is-loading::before {
   height: 2px;
 }
 
+.tw .h-\[300px\] {
+  height: 300px;
+}
+
 .tw .h-\[30px\] {
   height: 30px;
 }
@@ -1618,6 +1667,10 @@ form.search-pill.is-loading::before {
   height: 52px;
 }
 
+.tw .h-\[56px\] {
+  height: 56px;
+}
+
 .tw .h-\[61px\] {
   height: 61px;
 }
@@ -1646,6 +1699,10 @@ form.search-pill.is-loading::before {
   height: 88px;
 }
 
+.tw .h-\[8px\] {
+  height: 8px;
+}
+
 .tw .h-\[92px\] {
   height: 92px;
 }
@@ -1656,6 +1713,10 @@ form.search-pill.is-loading::before {
 
 .tw .h-full {
   height: 100%;
+}
+
+.tw .h-\[225px\] {
+  height: 225px;
 }
 
 .tw .max-h-14 {
@@ -1690,6 +1751,14 @@ form.search-pill.is-loading::before {
   min-height: 300px;
 }
 
+.tw .min-h-\[36px\] {
+  min-height: 36px;
+}
+
+.tw .min-h-\[38px\] {
+  min-height: 38px;
+}
+
 .tw .min-h-\[48px\] {
   min-height: 48px;
 }
@@ -1700,6 +1769,14 @@ form.search-pill.is-loading::before {
 
 .tw .min-h-\[92px\] {
   min-height: 92px;
+}
+
+.tw .min-h-\[22px\] {
+  min-height: 22px;
+}
+
+.tw .\!w-\[36px\] {
+  width: 36px !important;
 }
 
 .tw .\!w-full {
@@ -1724,6 +1801,10 @@ form.search-pill.is-loading::before {
 
 .tw .w-\[120px\] {
   width: 120px;
+}
+
+.tw .w-\[132px\] {
+  width: 132px;
 }
 
 .tw .w-\[140px\] {
@@ -1838,6 +1919,10 @@ form.search-pill.is-loading::before {
   width: 72px;
 }
 
+.tw .w-\[760px\] {
+  width: 760px;
+}
+
 .tw .w-\[77\%\] {
   width: 77%;
 }
@@ -1879,6 +1964,18 @@ form.search-pill.is-loading::before {
   width: max-content;
 }
 
+.tw .w-\[300px\] {
+  width: 300px;
+}
+
+.tw .w-\[180px\] {
+  width: 180px;
+}
+
+.tw .w-\[480px\] {
+  width: 480px;
+}
+
 .tw .min-w-0 {
   min-width: 0px;
 }
@@ -1887,8 +1984,16 @@ form.search-pill.is-loading::before {
   min-width: 20px;
 }
 
+.tw .min-w-\[64px\] {
+  min-width: 64px;
+}
+
 .tw .max-w-\[1440px\] {
   max-width: 1440px;
+}
+
+.tw .max-w-\[160px\] {
+  max-width: 160px;
 }
 
 .tw .max-w-\[180px\] {
@@ -1913,6 +2018,10 @@ form.search-pill.is-loading::before {
 
 .tw .max-w-full {
   max-width: 100%;
+}
+
+.tw .max-w-\[900px\] {
+  max-width: 900px;
 }
 
 .tw .flex-1 {
@@ -1955,8 +2064,34 @@ form.search-pill.is-loading::before {
   cursor: pointer;
 }
 
+.tw .cursor-zoom-in {
+  cursor: zoom-in;
+}
+
+.tw .cursor-zoom-out {
+  cursor: zoom-out;
+}
+
+.tw .select-none {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+
 .tw .resize {
   resize: both;
+}
+
+.tw .snap-x {
+  scroll-snap-type: x var(--tw-scroll-snap-strictness);
+}
+
+.tw .snap-mandatory {
+  --tw-scroll-snap-strictness: mandatory;
+}
+
+.tw .snap-center {
+  scroll-snap-align: center;
 }
 
 .tw .scroll-mt-6 {
@@ -1969,6 +2104,10 @@ form.search-pill.is-loading::before {
 
 .tw .scroll-mt-\[24px\] {
   scroll-margin-top: 24px;
+}
+
+.tw .scroll-mt-\[80px\] {
+  scroll-margin-top: 80px;
 }
 
 .tw .list-none {
@@ -2003,6 +2142,14 @@ form.search-pill.is-loading::before {
 
 .tw .grid-cols-\[repeat\(4\2c 232px\)\] {
   grid-template-columns: repeat(4,232px);
+}
+
+.tw .grid-cols-\[1fr_520px\] {
+  grid-template-columns: 1fr 520px;
+}
+
+.tw .grid-cols-\[240px_1fr_auto\] {
+  grid-template-columns: 240px 1fr auto;
 }
 
 .tw .flex-col {
@@ -2165,6 +2312,11 @@ form.search-pill.is-loading::before {
   gap: 96px;
 }
 
+.tw .gap-x-\[12px\] {
+  -moz-column-gap: 12px;
+       column-gap: 12px;
+}
+
 .tw .gap-x-\[24px\] {
   -moz-column-gap: 24px;
        column-gap: 24px;
@@ -2180,6 +2332,10 @@ form.search-pill.is-loading::before {
 
 .tw .gap-y-\[48px\] {
   row-gap: 48px;
+}
+
+.tw .gap-y-\[4px\] {
+  row-gap: 4px;
 }
 
 .tw .self-start {
@@ -2200,6 +2356,10 @@ form.search-pill.is-loading::before {
 
 .tw .overflow-clip {
   overflow: clip;
+}
+
+.tw .overflow-x-auto {
+  overflow-x: auto;
 }
 
 .tw .overflow-y-auto {
@@ -2406,6 +2566,10 @@ form.search-pill.is-loading::before {
   border-color: transparent;
 }
 
+.tw .border-\[1\.5\] {
+  border-color: 1.5;
+}
+
 .tw .border-b-ink {
   border-bottom-color: var(--ink);
 }
@@ -2521,6 +2685,11 @@ form.search-pill.is-loading::before {
      object-position: var(--pos,50% 50%);
 }
 
+.tw .object-left {
+  -o-object-position: left;
+     object-position: left;
+}
+
 .tw .\!p-0 {
   padding: 0px !important;
 }
@@ -2535,6 +2704,10 @@ form.search-pill.is-loading::before {
 
 .tw .p-\[14px\] {
   padding: 14px;
+}
+
+.tw .p-\[28px\] {
+  padding: 28px;
 }
 
 .tw .p-\[40px\] {
@@ -2559,6 +2732,14 @@ form.search-pill.is-loading::before {
 
 .tw .p-\[8px\] {
   padding: 8px;
+}
+
+.tw .p-\[64px\] {
+  padding: 64px;
+}
+
+.tw .p-\[32px\] {
+  padding: 32px;
 }
 
 .tw .\!px-\[18px\] {
@@ -2621,6 +2802,11 @@ form.search-pill.is-loading::before {
   padding-right: 18px;
 }
 
+.tw .px-\[20px\] {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
 .tw .px-\[24px\] {
   padding-left: 24px;
   padding-right: 24px;
@@ -2644,6 +2830,11 @@ form.search-pill.is-loading::before {
 .tw .px-\[64px\] {
   padding-left: 64px;
   padding-right: 64px;
+}
+
+.tw .px-\[8px\] {
+  padding-left: 8px;
+  padding-right: 8px;
 }
 
 .tw .py-0\.5 {
@@ -2744,6 +2935,11 @@ form.search-pill.is-loading::before {
 .tw .py-\[9px\] {
   padding-top: 9px;
   padding-bottom: 9px;
+}
+
+.tw .py-\[16px\] {
+  padding-top: 16px;
+  padding-bottom: 16px;
 }
 
 .tw .\!pl-\[14px\] {
@@ -2934,6 +3130,10 @@ form.search-pill.is-loading::before {
   padding-top: 8px;
 }
 
+.tw .pt-\[96px\] {
+  padding-top: 96px;
+}
+
 .tw .text-left {
   text-align: left;
 }
@@ -3007,6 +3207,10 @@ form.search-pill.is-loading::before {
   font-size: 17px;
 }
 
+.tw .text-\[18px\] {
+  font-size: 18px;
+}
+
 .tw .text-\[19px\] {
   font-size: 19px;
 }
@@ -3029,6 +3233,10 @@ form.search-pill.is-loading::before {
 
 .tw .text-\[28px\] {
   font-size: 28px;
+}
+
+.tw .text-\[34px\] {
+  font-size: 34px;
 }
 
 .tw .text-\[44px\] {
@@ -3063,6 +3271,10 @@ form.search-pill.is-loading::before {
 .tw .text-xs {
   font-size: 0.75rem;
   line-height: 1rem;
+}
+
+.tw .text-\[80px\] {
+  font-size: 80px;
 }
 
 .tw .\!font-semibold {
@@ -3107,6 +3319,10 @@ form.search-pill.is-loading::before {
 
 .tw .leading-\[0\.9\] {
   line-height: 0.9;
+}
+
+.tw .leading-\[1\.1\] {
+  line-height: 1.1;
 }
 
 .tw .leading-\[1\.25\] {
@@ -3253,6 +3469,10 @@ form.search-pill.is-loading::before {
   letter-spacing: 0em;
 }
 
+.tw .tracking-\[-0\.1em\] {
+  letter-spacing: -0.1em;
+}
+
 .tw .\!text-\[\#232523\] {
   --tw-text-opacity: 1 !important;
   color: rgb(35 37 35 / var(--tw-text-opacity, 1)) !important;
@@ -3320,6 +3540,10 @@ form.search-pill.is-loading::before {
   text-decoration-line: underline;
 }
 
+.tw .line-through {
+  text-decoration-line: line-through;
+}
+
 .tw .no-underline {
   text-decoration-line: none;
 }
@@ -3334,6 +3558,14 @@ form.search-pill.is-loading::before {
 
 .tw .opacity-40 {
   opacity: 0.4;
+}
+
+.tw .opacity-50 {
+  opacity: 0.5;
+}
+
+.tw .opacity-60 {
+  opacity: 0.6;
 }
 
 .tw .opacity-\[0\.4\] {
@@ -3394,6 +3626,12 @@ form.search-pill.is-loading::before {
 
 .tw .transition-\[opacity\2c visibility\] {
   transition-property: opacity,visibility;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.tw .transition-\[width\] {
+  transition-property: width;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
 }
@@ -3459,6 +3697,10 @@ form.search-pill.is-loading::before {
           mask-image: linear-gradient(90deg,transparent,#000 180px,#000 calc(100% - 180px),transparent);
 }
 
+.tw .\[scrollbar-width\:none\] {
+  scrollbar-width: none;
+}
+
 .tw .\[scrollbar-width\:thin\] {
   scrollbar-width: thin;
 }
@@ -3511,6 +3753,16 @@ form.search-pill.is-loading::before {
 .tw .before\:bg-ink-2::before {
   content: var(--tw-content);
   background-color: var(--ink-2);
+}
+
+.tw .before\:content-\[attr\(before\)\]::before {
+  --tw-content: attr(before);
+  content: var(--tw-content);
+}
+
+.tw .before\:content-\[\2192\]::before {
+  --tw-content: →;
+  content: var(--tw-content);
 }
 
 .tw .first\:border-t-0:first-child {
@@ -3573,8 +3825,17 @@ form.search-pill.is-loading::before {
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1)) !important;
 }
 
+.tw .hover\:bg-line:hover {
+  background-color: var(--line);
+}
+
 .tw .hover\:bg-sand:hover {
   background-color: var(--sand);
+}
+
+.tw .hover\:bg-white:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
 }
 
 .tw .hover\:\!text-\[\#232523\]:hover {
@@ -3593,6 +3854,11 @@ form.search-pill.is-loading::before {
 
 .tw .hover\:text-ink:hover {
   color: var(--ink);
+}
+
+.tw .hover\:text-white:hover {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
 
 .tw .hover\:underline:hover {
@@ -3642,6 +3908,19 @@ form.search-pill.is-loading::before {
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1)) !important;
 }
 
+.tw .focus\:bg-sand:focus {
+  background-color: var(--sand);
+}
+
+.tw .focus\:bg-transparent:focus {
+  background-color: transparent;
+}
+
+.tw .focus\:bg-white:focus {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+
 .tw .focus\:\!text-ink:focus {
   color: var(--ink) !important;
 }
@@ -3649,6 +3928,15 @@ form.search-pill.is-loading::before {
 .tw .focus\:\!text-white:focus {
   --tw-text-opacity: 1 !important;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1)) !important;
+}
+
+.tw .focus\:text-ink:focus {
+  color: var(--ink);
+}
+
+.tw .focus\:text-white:focus {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
 
 .tw .focus\:\!outline-none:focus {
@@ -3729,11 +4017,40 @@ form.search-pill.is-loading::before {
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
+.tw :is(.peer:checked ~ .peer-checked\:border-ink) {
+  border-color: var(--ink);
+}
+
+.tw :is(.peer:checked ~ .peer-checked\:bg-ink) {
+  background-color: var(--ink);
+}
+
+.tw :is(.peer:checked ~ .peer-checked\:text-white) {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.tw :is(.peer:focus-visible ~ .peer-focus-visible\:outline) {
+  outline-style: solid;
+}
+
+.tw :is(.peer:focus-visible ~ .peer-focus-visible\:outline-2) {
+  outline-width: 2px;
+}
+
+.tw :is(.peer:focus-visible ~ .peer-focus-visible\:outline-offset-2) {
+  outline-offset: 2px;
+}
+
 .tw .aria-busy\:opacity-50[aria-busy="true"] {
   opacity: 0.5;
 }
 
 .tw .aria-expanded\:border-ink[aria-expanded="true"] {
+  border-color: var(--ink);
+}
+
+.tw .aria-\[current\=true\]\:border-ink[aria-current="true"] {
   border-color: var(--ink);
 }
 
@@ -3816,12 +4133,24 @@ form.search-pill.is-loading::before {
     width: 44%;
   }
 
+  .tw .max-xl\:w-\[52\%\] {
+    width: 52%;
+  }
+
   .tw .max-xl\:w-auto {
     width: auto;
   }
 
   .tw .max-xl\:grid-cols-3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .tw .max-xl\:grid-cols-\[1fr_420px\] {
+    grid-template-columns: 1fr 420px;
+  }
+
+  .tw .max-xl\:grid-cols-\[180px_1fr_auto\] {
+    grid-template-columns: 180px 1fr auto;
   }
 
   .tw .max-xl\:flex-col {
@@ -3832,8 +4161,16 @@ form.search-pill.is-loading::before {
     align-items: stretch;
   }
 
+  .tw .max-xl\:gap-\[32px\] {
+    gap: 32px;
+  }
+
   .tw .max-xl\:gap-\[56px\] {
     gap: 56px;
+  }
+
+  .tw .max-xl\:gap-\[48px\] {
+    gap: 48px;
   }
 }
 
@@ -3923,6 +4260,10 @@ form.search-pill.is-loading::before {
     margin-right: 0px;
   }
 
+  .tw .max-lg\:mt-\[24px\] {
+    margin-top: 24px;
+  }
+
   .tw .max-lg\:\!inline {
     display: inline !important;
   }
@@ -3979,8 +4320,16 @@ form.search-pill.is-loading::before {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .tw .max-lg\:grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+
   .tw .max-lg\:flex-col {
     flex-direction: column;
+  }
+
+  .tw .max-lg\:flex-wrap {
+    flex-wrap: wrap;
   }
 
   .tw .max-lg\:place-items-center {
@@ -3995,6 +4344,10 @@ form.search-pill.is-loading::before {
     overflow-y: auto;
   }
 
+  .tw .max-lg\:rounded-\[20px\] {
+    border-radius: 20px;
+  }
+
   .tw .max-lg\:bg-\[\#f9f8f6\] {
     --tw-bg-opacity: 1;
     background-color: rgb(249 248 246 / var(--tw-bg-opacity, 1));
@@ -4002,6 +4355,10 @@ form.search-pill.is-loading::before {
 
   .tw .max-lg\:p-\[32px\] {
     padding: 32px;
+  }
+
+  .tw .max-lg\:p-\[24px\] {
+    padding: 24px;
   }
 
   .tw .max-lg\:px-\[16px\] {
@@ -4039,6 +4396,10 @@ form.search-pill.is-loading::before {
     font-size: 42px;
   }
 
+  .tw .max-lg\:text-\[48px\] {
+    font-size: 48px;
+  }
+
   .tw .max-lg\:font-normal {
     font-weight: 400;
   }
@@ -4071,6 +4432,10 @@ form.search-pill.is-loading::before {
 }
 
 @media not all and (min-width: 768px) {
+  .tw .max-md\:static {
+    position: static;
+  }
+
   .tw .max-md\:fixed {
     position: fixed;
   }
@@ -4099,6 +4464,10 @@ form.search-pill.is-loading::before {
     left: 10px;
   }
 
+  .tw .max-md\:left-\[12px\] {
+    left: 12px;
+  }
+
   .tw .max-md\:left-\[20px\] {
     left: 20px;
   }
@@ -4111,8 +4480,16 @@ form.search-pill.is-loading::before {
     right: 0px;
   }
 
+  .tw .max-md\:right-\[12px\] {
+    right: 12px;
+  }
+
   .tw .max-md\:right-\[20px\] {
     right: 20px;
+  }
+
+  .tw .max-md\:top-\[12px\] {
+    top: 12px;
   }
 
   .tw .max-md\:top-\[calc\(50\%\+4px\)\] {
@@ -4181,6 +4558,10 @@ form.search-pill.is-loading::before {
     margin-top: 8px;
   }
 
+  .tw .max-md\:mt-\[24px\] {
+    margin-top: 24px;
+  }
+
   .tw .max-md\:flex {
     display: flex;
   }
@@ -4199,6 +4580,10 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:hidden {
     display: none;
+  }
+
+  .tw .max-md\:aspect-\[4\/5\] {
+    aspect-ratio: 4/5;
   }
 
   .tw .max-md\:h-1\/2 {
@@ -4237,6 +4622,10 @@ form.search-pill.is-loading::before {
     height: 64px;
   }
 
+  .tw .max-md\:h-\[68px\] {
+    height: 68px;
+  }
+
   .tw .max-md\:h-auto {
     height: auto;
   }
@@ -4261,6 +4650,10 @@ form.search-pill.is-loading::before {
     min-height: 76px;
   }
 
+  .tw .max-md\:w-\[116px\] {
+    width: 116px;
+  }
+
   .tw .max-md\:w-\[130px\] {
     width: 130px;
   }
@@ -4271,6 +4664,10 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:w-\[48px\] {
     width: 48px;
+  }
+
+  .tw .max-md\:w-\[56px\] {
+    width: 56px;
   }
 
   .tw .max-md\:w-\[calc\(100\%-16px\)\] {
@@ -4311,6 +4708,10 @@ form.search-pill.is-loading::before {
     flex-direction: column;
   }
 
+  .tw .max-md\:flex-wrap {
+    flex-wrap: wrap;
+  }
+
   .tw .max-md\:items-stretch {
     align-items: stretch;
   }
@@ -4329,6 +4730,14 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:gap-\[16px\] {
     gap: 16px;
+  }
+
+  .tw .max-md\:gap-\[18px\] {
+    gap: 18px;
+  }
+
+  .tw .max-md\:gap-\[20px\] {
+    gap: 20px;
   }
 
   .tw .max-md\:gap-\[24px\] {
@@ -4362,6 +4771,10 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:rounded-\[14px\] {
     border-radius: 14px;
+  }
+
+  .tw .max-md\:rounded-\[16px\] {
+    border-radius: 16px;
   }
 
   .tw .max-md\:rounded-\[20px\] {
@@ -4409,6 +4822,10 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:p-\[24px\] {
     padding: 24px;
+  }
+
+  .tw .max-md\:p-\[16px\] {
+    padding: 16px;
   }
 
   .tw .max-md\:px-\[10px\] {
@@ -4464,6 +4881,11 @@ form.search-pill.is-loading::before {
   .tw .max-md\:py-\[17px\] {
     padding-top: 17px;
     padding-bottom: 17px;
+  }
+
+  .tw .max-md\:py-\[18px\] {
+    padding-top: 18px;
+    padding-bottom: 18px;
   }
 
   .tw .max-md\:py-\[32px\] {
@@ -4526,6 +4948,10 @@ form.search-pill.is-loading::before {
 
   .tw .max-md\:text-\[15px\] {
     font-size: 15px;
+  }
+
+  .tw .max-md\:text-\[26px\] {
+    font-size: 26px;
   }
 
   .tw .max-md\:text-\[28px\] {
@@ -4938,6 +5364,10 @@ form.search-pill.is-loading::before {
   display: none;
 }
 
+.tw .\[\&\:\:-webkit-scrollbar\]\:hidden::-webkit-scrollbar {
+  display: none;
+}
+
 .tw .\[\&\:\:-webkit-slider-thumb\]\:h-\[24px\]::-webkit-slider-thumb {
   height: 24px;
 }
@@ -5056,6 +5486,10 @@ form.search-pill.is-loading::before {
   text-decoration-line: underline;
 }
 
+.tw .\[\&\[data-zoomed\]\]\:overflow-hidden[data-zoomed] {
+  overflow: hidden;
+}
+
 .tw .\[\&\[hidden\]\]\:hidden[hidden] {
   display: none;
 }
@@ -5172,6 +5606,10 @@ form.search-pill.is-loading::before {
   padding-left: 20px;
 }
 
+.tw :is(.\[\&_p\+p\]\:mt-\[10px\] p+p) {
+  margin-top: 10px;
+}
+
 .tw :is(.\[\&_p\+p\]\:mt-\[8px\] p+p) {
   margin-top: 8px;
 }
@@ -5223,6 +5661,10 @@ form.search-pill.is-loading::before {
 .tw :is(.\[\&_ul\]\:my-\[8px\] ul) {
   margin-top: 8px;
   margin-bottom: 8px;
+}
+
+.tw :is(.\[\&_ul\]\:pl-\[18px\] ul) {
+  padding-left: 18px;
 }
 
 .tw :is(.\[\&_ul\]\:pl-\[20px\] ul) {

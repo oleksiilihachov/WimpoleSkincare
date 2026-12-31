@@ -85,16 +85,7 @@ foreach ($cart->get_cross_sells() as $id) {
                     $link  = $product->is_visible() ? $product->get_permalink($item) : '';
                     $qty   = (int) $item['quantity'];
                     $max   = $product->is_sold_individually() ? 1 : $product->get_max_purchase_quantity(); // -1 = no limit
-
-                    // Second line: size, chosen variation and anything plugins add to the line.
-                    $meta = [];
-                    if (preg_match('/(\d+(?:\.\d+)?)\s?(ml|g)s?\b/i', $main->get_name(), $size)) {
-                        $meta[] = $size[1] . strtolower($size[2]);
-                    }
-                    $data = trim(wc_get_formatted_cart_item_data($item, true));
-                    if ($data !== '') {
-                        $meta[] = str_replace("\n", ' · ', $data);
-                    }
+                    $attributes = $item['variation_id'] ? wc_get_formatted_variation($product, true) : '';
                 ?>
                     <li class="flex items-start gap-[16px] m-0 py-[20px] border-0 border-b border-solid border-line first:pt-0">
                         <span class="shrink-0 w-[72px] h-[88px] rounded-[12px] bg-white overflow-hidden">
@@ -117,10 +108,8 @@ foreach ($cart->get_cross_sells() as $id) {
                                             <?php echo esc_html($name); ?>
                                         </p>
                                     <?php endif; ?>
-                                    <?php if ($meta) : ?>
-                                        <p class="m-0 text-[12px] leading-[1.45] text-[#8a8b87]">
-                                            <?php echo esc_html(implode(' · ', $meta)); ?>
-                                        </p>
+                                    <?php if ($attributes) : ?>
+                                        <p class="m-0 text-[12px] leading-[1.45] text-[#8a8b87]"><?php echo esc_html($attributes); ?></p>
                                     <?php endif; ?>
                                 </div>
                                 <p class="m-0 text-[15px] font-semibold leading-[1.3] whitespace-nowrap">
@@ -199,7 +188,8 @@ foreach ($cart->get_cross_sells() as $id) {
             <?php // Text from the design. It is not connected to Super: remove it if Super is not offered. 
             ?>
             <!-- <p class="m-0 text-[12px] leading-[1.45] text-ink-2">
-                Or 3 interest-free payments of <?php // echo wp_kses_post(wc_price(floor($total * 100 / 3) / 100)); ?> with Super, plus 1% back.
+                Or 3 interest-free payments of <?php // echo wp_kses_post(wc_price(floor($total * 100 / 3) / 100)); 
+                                                ?> with Super, plus 1% back.
             </p> -->
 
             <a class="flex items-center justify-center gap-[8px] min-h-[56px] mt-[8px] rounded-full bg-ink text-white text-[12px] font-semibold tracking-[0.12em] uppercase hover:opacity-90"

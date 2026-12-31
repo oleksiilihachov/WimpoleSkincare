@@ -12,6 +12,7 @@ import './earnings-calculator';
 import './brands-slider';
 import './shop-filters';
 import './cart-drawer';
+import './product-page';
 
 jQuery(document).ready(() => {
 
