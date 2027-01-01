@@ -124,6 +124,12 @@ function get_product_builder_html($sections, $brand, $product)
             case 'complete_the_routine':
                 get_template_part('template-parts/product/complete_the_routine', null, [
                     'data' => $section,
+                    'product' => $product,
+                ]);
+                break;
+            case 'reviews':
+                get_template_part('template-parts/product/reviews', null, [
+                    'data' => $section,
                 ]);
                 break;
             default:

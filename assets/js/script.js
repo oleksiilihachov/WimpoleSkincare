@@ -13,6 +13,7 @@ import './brands-slider';
 import './shop-filters';
 import './cart-drawer';
 import './product-page';
+import './reviews-slider';
 
 jQuery(document).ready(() => {
 
