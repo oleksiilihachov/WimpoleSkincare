@@ -9,7 +9,7 @@ $alternative_product = ! empty($data['alternative_product']['product'])
     : null;
 ?>
 
-<section class="pt-[96px] scroll-mt-[80px] px-[24px] max-md:px-[8px]" id="right-for-me" aria-labelledby="rfm-title">
+<section class="pt-[96px] scroll-mt-[80px] px-[24px] max-md:px-[8px]" <?php echo $data['label'] ? 'id="section-' . sanitize_title($data['label']) . '"' : '';  ?> aria-labelledby="rfm-title">
     <?php if ($data['label']): ?>
         <p class="m-0 flex items-center gap-[10px] text-[12px] font-semibold tracking-[0.18em] uppercase text-ink-2 max-md:text-[10px] max-md:tracking-[0.16em]">
             <span class="w-[8px] h-[8px] rounded-full bg-blush shrink-0"></span>

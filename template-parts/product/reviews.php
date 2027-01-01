@@ -3,7 +3,7 @@ $data = $args['data'];
 $reviews = get_field('reviews', 'option');
 $items = ($reviews['items'] ?? []) ?: [];
 ?>
-<section class="pt-[96px] scroll-mt-[80px] px-[24px] max-md:px-[8px]" id="reviews" aria-labelledby="reviews-title">
+<section class="pt-[96px] scroll-mt-[80px] px-[24px] max-md:px-[8px]" <?php echo $data['label'] ? 'id="section-' . sanitize_title($data['label']) . '"' : '';  ?> aria-labelledby="reviews-title">
     <div class="flex items-center justify-between gap-[24px]">
         <div>
             <?php if ($data['label']): ?>

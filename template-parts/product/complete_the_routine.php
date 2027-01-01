@@ -47,7 +47,7 @@ foreach ($all as $item) {
 }
 $free_min = wimpole_free_delivery_min();
 ?>
-<section class="pt-[96px] scroll-mt-[80px] px-[24px] max-md:px-[8px]" aria-labelledby="ctr-title">
+<section class="pt-[96px] scroll-mt-[80px] px-[24px] max-md:px-[8px]" <?php echo $data['label'] ? 'id="section-' . sanitize_title($data['label']) . '"' : '';  ?> aria-labelledby="ctr-title">
     <div class="flex items-end justify-between gap-[24px]">
         <div>
             <?php if ($data['label']): ?>

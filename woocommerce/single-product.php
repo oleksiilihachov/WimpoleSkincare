@@ -55,7 +55,7 @@ while (have_posts()) :
         }
     }
 
-    $builder = get_field('builder');
+    $builder = get_field('builder') ?: [];
 ?>
     <main id="content" <?php wc_product_class('max-w-[1440px] mx-auto', $product); ?>>
 
@@ -79,6 +79,44 @@ while (have_posts()) :
             get_template_part('template-parts/product/buybox', null, ['product' => $product, 'brand' => $brand,]);
             ?>
         </section>
+
+        <div class="bg-[#f9f8f6] sticky top-0 z-40 mt-[56px] py-[14px] px-[24px] border-0 border-b border-solid border-line flex items-center justify-between gap-[24px] max-md:px-[8px]"
+            id="jump">
+            <nav class="flex gap-[8px] overflow-x-auto [scrollbar-width:none]" aria-label="Jump to">
+                <?php foreach ($builder as $section): ?>
+                    <?php
+                    $label = '';
+                    if ($section['label']) {
+                        $label = $section['label'];
+                    }
+
+                    if (!$label) {
+                        continue;
+                    }
+
+                    if (!$section['include_in_tabs']) {
+                        continue;
+                    }
+                    ?>
+                    <a class="inline-flex text-ink items-center min-h-[38px] px-[18px] border border-solid border-line-2 rounded-full text-[13px] font-medium whitespace-nowrap transition-all hover:border-ink hover:text-ink focus:text-ink [&.is-active]:bg-ink [&.is-active]:border-ink [&.is-active]:text-white"
+                        href="#section-<?php echo sanitize_title($label); ?>">
+                        <?php echo $label; ?>
+                    </a>
+                <?php endforeach; ?>
+            </nav>
+            <?php if ($product->is_in_stock() && $product->get_price() !== '') : ?>
+                <div class="flex items-center gap-[14px] shrink-0 opacity-0 invisible transition-all [&.is-visible]:opacity-100 [&.is-visible]:visible max-lg:hidden" data-jump-buy inert>
+                    <?php echo $product->get_image('woocommerce_gallery_thumbnail', ['class' => 'w-[36px] h-[44px] rounded-[8px] bg-white object-contain']); ?>
+                    <span class="text-[15px] font-medium whitespace-nowrap">
+                        <?php echo esc_html(wimpole_card_name($product, $brand)); ?> &nbsp;·&nbsp;
+                        <span data-jump-price><?php echo wp_kses_post(wc_price(wc_get_price_excluding_tax($product))); ?></span> ex VAT
+                    </span>
+                    <button class="min-h-[38px] px-[18px] border-0 rounded-full bg-ink text-white text-[12px] font-semibold tracking-[0.12em] uppercase cursor-pointer hover:opacity-90 hover:bg-ink hover:text-white focus:bg-ink focus:text-white [&[hidden]]:hidden"
+                        type="button"
+                        data-jump-proceed>Proceed</button>
+                </div>
+            <?php endif; ?>
+        </div>
 
         <?php
         echo get_product_builder_html($builder, $brand, $product);

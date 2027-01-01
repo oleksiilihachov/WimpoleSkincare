@@ -255,3 +255,71 @@ const buybox = document.querySelector('[data-buybox]');
 if (buybox) {
   initBuybox(buybox, gallery);
 }
+
+// Mini buy bar in the jump tabs: appears once the buy box has scrolled away.
+const mini = document.querySelector('[data-jump-buy]');
+
+if (mini && buybox) {
+  const buy = buybox.querySelector('[data-buy]');
+  const button = mini.querySelector('[data-jump-proceed]');
+
+  // The chosen variation decides the price and whether it can be bought.
+  const sync = () => {
+    const price = buybox.querySelector('[data-price-for]:not([hidden]) strong');
+    if (price) {
+      mini.querySelector('[data-jump-price]').innerHTML = price.innerHTML;
+    }
+    button.hidden = buy.hidden;
+  };
+
+  // Same as pressing Proceed in the buy box, so variation and quantity are kept.
+  button.addEventListener('click', () => buy.click());
+  buybox.addEventListener('change', sync);
+  sync();
+
+  new IntersectionObserver(([entry]) => {
+    const visible = !entry.isIntersecting && entry.boundingClientRect.bottom < 0;
+    mini.classList.toggle('is-visible', visible);
+    mini.inert = !visible;
+  }).observe(buybox);
+}
+
+// Jump tabs: highlight the section that is on screen.
+const jump = document.getElementById('jump');
+
+if (jump) {
+  const tabs = [...jump.querySelectorAll('nav a[href^="#"]')]
+    .map((link) => ({ link, section: document.getElementById(link.hash.slice(1)) }))
+    .filter((tab) => tab.section);
+  let active = null;
+
+  const spy = () => {
+    // A little below the sticky bar, so a section counts as soon as its tab is clicked.
+    const line = jump.offsetHeight + 24;
+    const current = tabs.filter((tab) => tab.section.getBoundingClientRect().top <= line).pop() || tabs[0];
+
+    if (current === active) {
+      return;
+    }
+    active = current;
+
+    tabs.forEach(({ link }) => {
+      const on = link === current.link;
+      link.classList.toggle('is-active', on);
+      link.toggleAttribute('aria-current', on);
+    });
+
+    // Phones: keep the active tab in view inside the scrolling row.
+    const nav = current.link.parentElement;
+    const left = current.link.offsetLeft - nav.offsetLeft;
+    if (left < nav.scrollLeft || left + current.link.offsetWidth > nav.scrollLeft + nav.clientWidth) {
+      nav.scrollLeft = left - 16;
+    }
+  };
+
+  if (tabs.length) {
+    document.addEventListener('scroll', spy, { passive: true });
+    window.addEventListener('resize', spy);
+    spy();
+  }
+}
